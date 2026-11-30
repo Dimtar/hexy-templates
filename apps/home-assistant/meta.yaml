@@ -21,3 +21,4 @@ upstream:
   source: https://github.com/truenas/apps/tree/master/ix-dev/stable/home-assistant
 notes: []
 curated: true
+removed_upstream: true

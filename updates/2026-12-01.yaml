@@ -1,0 +1,11 @@
+date: '2026-12-01'
+new:
+- itemized
+- nexfolk
+- rmmzit
+regenerated:
+- recyclarr
+removed:
+- home-assistant
+hexos_only:
+- home-assistant

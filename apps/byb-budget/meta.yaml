@@ -21,9 +21,9 @@ truenas_name: byb-budget
 status: draft
 managed: generated
 upstream:
-  version: 1.0.2
-  app_version: 1.0.0
-  questions_sha: f06cd604e6d73fa6aee54cd1c297c82c9b51cc9fbf5f2e0f7ea04403ed551820
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.0.12
+  app_version: 1.0.1
+  questions_sha: cc97f955a1b7a0f1aabce7921effae7d525a4b11697c95417254aaf96b8588d8
+  commit: 44b1900f7e5ef6b2b2fb54a7a831de32bfec6573
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/byb-budget
 notes: []

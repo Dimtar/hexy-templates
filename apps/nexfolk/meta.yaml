@@ -1,0 +1,29 @@
+title: nexfolk
+description: Contacts for families and small groups on your own server. Several address books per person,
+  shared with members to read or to change, birthdays in view, and a CardDAV account for iPhones and Android
+  phones.
+icon: https://media.sys.truenas.net/apps/nexfolk/icons/icon.png
+categories:
+- productivity
+keywords:
+- contacts
+- carddav
+- address-book
+- birthdays
+- family
+home: https://github.com/DerKezorm/nexfolk
+screenshots:
+- https://media.sys.truenas.net/apps/nexfolk/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/nexfolk/screenshots/screenshot2.png
+- https://media.sys.truenas.net/apps/nexfolk/screenshots/screenshot3.png
+train: community
+truenas_name: nexfolk
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 0.2.0
+  questions_sha: 41a7d0354cf986f25aa464fbe571074c56a618968ec074711f81b4bb3d5496c6
+  commit: 44b1900f7e5ef6b2b2fb54a7a831de32bfec6573
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/nexfolk
+notes: []

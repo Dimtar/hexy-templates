@@ -1,0 +1,29 @@
+title: Itemized
+description: Self-hosted household inventory management, expiration tracking, barcode scanning, push notifications,
+  and universal QR label printing.
+icon: https://media.sys.truenas.net/apps/itemized/icons/icon.svg
+categories:
+- management
+keywords:
+- inventory
+- pantry
+- household
+- barcode
+- expiration
+- shopping-list
+home: https://itemizedapp.com
+screenshots:
+- https://media.sys.truenas.net/apps/itemized/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/itemized/screenshots/screenshot2.png
+- https://media.sys.truenas.net/apps/itemized/screenshots/screenshot3.png
+train: community
+truenas_name: itemized
+status: draft
+managed: generated
+upstream:
+  version: 1.0.1
+  app_version: 1.2.4
+  questions_sha: 0d3d4523bde553812340f50836792462a10ce1dc1f127ccbef909f46e57ef79b
+  commit: 44b1900f7e5ef6b2b2fb54a7a831de32bfec6573
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/itemized
+notes: []

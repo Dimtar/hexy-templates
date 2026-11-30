@@ -1,9 +1,17 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS recyclarr 1.3.20"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS recyclarr 1.3.32"
   },
+  "installation_questions": [
+    {
+      "question": "Api key",
+      "type": "password",
+      "key": "api_key",
+      "required": true
+    }
+  ],
   "requirements": {
     "locations": ["ApplicationsPerformance", "Media"],
     "specifications": ["2CORE"],
@@ -20,6 +28,7 @@
     }
   ],
   "app_values": {
+    "recyclarr": {"api_key": "$QUESTION(api_key)"},
     "storage": {
       "config": "$HOST_PATH($LOCATION(ApplicationsPerformance)/recyclarr/config)",
       "additional_storage": [

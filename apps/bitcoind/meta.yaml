@@ -14,9 +14,9 @@ truenas_name: bitcoind
 status: draft
 managed: generated
 upstream:
-  version: 1.1.16
-  app_version: '31.1'
-  questions_sha: b08bceebf1f3f221843ec15c384ca8deb91427a89e9759cce817d1f802441f62
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.32
+  app_version: '32.1'
+  questions_sha: 544df31632b76a9e3763a0567b8421712562ae6823eff25dbbd60b0883e43f21
+  commit: 44b1900f7e5ef6b2b2fb54a7a831de32bfec6573
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/bitcoind
 notes: []
