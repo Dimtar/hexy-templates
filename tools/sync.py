@@ -23,6 +23,7 @@ import argparse
 import datetime
 import json
 import os
+import re
 from zoneinfo import ZoneInfo
 from pathlib import Path
 
@@ -175,8 +176,19 @@ def sync_hexos_only(curated: set[str], upstream: dict[str, truenas.UpstreamApp])
         path = HEXOS_ONLY / f"{slug}.yaml"
         if path.exists():
             continue
-        # The description is left for the maintainer to write in their own words.
-        path.write_text(yaml.safe_dump({**hexos.metadata(slug), "description": ""}, sort_keys=False, allow_unicode=True))
+        card = {**hexos.metadata(slug), "description": ""}
+        # Older HexOS scripts carry no name or icon. If the app was in TrueNAS before, reuse what we had.
+        old = read_meta(slug) or {}
+        if old and not card["icon"]:
+            card.update(
+                title=re.sub(r"\s*\(Deprecated\)$", "", old.get("title", slug)),
+                icon=old.get("icon", ""),
+                categories=old.get("categories") or [],
+                home=old.get("home", ""),
+                description=old.get("description", ""),
+            )
+        # Otherwise the description is left for the maintainer to write in their own words.
+        path.write_text(yaml.safe_dump(card, sort_keys=False, allow_unicode=True))
         report["hexos_only"].append(slug)
     for path in sorted(HEXOS_ONLY.glob("*.yaml")):
         if path.stem not in wanted:

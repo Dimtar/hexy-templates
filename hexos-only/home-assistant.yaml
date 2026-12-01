@@ -1,5 +1,7 @@
-title: home-assistant
-icon: ''
-categories: []
-home: ''
-description: ''
+title: Home Assistant
+icon: https://media.sys.truenas.net/apps/home-assistant/icons/icon.png
+categories:
+- home-automation
+home: https://www.home-assistant.io/
+description: Controls your smart home devices from one place, with automations that
+  run on your own server.

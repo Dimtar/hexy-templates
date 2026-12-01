@@ -195,8 +195,11 @@ def build(base: str, out: Path) -> None:
     env.globals.update(base=base, repo="https://github.com/Dimtar/hexy-templates", v=digest.hexdigest()[:10])
     env.filters["tojson_attr"] = lambda v: json.dumps(v)
 
-    scripted = load_apps()
-    apps = sorted(scripted + load_hexos_only(), key=lambda a: a["slug"])
+    hexos_only = load_hexos_only()
+    # An app TrueNAS dropped that HexOS still offers is shown only as HexOS-only.
+    superseded = {a["slug"] for a in hexos_only}
+    scripted = [a for a in load_apps() if a["slug"] not in superseded]
+    apps = sorted(scripted + hexos_only, key=lambda a: a["slug"])
     categories = sorted({c for a in apps for c in a["meta"].get("categories", [])})
     counts = {s: sum(a["status"] == s for a in apps) for s in STATUS}
     counts["curated"] = sum(a["curated"] for a in apps)
