@@ -1,0 +1,30 @@
+title: speicher.md
+description: speicher.md is a self-hosted documentation platform that serves Markdown from git, with per-folder
+  access control, SSO and a built-in MCP server.
+icon: https://media.sys.truenas.net/apps/speicher-md/icons/icon.png
+categories:
+- productivity
+keywords:
+- documentation
+- knowledgebase
+- markdown
+- wiki
+- git
+- mcp
+home: https://docs.speicher.md
+screenshots:
+- https://media.sys.truenas.net/apps/speicher-md/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/speicher-md/screenshots/screenshot2.png
+- https://media.sys.truenas.net/apps/speicher-md/screenshots/screenshot3.png
+- https://media.sys.truenas.net/apps/speicher-md/screenshots/screenshot4.png
+train: community
+truenas_name: speicher-md
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 0.1.6
+  questions_sha: 4a3c8522e65409690d0fd2e09e23ec029bb84f3982850d61d1b0fade6df07cee
+  commit: dce34e607be2b43c8b8c1085c5dd63f12b58fdbc
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/speicher-md
+notes: []

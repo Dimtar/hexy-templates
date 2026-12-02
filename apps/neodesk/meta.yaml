@@ -1,0 +1,24 @@
+title: NeoDesk
+description: Self-hosted server for RustDesk and NeoDesk remote desktop clients, with the ID server, the
+  relay and a web console in one container.
+icon: https://media.sys.truenas.net/apps/neodesk/icons/icon.svg
+categories:
+- productivity
+keywords:
+- remote
+- desktop
+- rustdesk
+- remote-support
+home: https://neode.sk
+screenshots: []
+train: community
+truenas_name: neodesk
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 3.6.0
+  questions_sha: fa8d00028ee3fa00109802bf178ac5bfa68e0b6eed877ca0fabe274e6f5feecf
+  commit: dce34e607be2b43c8b8c1085c5dd63f12b58fdbc
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/neodesk
+notes: []

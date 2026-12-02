@@ -1,0 +1,23 @@
+title: Hawser
+description: Agent that lets a remote Dockhand server manage this system's Docker
+icon: https://media.sys.truenas.net/apps/hawser/icons/icon.svg
+categories:
+- management
+keywords:
+- docker
+- compose
+- agent
+- dockhand
+home: https://github.com/Finsys/hawser
+screenshots: []
+train: community
+truenas_name: hawser
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 0.2.54
+  questions_sha: a800de09eecf3e41a6a306fee17bd770e3b89b6448f0ccac3d01727dd584196d
+  commit: dce34e607be2b43c8b8c1085c5dd63f12b58fdbc
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/hawser
+notes: []

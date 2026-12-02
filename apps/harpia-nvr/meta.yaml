@@ -1,0 +1,23 @@
+title: Harpia NVR
+description: Self-hosted RTSP NVR with a PWA camera wall, kiosk mode, PTZ, and role-based access.
+icon: https://media.sys.truenas.net/apps/harpia-nvr/icons/icon.svg
+categories:
+- security
+keywords:
+- camera
+- go2rtc
+- nvr
+- rtsp
+home: https://github.com/gugagaribaldo/harpia-nvr
+screenshots: []
+train: community
+truenas_name: harpia-nvr
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 1.0.1
+  questions_sha: 308d5ecdbf61a6aff9c27535d0f014e23568f7fe62a525c8b90a75100c0695dc
+  commit: dce34e607be2b43c8b8c1085c5dd63f12b58fdbc
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/harpia-nvr
+notes: []

@@ -1,0 +1,46 @@
+{
+  "version": 5,
+  "script": {
+    "version": "0.1.0",
+    "changeLog": "Auto-generated draft from TrueNAS neodesk 1.0.0"
+  },
+  "requirements": {
+    "locations": ["ApplicationsPerformance"],
+    "specifications": ["2CORE"],
+    "permissions": ["READ_WRITE_LOCATIONS"],
+    "ports": [30637, 21121, 21116, 21117, 21122, 21123]
+  },
+  "ensure_directories_exists": [
+    {"path": "$LOCATION(ApplicationsPerformance)"},
+    {"path": "$LOCATION(ApplicationsPerformance)/neodesk"},
+    {
+      "path": "$LOCATION(ApplicationsPerformance)/neodesk/data",
+      "snapshot": {"id": "data"}
+    },
+    {
+      "path": "$LOCATION(ApplicationsPerformance)/neodesk/console",
+      "snapshot": {"id": "console"}
+    }
+  ],
+  "app_values": {
+    "storage": {
+      "data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/neodesk/data)",
+      "console": "$HOST_PATH($LOCATION(ApplicationsPerformance)/neodesk/console)"
+    },
+    "network": {
+      "web_port": {"bind_mode": "published", "port_number": 30637},
+      "client_api_port": {
+        "bind_mode": "published",
+        "port_number": 21121
+      },
+      "signal_port": {"bind_mode": "published", "port_number": 21116},
+      "relay_port": {"bind_mode": "published", "port_number": 21117},
+      "cdap_port": {"bind_mode": "published", "port_number": 21122},
+      "node_control_port": {
+        "bind_mode": "published",
+        "port_number": 21123
+      }
+    },
+    "resources": {"limits": {"cpus": 2, "memory": "$MEMORY(10%, 4096)"}}
+  }
+}

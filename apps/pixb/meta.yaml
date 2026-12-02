@@ -1,0 +1,29 @@
+title: PixB
+description: PixB is a self-hosted library for your files. Each account gets a private library with previews
+  for images, video, audio, and PDF, plus collections, favorites, revocable share links, resumable uploads,
+  passkeys, and two-factor sign-in.
+icon: https://media.sys.truenas.net/apps/pixb/icons/icon.svg
+categories:
+- storage
+keywords:
+- pixb
+- files
+- library
+- sharing
+- uploads
+home: https://vulptik.github.io/pixb/
+screenshots:
+- https://media.sys.truenas.net/apps/pixb/screenshots/screenshot1.webp
+- https://media.sys.truenas.net/apps/pixb/screenshots/screenshot2.png
+- https://media.sys.truenas.net/apps/pixb/screenshots/screenshot3.png
+train: community
+truenas_name: pixb
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 1.1.1
+  questions_sha: b90aede2e64212f39037cd2a96085678c4a1967e58f060f72b9d960778e55b6a
+  commit: dce34e607be2b43c8b8c1085c5dd63f12b58fdbc
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/pixb
+notes: []

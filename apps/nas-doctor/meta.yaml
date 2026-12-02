@@ -23,9 +23,9 @@ truenas_name: nas-doctor
 status: draft
 managed: generated
 upstream:
-  version: 1.0.0
+  version: 1.0.2
   app_version: 0.10.4
-  questions_sha: 253eb255370a7aa0485cb11b000b1a5aa0fa2b3acbc2410a84e9a9d340215a73
-  commit: 5515aef08321f1400441fea91b7763a290e8a592
+  questions_sha: 013e8364853745a17bab04639b3ebff5ead404762a0741930f0543fffed38d2d
+  commit: dce34e607be2b43c8b8c1085c5dd63f12b58fdbc
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/nas-doctor
 notes: []

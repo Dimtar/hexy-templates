@@ -1,8 +1,8 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS garage 1.2.9"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS garage 1.3.0"
   },
   "installation_questions": [
     {
@@ -16,7 +16,7 @@
     "locations": ["ApplicationsPerformance"],
     "specifications": ["2CORE"],
     "permissions": ["READ_WRITE_LOCATIONS"],
-    "ports": [30186, 30187, 30188, 30189, 30190]
+    "ports": [30187, 30188, 30189, 30190]
   },
   "ensure_directories_exists": [
     {"path": "$LOCATION(ApplicationsPerformance)"},
@@ -54,7 +54,6 @@
       "metadata_snapshots": "$HOST_PATH($LOCATION(ApplicationsPerformance)/garage/metadata_snapshots)"
     },
     "network": {
-      "web_port": {"bind_mode": "published", "port_number": 30186},
       "rpc_port": {"bind_mode": "published", "port_number": 30187},
       "s3_port": {"bind_mode": "published", "port_number": 30188},
       "s3_web_port": {"bind_mode": "published", "port_number": 30189},
