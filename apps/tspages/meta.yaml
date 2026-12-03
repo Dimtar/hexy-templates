@@ -1,0 +1,29 @@
+title: tspages
+description: tspages is a lightweight static site hosting platform for your Tailscale network. Sites are
+  served on their own HTTPS tailnet hostnames with automatic TLS, access controlled via Tailscale application
+  grants.
+icon: https://media.sys.truenas.net/apps/tspages/icons/icon.svg
+categories:
+- networking
+keywords:
+- tailscale
+- static-site
+- hosting
+- web-server
+home: https://github.com/wnagele/tspages
+screenshots:
+- https://media.sys.truenas.net/apps/tspages/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/tspages/screenshots/screenshot2.png
+- https://media.sys.truenas.net/apps/tspages/screenshots/screenshot3.png
+- https://media.sys.truenas.net/apps/tspages/screenshots/screenshot4.png
+train: community
+truenas_name: tspages
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 0.8.0
+  questions_sha: 181b888184b8cb097aedecfb46c8f4aaf2003a54882eaa2e3f857f4dd5a08fe1
+  commit: ce1772b1b2f0ebfd38c92e421505a7ac311956d9
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/tspages
+notes: []

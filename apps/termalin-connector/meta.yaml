@@ -1,0 +1,25 @@
+title: Termalin Connector
+description: Termalin Connector links your network to Termalin, an SSH client, over an outbound tunnel.
+  It gives Termalin access to SSH servers, internal websites and remote desktops on your network without
+  opening any inbound ports.
+icon: https://media.sys.truenas.net/apps/termalin-connector/icons/icon.png
+categories:
+- networking
+keywords:
+- termalin
+- ssh
+- remote access
+- tunnel
+home: https://termal.in/connector-docker/
+screenshots: []
+train: community
+truenas_name: termalin-connector
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 0.2.13
+  questions_sha: 780e802f6fe434c6e57b56e6521dcf02ded9ec8ca19cc881e62524cace85faf4
+  commit: ce1772b1b2f0ebfd38c92e421505a7ac311956d9
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/termalin-connector
+notes: []

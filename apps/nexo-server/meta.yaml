@@ -1,0 +1,29 @@
+title: Nexo Server
+description: Self-hosted SSH access gateway for teams. Server credentials stay encrypted on the server
+  and are never handed to users; access is granted per person or team with mandatory 2FA, sessions are
+  recorded and audited, and blocking a user cuts their live sessions at once. Users connect with the free
+  Nexo desktop app (Linux and Windows) or any SSH client.
+icon: https://media.sys.truenas.net/apps/nexo-server/icons/icon.svg
+categories:
+- security
+keywords:
+- ssh
+- bastion
+- jump host
+- access management
+- 2fa
+- session recording
+- sftp
+home: https://github.com/D4rksit3/nexo
+screenshots: []
+train: community
+truenas_name: nexo-server
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 1.1.2
+  questions_sha: 4e4f38f549194b7041725e07e71a2c2521af5c08e890b7b4ce27610c813ae539
+  commit: ce1772b1b2f0ebfd38c92e421505a7ac311956d9
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/nexo-server
+notes: []

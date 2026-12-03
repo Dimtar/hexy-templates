@@ -1,0 +1,59 @@
+{
+  "version": 5,
+  "script": {
+    "version": "0.1.0",
+    "changeLog": "Auto-generated draft from TrueNAS nexo-server 1.0.0"
+  },
+  "installation_questions": [
+    {
+      "question": "Org name",
+      "type": "text",
+      "key": "org_name",
+      "required": true
+    },
+    {
+      "question": "Admin user",
+      "type": "text",
+      "key": "admin_user",
+      "required": true
+    },
+    {
+      "question": "Public host",
+      "type": "text",
+      "key": "public_host",
+      "required": true
+    }
+  ],
+  "requirements": {
+    "locations": ["ApplicationsPerformance"],
+    "specifications": ["2CORE"],
+    "permissions": ["READ_WRITE_LOCATIONS"],
+    "ports": [30646, 30645]
+  },
+  "ensure_directories_exists": [
+    {"path": "$LOCATION(ApplicationsPerformance)"},
+    {"path": "$LOCATION(ApplicationsPerformance)/nexo-server"},
+    {
+      "path": "$LOCATION(ApplicationsPerformance)/nexo-server/data",
+      "owner": {"user": "apps"},
+      "snapshot": {"id": "data"}
+    }
+  ],
+  "app_values": {
+    "nexo_server": {
+      "org_name": "$QUESTION(org_name)",
+      "admin_user": "$QUESTION(admin_user)",
+      "master_key": "$RANDOM_STRING(32)",
+      "public_url": "http://$SERVER_LAN_IP:30646",
+      "public_host": "$QUESTION(public_host)"
+    },
+    "storage": {
+      "data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/nexo-server/data)"
+    },
+    "network": {
+      "web_port": {"bind_mode": "published", "port_number": 30646},
+      "ssh_port": {"bind_mode": "published", "port_number": 30645}
+    },
+    "resources": {"limits": {"cpus": 2, "memory": "$MEMORY(10%, 4096)"}}
+  }
+}

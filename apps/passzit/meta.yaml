@@ -1,0 +1,29 @@
+title: PassZit
+description: PassZit is a self-hosted, end-to-end encrypted password manager for people and teams, with
+  shared vaults, browser extensions for Chrome, Firefox and Edge, and two-factor sign-in.
+icon: https://media.sys.truenas.net/apps/passzit/icons/icon.svg
+categories:
+- security
+keywords:
+- password-manager
+- passwords
+- vault
+- e2ee
+- 2fa
+- passkeys
+home: https://passzit.com/
+screenshots:
+- https://media.sys.truenas.net/apps/passzit/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/passzit/screenshots/screenshot2.png
+- https://media.sys.truenas.net/apps/passzit/screenshots/screenshot3.png
+train: community
+truenas_name: passzit
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 0.9.10
+  questions_sha: 8590ec5bb115f020f86e7e341e8e87ce8d1f8927baca010f2e7c8df55cf81d4e
+  commit: ce1772b1b2f0ebfd38c92e421505a7ac311956d9
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/passzit
+notes: []

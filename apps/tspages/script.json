@@ -1,0 +1,42 @@
+{
+  "version": 5,
+  "script": {
+    "version": "0.1.0",
+    "changeLog": "Auto-generated draft from TrueNAS tspages 1.0.0"
+  },
+  "installation_questions": [
+    {
+      "question": "Capability",
+      "type": "text",
+      "key": "capability",
+      "required": true
+    }
+  ],
+  "requirements": {
+    "locations": ["ApplicationsPerformance"],
+    "specifications": ["2CORE"],
+    "permissions": ["READ_WRITE_LOCATIONS"]
+  },
+  "ensure_directories_exists": [
+    {"path": "$LOCATION(ApplicationsPerformance)"},
+    {"path": "$LOCATION(ApplicationsPerformance)/tspages"},
+    {
+      "path": "$LOCATION(ApplicationsPerformance)/tspages/state",
+      "owner": {"user": "apps"},
+      "snapshot": {"id": "state"}
+    },
+    {
+      "path": "$LOCATION(ApplicationsPerformance)/tspages/data",
+      "owner": {"user": "apps"},
+      "snapshot": {"id": "data"}
+    }
+  ],
+  "app_values": {
+    "tspages": {"capability": "$QUESTION(capability)"},
+    "storage": {
+      "state": "$HOST_PATH($LOCATION(ApplicationsPerformance)/tspages/state)",
+      "data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/tspages/data)"
+    },
+    "resources": {"limits": {"cpus": 2, "memory": "$MEMORY(10%, 4096)"}}
+  }
+}

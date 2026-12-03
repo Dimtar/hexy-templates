@@ -1,0 +1,30 @@
+title: BackupZit
+description: BackupZit is a self-hosted backup server for Windows, Linux and macOS computers, Proxmox
+  VE, VMware ESXi and Hyper-V virtual machines, databases, NAS shares and Microsoft 365, with deduplicated,
+  encrypted and immutable backups and bare-metal recovery.
+icon: https://media.sys.truenas.net/apps/backupzit/icons/icon.png
+categories:
+- storage
+keywords:
+- backup
+- disaster-recovery
+- bare-metal
+- vmware
+- hyper-v
+- proxmox
+home: https://backupzit.com/
+screenshots:
+- https://media.sys.truenas.net/apps/backupzit/screenshots/screenshot1.jpg
+- https://media.sys.truenas.net/apps/backupzit/screenshots/screenshot2.jpg
+- https://media.sys.truenas.net/apps/backupzit/screenshots/screenshot3.jpg
+train: community
+truenas_name: backupzit
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 0.66.0
+  questions_sha: 2fad80620128489c0e443204ad0345c007cb75da4fba95f1ad4a75544393af14
+  commit: ce1772b1b2f0ebfd38c92e421505a7ac311956d9
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/backupzit
+notes: []
