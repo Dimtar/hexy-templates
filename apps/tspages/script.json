@@ -1,14 +1,20 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS tspages 1.0.0"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS tspages 1.0.1"
   },
   "installation_questions": [
     {
       "question": "Capability",
       "type": "text",
       "key": "capability",
+      "required": true
+    },
+    {
+      "question": "Auth key",
+      "type": "password",
+      "key": "auth_key",
       "required": true
     }
   ],
@@ -32,7 +38,10 @@
     }
   ],
   "app_values": {
-    "tspages": {"capability": "$QUESTION(capability)"},
+    "tspages": {
+      "capability": "$QUESTION(capability)",
+      "auth_key": "$QUESTION(auth_key)"
+    },
     "storage": {
       "state": "$HOST_PATH($LOCATION(ApplicationsPerformance)/tspages/state)",
       "data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/tspages/data)"

@@ -1,9 +1,23 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS keycloak 1.2.43"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS keycloak 1.2.69"
   },
+  "installation_questions": [
+    {
+      "question": "Bootstrap admin username",
+      "type": "text",
+      "key": "bootstrap_admin_username",
+      "required": true
+    },
+    {
+      "question": "Bootstrap admin password",
+      "type": "password",
+      "key": "bootstrap_admin_password",
+      "required": true
+    }
+  ],
   "requirements": {
     "locations": ["ApplicationsPerformance"],
     "specifications": ["2CORE"],
@@ -22,6 +36,8 @@
   "app_values": {
     "keycloak": {
       "db_password": "$RANDOM_STRING(16)",
+      "bootstrap_admin_username": "$QUESTION(bootstrap_admin_username)",
+      "bootstrap_admin_password": "$QUESTION(bootstrap_admin_password)",
       "hostname": "$SERVER_LAN_IP"
     },
     "storage": {

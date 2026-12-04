@@ -1,0 +1,28 @@
+title: Parson
+description: Parson is a local-first music app for your own collection.
+icon: https://media.sys.truenas.net/apps/parson/icons/icon.svg
+categories:
+- media
+keywords:
+- audio
+- media
+- music
+- self-hosted
+- streaming
+home: https://parson.dev
+screenshots:
+- https://media.sys.truenas.net/apps/parson/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/parson/screenshots/screenshot2.png
+- https://media.sys.truenas.net/apps/parson/screenshots/screenshot3.png
+- https://media.sys.truenas.net/apps/parson/screenshots/screenshot4.png
+train: community
+truenas_name: parson
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 1.0.1
+  questions_sha: 7269f4beaaf2252caf99c0c17e1b883907f7aa027ea294fd8d1d6c8daf29b397
+  commit: 320a75b19bbea728123bf710fff61ebce0943b59
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/parson
+notes: []
