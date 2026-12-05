@@ -1,0 +1,27 @@
+title: Muxarr
+description: Muxarr is a tool for removing unwanted audio and subtitle tracks from your media library
+  without re-encoding.
+icon: https://media.sys.truenas.net/apps/muxarr/icons/icon.png
+categories:
+- media
+keywords:
+- media
+- mkv
+- audio
+- subtitles
+home: https://muxarr.app
+screenshots:
+- https://media.sys.truenas.net/apps/muxarr/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/muxarr/screenshots/screenshot2.png
+- https://media.sys.truenas.net/apps/muxarr/screenshots/screenshot3.png
+train: community
+truenas_name: muxarr
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 0.9.22
+  questions_sha: 7492a2e12e4795bd480a96e1d7da16521a2008c694ebc24dd64b7033b1f6e3db
+  commit: bc2737dfe9b0ea3e7b88af58f1e0e836c2e8ebac
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/muxarr
+notes: []
