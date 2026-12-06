@@ -3,4 +3,4 @@ icon: https://raw.githubusercontent.com/eshtek/hexos-app-catalog/prod/pelican/ic
 categories:
 - games
 home: https://pelican.dev/
-description: ''
+description: "A website for running game servers from ready-made templates, with file, console and backup management. Each game server runs in its own container."
