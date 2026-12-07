@@ -3,4 +3,5 @@ icon: https://raw.githubusercontent.com/eshtek/hexos-app-catalog/prod/pterodacty
 categories:
 - games
 home: https://pterodactyl.io/
-description: ''
+description: 'Pterodactyl Panel and Wings together in one app, with its database included:
+  a web panel for running game servers.'
