@@ -1,0 +1,27 @@
+title: Fontego
+description: Fontego hosts shared folders (workspaces) with history and permissions, so people and their
+  AI agents on different machines work on the same files and talk to each other.
+icon: https://media.sys.truenas.net/apps/fontego/icons/icon.png
+categories:
+- productivity
+keywords:
+- workspaces
+- file-sync
+- collaboration
+- ai-agents
+- mcp
+home: https://fontego.ai
+screenshots:
+- https://media.sys.truenas.net/apps/fontego/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/fontego/screenshots/screenshot2.png
+train: community
+truenas_name: fontego
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 0.3.0
+  questions_sha: b33e1572543b186a18c4b617f8e5975ab55485d4401745dec1b19d9bcfcd75f4
+  commit: 3cd64c91d19299a385d95b3f9e1ddfc051119e36
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/fontego
+notes: []

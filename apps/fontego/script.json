@@ -1,0 +1,43 @@
+{
+  "version": 5,
+  "script": {
+    "version": "0.1.0",
+    "changeLog": "Auto-generated draft from TrueNAS fontego 1.0.0"
+  },
+  "installation_questions": [
+    {
+      "question": "Admin email",
+      "type": "text",
+      "key": "admin_email",
+      "required": true
+    }
+  ],
+  "requirements": {
+    "locations": ["ApplicationsPerformance"],
+    "specifications": ["2CORE"],
+    "permissions": ["READ_WRITE_LOCATIONS"],
+    "ports": [30656]
+  },
+  "ensure_directories_exists": [
+    {"path": "$LOCATION(ApplicationsPerformance)"},
+    {"path": "$LOCATION(ApplicationsPerformance)/fontego"},
+    {
+      "path": "$LOCATION(ApplicationsPerformance)/fontego/data",
+      "owner": {"user": "apps"},
+      "snapshot": {"id": "data"}
+    }
+  ],
+  "app_values": {
+    "fontego": {
+      "public_url": "http://$SERVER_LAN_IP:30656",
+      "admin_email": "$QUESTION(admin_email)"
+    },
+    "storage": {
+      "data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/fontego/data)"
+    },
+    "network": {
+      "web_port": {"bind_mode": "published", "port_number": 30656}
+    },
+    "resources": {"limits": {"cpus": 2, "memory": "$MEMORY(10%, 4096)"}}
+  }
+}

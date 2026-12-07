@@ -1,0 +1,27 @@
+title: DroppedNeedle
+description: A self-hosted music request, library and streaming app with Subsonic and Jellyfin APIs.
+icon: https://media.sys.truenas.net/apps/droppedneedle/icons/icon.png
+categories:
+- media
+keywords:
+- media
+- music
+- requests
+- subsonic
+- soulseek
+home: https://droppedneedle.com
+screenshots:
+- https://media.sys.truenas.net/apps/droppedneedle/screenshots/screenshot1.webp
+- https://media.sys.truenas.net/apps/droppedneedle/screenshots/screenshot2.webp
+- https://media.sys.truenas.net/apps/droppedneedle/screenshots/screenshot3.webp
+train: community
+truenas_name: droppedneedle
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 3.4.0
+  questions_sha: 6b1085ac594d670c85c4fd6e4f9298d1ad55f9fc0ea258a12de70afb40cf01c6
+  commit: 3cd64c91d19299a385d95b3f9e1ddfc051119e36
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/droppedneedle
+notes: []

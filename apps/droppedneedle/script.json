@@ -1,0 +1,56 @@
+{
+  "version": 5,
+  "script": {
+    "version": "0.1.0",
+    "changeLog": "Auto-generated draft from TrueNAS droppedneedle 1.0.0"
+  },
+  "requirements": {
+    "locations": [
+      "ApplicationsPerformance",
+      "ApplicationsCapacity",
+      "Media"
+    ],
+    "specifications": ["2CORE"],
+    "permissions": ["READ_WRITE_LOCATIONS"],
+    "ports": [30653]
+  },
+  "ensure_directories_exists": [
+    {"path": "$LOCATION(ApplicationsPerformance)"},
+    {"path": "$LOCATION(ApplicationsPerformance)/droppedneedle"},
+    {"path": "$LOCATION(ApplicationsCapacity)"},
+    {"path": "$LOCATION(ApplicationsCapacity)/droppedneedle"},
+    {"path": "$LOCATION(Media)", "network_share": true},
+    {
+      "path": "$LOCATION(ApplicationsPerformance)/droppedneedle/config",
+      "owner": {"user": "apps"},
+      "snapshot": {"id": "config"}
+    },
+    {
+      "path": "$LOCATION(ApplicationsCapacity)/droppedneedle/cache",
+      "owner": {"user": "apps"}
+    },
+    {
+      "path": "$LOCATION(ApplicationsPerformance)/droppedneedle/plugins",
+      "owner": {"user": "apps"},
+      "snapshot": {"id": "plugins"}
+    },
+    {
+      "path": "$LOCATION(ApplicationsPerformance)/droppedneedle/imports",
+      "owner": {"user": "apps"},
+      "snapshot": {"id": "imports"}
+    }
+  ],
+  "app_values": {
+    "storage": {
+      "config": "$HOST_PATH($LOCATION(ApplicationsPerformance)/droppedneedle/config)",
+      "cache": "$HOST_PATH($LOCATION(ApplicationsCapacity)/droppedneedle/cache)",
+      "plugins": "$HOST_PATH($LOCATION(ApplicationsPerformance)/droppedneedle/plugins)",
+      "imports": "$HOST_PATH($LOCATION(ApplicationsPerformance)/droppedneedle/imports)",
+      "media": "$HOST_PATH($LOCATION(Media))"
+    },
+    "network": {
+      "web_port": {"bind_mode": "published", "port_number": 30653}
+    },
+    "resources": {"limits": {"cpus": 2, "memory": "$MEMORY(10%, 4096)"}}
+  }
+}
