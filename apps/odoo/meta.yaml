@@ -15,9 +15,9 @@ truenas_name: odoo
 status: draft
 managed: generated
 upstream:
-  version: 1.6.44
-  app_version: 20.0-20260926
-  questions_sha: 7e27fa3912b99706340a6efb4677c9347b1d9df0f907dc0314cd1dcb130dda90
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.6.75
+  app_version: 20.0-20261203
+  questions_sha: 2703922777dbba9274acc7844acf1cfb4645d6156248db56bf964837c2a0e0cb
+  commit: d264018e96a6faa01c1a16473e07d2fd70fbbd11
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/odoo
 notes: []

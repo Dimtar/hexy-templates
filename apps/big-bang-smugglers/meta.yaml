@@ -1,0 +1,30 @@
+title: Big Bang Smugglers
+description: Big Bang Smugglers by Protovision Games is a self-hosted, turn-based multiplayer space trading
+  and combat game inspired by classic BBS door games like Trade Wars 2002, with a built-in web client,
+  admin console, and sysop manual.
+icon: https://media.sys.truenas.net/apps/big-bang-smugglers/icons/icon.png
+categories:
+- games
+keywords:
+- bbs
+- game
+- multiplayer
+- sci-fi
+- space
+- trading
+- turn-based
+home: https://bigbangsmugglers.com/self-host/
+screenshots:
+- https://media.sys.truenas.net/apps/big-bang-smugglers/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/big-bang-smugglers/screenshots/screenshot2.png
+train: community
+truenas_name: big-bang-smugglers
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 3.2.2
+  questions_sha: e16c0befa6a71d1e5dda563e6f88161b1a7f90074c834964fbaedf7df4a1fbba
+  commit: d264018e96a6faa01c1a16473e07d2fd70fbbd11
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/big-bang-smugglers
+notes: []

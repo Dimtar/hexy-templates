@@ -1,0 +1,23 @@
+title: BookFetch
+description: BookFetch is a self-hosted application for downloading authorized EPUB, CBZ and audio files,
+  managing download queues, and exporting EPUB and audio files to a library.
+icon: https://media.sys.truenas.net/apps/bookfetch/icons/icon.svg
+categories:
+- media
+keywords:
+- books
+- audiobooks
+- opds
+home: https://github.com/NyxorLabs/BookFetch
+screenshots: []
+train: community
+truenas_name: bookfetch
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 2.1.0
+  questions_sha: 6a8251d68481cfc33ea3c692c059026c5b79e62a92a60df9558d2554526eacd5
+  commit: d264018e96a6faa01c1a16473e07d2fd70fbbd11
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/bookfetch
+notes: []
