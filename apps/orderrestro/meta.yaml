@@ -1,0 +1,25 @@
+title: OrderRestro
+description: OrderRestro is a free, open-source restaurant management system with point of sale, kitchen
+  display, tables, reservations, inventory and billing
+icon: https://media.sys.truenas.net/apps/orderrestro/icons/icon.png
+categories:
+- productivity
+keywords:
+- restaurant
+- pos
+- kitchen display
+- reservations
+home: https://github.com/Raktim94/orderrestro
+screenshots:
+- https://media.sys.truenas.net/apps/orderrestro/screenshots/screenshot1.png
+train: community
+truenas_name: orderrestro
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 1.48.0
+  questions_sha: 894939e9d0856eb123704f7db1037544680b88f432d5c7f006f276199bf7acf8
+  commit: 249bd1e925aaeaa843af3acf95f8c16b4ec07e0c
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/orderrestro
+notes: []

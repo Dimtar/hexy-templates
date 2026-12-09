@@ -1,0 +1,27 @@
+title: BrowserBox
+description: BrowserBox is remote browser isolation you host yourself. Web pages run in a Chrome on your
+  TrueNAS and only a stream of the page reaches the user's device. Commercial software, bring your own
+  license key.
+icon: https://media.sys.truenas.net/apps/browserbox/icons/icon.jpg
+categories:
+- productivity
+keywords:
+- browser
+- remote browser isolation
+- rbi
+- security
+- chrome
+home: https://browserbox.io
+screenshots:
+- https://media.sys.truenas.net/apps/browserbox/screenshots/screenshot1.png
+train: community
+truenas_name: browserbox
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 21.1.1
+  questions_sha: 5c70bc2a7674b1d888f71209882605d6c3fa026c95ef2b163f45bcfd45468528
+  commit: 249bd1e925aaeaa843af3acf95f8c16b4ec07e0c
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/browserbox
+notes: []

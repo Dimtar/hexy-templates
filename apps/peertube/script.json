@@ -1,8 +1,8 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS peertube 1.0.24"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS peertube 1.0.55"
   },
   "installation_questions": [
     {
@@ -39,6 +39,11 @@
       "snapshot": {"id": "config"}
     },
     {
+      "path": "$LOCATION(ApplicationsPerformance)/peertube/redis_data",
+      "owner": {"user": "apps"},
+      "snapshot": {"id": "redis_data"}
+    },
+    {
       "path": "$LOCATION(ApplicationsPerformance)/peertube/postgres_data",
       "owner": {"user": "netdata", "group": "docker"},
       "snapshot": {"id": "postgres_data"}
@@ -56,6 +61,7 @@
     "storage": {
       "data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/peertube/data)",
       "config": "$HOST_PATH($LOCATION(ApplicationsPerformance)/peertube/config)",
+      "redis_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/peertube/redis_data)",
       "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/peertube/postgres_data)",
       "additional_storage": [
         "$MOUNTED_HOST_PATH($LOCATION(Media), /media)"

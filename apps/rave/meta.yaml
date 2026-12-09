@@ -1,0 +1,25 @@
+title: Rave
+description: Rave is a self-hosted webmail that collects the mail of your other accounts into a mailbox
+  of your own, with filters, fast search (attachments too, with Apache Tika), a calendar and an installable
+  app.
+icon: https://media.sys.truenas.net/apps/rave/icons/icon.svg
+categories:
+- productivity
+keywords:
+- webmail
+- email
+- imap
+home: https://rave.sensnology.se
+screenshots:
+- https://media.sys.truenas.net/apps/rave/screenshots/screenshot1.webp
+train: community
+truenas_name: rave
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 0.10.4
+  questions_sha: 70c503e89914ee5ba9fce8c7c857ae1abd092f841dea40008e866807e9bb982f
+  commit: 249bd1e925aaeaa843af3acf95f8c16b4ec07e0c
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/rave
+notes: []
