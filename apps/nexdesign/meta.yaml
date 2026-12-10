@@ -1,0 +1,28 @@
+title: nexdesign
+description: Design posts, flyers, cards, slides and moving pictures from a thousand templates on your
+  own server, and download them as an image, PDF, PowerPoint or video.
+icon: https://media.sys.truenas.net/apps/nexdesign/icons/icon.png
+categories:
+- productivity
+keywords:
+- design
+- graphics
+- templates
+- flyer
+- presentation
+home: https://github.com/DerKezorm/nexdesign
+screenshots:
+- https://media.sys.truenas.net/apps/nexdesign/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/nexdesign/screenshots/screenshot2.png
+- https://media.sys.truenas.net/apps/nexdesign/screenshots/screenshot3.png
+train: community
+truenas_name: nexdesign
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 0.1.0
+  questions_sha: f2d869d81a6160ed040b7a6819e72181f9e9258b3f03468ae656aba307da524a
+  commit: cc2dc5a43ed2bbec32ff65ba2b7df58088e33ded
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/nexdesign
+notes: []
