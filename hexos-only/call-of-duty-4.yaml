@@ -3,4 +3,4 @@ icon: https://raw.githubusercontent.com/eshtek/hexos-app-catalog/prod/call-of-du
 categories:
 - games
 home: https://www.callofduty.com/
-description: ''
+description: "A dedicated server for Call of Duty 4: Modern Warfare multiplayer, using the community CoD4x server. You need your own copy of the game."

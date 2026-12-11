@@ -3,4 +3,4 @@ icon: https://raw.githubusercontent.com/eshtek/hexos-app-catalog/prod/dont-starv
 categories:
 - games
 home: https://www.klei.com/games/dont-starve-together
-description: ''
+description: "A dedicated server for Don't Starve Together, the co-op wilderness survival game. It needs a free server token from your Klei account."
