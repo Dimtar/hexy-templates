@@ -1,0 +1,25 @@
+title: zurg
+description: Serves a Real-Debrid library as a WebDAV folder that Plex, Jellyfin, Emby and Infuse read
+  like a normal drive.
+icon: https://media.sys.truenas.net/apps/zurg/icons/icon.png
+categories:
+- media
+keywords:
+- media
+- webdav
+- real-debrid
+- streaming
+home: https://zurg.debridmediamanager.com
+screenshots:
+- https://media.sys.truenas.net/apps/zurg/screenshots/screenshot1.png
+train: community
+truenas_name: zurg
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: v1.0.1
+  questions_sha: e3a4da25fb4359d309fac50e4e3dc12cd53343c10fbb2dea05f75773da5f3033
+  commit: ca83c6a5a95b0825d1431d02cde121bfaedeb645
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/zurg
+notes: []

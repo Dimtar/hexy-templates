@@ -1,0 +1,23 @@
+title: KnightLoader
+description: KnightLoader downloads from hosters, debrid services, torrents, Usenet and video sites in
+  one queue, fed from its web UI, a browser extension or a phone app.
+icon: https://media.sys.truenas.net/apps/knightloader/icons/icon.png
+categories:
+- media
+keywords:
+- download
+- debrid
+- yt-dlp
+home: https://github.com/junkerderprovinz/knightloader
+screenshots: []
+train: community
+truenas_name: knightloader
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 3.0.9
+  questions_sha: 2968ce6409216e94a0194b6581d40a3ab0dd04d212c4a33c46c4c59c23bea4d7
+  commit: ca83c6a5a95b0825d1431d02cde121bfaedeb645
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/knightloader
+notes: []

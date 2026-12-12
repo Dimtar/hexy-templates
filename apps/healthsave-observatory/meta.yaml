@@ -1,0 +1,27 @@
+title: HealthSave Observatory
+description: HealthSave Observatory is a self-hosted server and web dashboard for the Apple Health data
+  that the HealthSave iPhone app sends to it, stored in your own TimescaleDB database.
+icon: https://media.sys.truenas.net/apps/healthsave-observatory/icons/icon.png
+categories:
+- health
+keywords:
+- health
+- apple-health
+- healthkit
+- self-hosted
+- timescaledb
+home: https://healthsave.app/observatory/
+screenshots:
+- https://media.sys.truenas.net/apps/healthsave-observatory/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/healthsave-observatory/screenshots/screenshot2.png
+train: community
+truenas_name: healthsave-observatory
+status: draft
+managed: generated
+upstream:
+  version: 1.0.1
+  app_version: v1.6.2
+  questions_sha: 37c5641838c9489ada0c47ce4f4d90db2f97ea941cef5619c6e088bf911601f0
+  commit: ca83c6a5a95b0825d1431d02cde121bfaedeb645
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/healthsave-observatory
+notes: []

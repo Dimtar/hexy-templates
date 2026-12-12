@@ -1,0 +1,65 @@
+{
+  "version": 5,
+  "script": {
+    "version": "0.1.0",
+    "changeLog": "Auto-generated draft from TrueNAS healthsave-observatory 1.0.1"
+  },
+  "installation_questions": [
+    {
+      "question": "Api key",
+      "type": "password",
+      "key": "api_key",
+      "required": true
+    },
+    {
+      "question": "Web password",
+      "type": "password",
+      "key": "web_password",
+      "required": true
+    }
+  ],
+  "requirements": {
+    "locations": ["ApplicationsPerformance"],
+    "specifications": ["2CORE"],
+    "permissions": ["READ_WRITE_LOCATIONS"],
+    "ports": [30661, 30662]
+  },
+  "ensure_directories_exists": [
+    {"path": "$LOCATION(ApplicationsPerformance)"},
+    {
+      "path": "$LOCATION(ApplicationsPerformance)/healthsave-observatory"
+    },
+    {
+      "path": "$LOCATION(ApplicationsPerformance)/healthsave-observatory/web_data",
+      "owner": {"user": "apps"},
+      "snapshot": {"id": "web_data"}
+    },
+    {
+      "path": "$LOCATION(ApplicationsPerformance)/healthsave-observatory/genetics",
+      "owner": {"user": "apps"},
+      "snapshot": {"id": "genetics"}
+    },
+    {
+      "path": "$LOCATION(ApplicationsPerformance)/healthsave-observatory/postgres_data",
+      "owner": {"user": "netdata", "group": "docker"},
+      "snapshot": {"id": "postgres_data"}
+    }
+  ],
+  "app_values": {
+    "healthsave_observatory": {
+      "db_password": "$RANDOM_STRING(16)",
+      "api_key": "$QUESTION(api_key)",
+      "web_password": "$QUESTION(web_password)"
+    },
+    "storage": {
+      "web_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/healthsave-observatory/web_data)",
+      "genetics": "$HOST_PATH($LOCATION(ApplicationsPerformance)/healthsave-observatory/genetics)",
+      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/healthsave-observatory/postgres_data)"
+    },
+    "network": {
+      "web_port": {"bind_mode": "published", "port_number": 30661},
+      "api_port": {"bind_mode": "published", "port_number": 30662}
+    },
+    "resources": {"limits": {"cpus": 2, "memory": "$MEMORY(10%, 4096)"}}
+  }
+}
