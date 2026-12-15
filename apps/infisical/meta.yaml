@@ -1,0 +1,25 @@
+title: Infisical
+description: Infisical is an open-source platform for securing secrets, certificates, access and AI agents.
+icon: https://media.sys.truenas.net/apps/infisical/icons/icon.png
+categories:
+- security
+keywords:
+- secrets
+- secret management
+- environment variables
+- certificates
+- security
+home: https://infisical.com
+screenshots:
+- https://media.sys.truenas.net/apps/infisical/screenshots/screenshot1.png
+train: community
+truenas_name: infisical
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: v0.167.23
+  questions_sha: aa0bfd284630075305efdd6040136fdf2d52834de62acc07b9b4f6a412dc03f5
+  commit: 4a4888d96545d8b9baad0c0d5b15aa18cd29ff36
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/infisical
+notes: []

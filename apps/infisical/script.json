@@ -1,0 +1,43 @@
+{
+  "version": 5,
+  "script": {
+    "version": "0.1.0",
+    "changeLog": "Auto-generated draft from TrueNAS infisical 1.0.0"
+  },
+  "requirements": {
+    "locations": ["ApplicationsPerformance"],
+    "specifications": ["2CORE"],
+    "permissions": ["READ_WRITE_LOCATIONS"],
+    "ports": [30668]
+  },
+  "ensure_directories_exists": [
+    {"path": "$LOCATION(ApplicationsPerformance)"},
+    {"path": "$LOCATION(ApplicationsPerformance)/infisical"},
+    {
+      "path": "$LOCATION(ApplicationsPerformance)/infisical/postgres_data",
+      "owner": {"user": "netdata", "group": "docker"},
+      "snapshot": {"id": "postgres_data"}
+    },
+    {
+      "path": "$LOCATION(ApplicationsPerformance)/infisical/redis_data",
+      "snapshot": {"id": "redis_data"}
+    }
+  ],
+  "app_values": {
+    "infisical": {
+      "db_password": "$RANDOM_STRING(16)",
+      "redis_password": "$RANDOM_STRING(16)",
+      "encryption_key": "$RANDOM_STRING(32)",
+      "auth_secret": "$RANDOM_STRING(32)",
+      "site_url": "http://$SERVER_LAN_IP:30668"
+    },
+    "storage": {
+      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/infisical/postgres_data)",
+      "redis_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/infisical/redis_data)"
+    },
+    "network": {
+      "web_port": {"bind_mode": "published", "port_number": 30668}
+    },
+    "resources": {"limits": {"cpus": 2, "memory": "$MEMORY(10%, 4096)"}}
+  }
+}

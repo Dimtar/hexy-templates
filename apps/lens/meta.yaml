@@ -23,9 +23,9 @@ truenas_name: lens
 status: draft
 managed: generated
 upstream:
-  version: 1.2.19
-  app_version: backend-1.1.0
-  questions_sha: a294109edd2debd3e5f48ce82c2453610e379e2fb95748466f326eb773a4f3e8
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.2.39
+  app_version: backend-1.3.0
+  questions_sha: a05d052564ba974af9b660e133a61253fdba46459c6b74a27c290d2912967a8d
+  commit: 4a4888d96545d8b9baad0c0d5b15aa18cd29ff36
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/lens
 notes: []

@@ -1,0 +1,25 @@
+title: Questarr
+description: Questarr is a video game manager inspired by Sonarr and Radarr. It discovers, tracks and
+  downloads games through indexers and your download client.
+icon: https://media.sys.truenas.net/apps/questarr/icons/icon.png
+categories:
+- media
+keywords:
+- media
+- games
+home: https://github.com/Doezer/Questarr
+screenshots:
+- https://media.sys.truenas.net/apps/questarr/screenshots/screenshot1.jpg
+- https://media.sys.truenas.net/apps/questarr/screenshots/screenshot2.jpg
+- https://media.sys.truenas.net/apps/questarr/screenshots/screenshot3.jpg
+train: community
+truenas_name: questarr
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 1.7.1
+  questions_sha: 318b9c0c4022f3b2c50973b5e988e696ca29d73c6c7c47bb08c2f683a79adf4c
+  commit: 4a4888d96545d8b9baad0c0d5b15aa18cd29ff36
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/questarr
+notes: []

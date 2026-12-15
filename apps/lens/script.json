@@ -1,8 +1,8 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS lens 1.2.19"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS lens 1.2.39"
   },
   "installation_questions": [
     {
@@ -59,6 +59,7 @@
     "lens": {
       "db_password": "$RANDOM_STRING(16)",
       "redis_password": "$RANDOM_STRING(16)",
+      "jwt_secret": "$RANDOM_STRING(32)",
       "hostname": "$SERVER_LAN_IP",
       "frontend_url": "http://$SERVER_LAN_IP:30306",
       "api_url": "$QUESTION(api_url)",

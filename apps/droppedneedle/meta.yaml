@@ -19,9 +19,9 @@ truenas_name: droppedneedle
 status: draft
 managed: generated
 upstream:
-  version: 1.0.0
+  version: 1.0.1
   app_version: 3.4.0
-  questions_sha: 6b1085ac594d670c85c4fd6e4f9298d1ad55f9fc0ea258a12de70afb40cf01c6
-  commit: 3cd64c91d19299a385d95b3f9e1ddfc051119e36
+  questions_sha: 4e8662dabfe5baf4c2cb15c7c3189f3b34f23b49f28f27c6de5db3399946c649
+  commit: 4a4888d96545d8b9baad0c0d5b15aa18cd29ff36
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/droppedneedle
 notes: []

@@ -1,0 +1,28 @@
+title: nextrans
+description: Hand over files for a while on your own server. Drawers expire by themselves, shared with
+  accounts or through a link for guests, with a mailbox for files from others.
+icon: https://media.sys.truenas.net/apps/nextrans/icons/icon.png
+categories:
+- productivity
+keywords:
+- file-sharing
+- transfer
+- upload
+- self-hosted
+- drawers
+home: https://github.com/DerKezorm/nextrans
+screenshots:
+- https://media.sys.truenas.net/apps/nextrans/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/nextrans/screenshots/screenshot2.png
+- https://media.sys.truenas.net/apps/nextrans/screenshots/screenshot3.png
+train: community
+truenas_name: nextrans
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 0.1.0
+  questions_sha: eac40b8e981ec6df57b9a7d240739424e7821f78228a54fdd111d78b19e12ed5
+  commit: 4a4888d96545d8b9baad0c0d5b15aa18cd29ff36
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/nextrans
+notes: []

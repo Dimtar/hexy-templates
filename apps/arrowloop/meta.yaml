@@ -1,0 +1,23 @@
+title: ArrowLoop
+description: ArrowLoop keeps two folders in sync in both directions, lists every change before a run and
+  stops a run that would delete more than half the known files.
+icon: https://media.sys.truenas.net/apps/arrowloop/icons/icon.png
+categories:
+- storage
+keywords:
+- sync
+- rclone
+- webdav
+home: https://github.com/junkerderprovinz/arrowloop
+screenshots: []
+train: community
+truenas_name: arrowloop
+status: draft
+managed: generated
+upstream:
+  version: 1.0.1
+  app_version: 3.3.4
+  questions_sha: 278e0e500c7c52779f44923eb40d435c12d1c3732ba4ec997e0c595014080305
+  commit: 4a4888d96545d8b9baad0c0d5b15aa18cd29ff36
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/arrowloop
+notes: []

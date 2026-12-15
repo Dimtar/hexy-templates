@@ -1,0 +1,28 @@
+title: Kontolupe
+description: Kontolupe is a self-hosted dashboard for your comdirect bank accounts and depot with budgets,
+  forecasts, subscription radar and tax overview.
+icon: https://media.sys.truenas.net/apps/kontolupe/icons/icon.png
+categories:
+- financial
+keywords:
+- finance
+- budget
+- banking
+- comdirect
+- depot
+home: https://github.com/t0m5d1n3r/kontolupe-server
+screenshots:
+- https://media.sys.truenas.net/apps/kontolupe/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/kontolupe/screenshots/screenshot2.png
+- https://media.sys.truenas.net/apps/kontolupe/screenshots/screenshot3.png
+train: community
+truenas_name: kontolupe
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 1.1.0
+  questions_sha: 8e1cc2b011f77c60f388219054ade22391729857b685e2502a199253035a82f5
+  commit: 4a4888d96545d8b9baad0c0d5b15aa18cd29ff36
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/kontolupe
+notes: []

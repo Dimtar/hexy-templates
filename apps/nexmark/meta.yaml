@@ -1,0 +1,28 @@
+title: nexmark
+description: Collect links in lists and know when a page, a price or a word on it changes, or when the
+  page is gone; self-hosted, without AI, with a browser extension.
+icon: https://media.sys.truenas.net/apps/nexmark/icons/icon.png
+categories:
+- productivity
+keywords:
+- bookmarks
+- links
+- monitoring
+- archive
+- read-later
+home: https://github.com/DerKezorm/nexmark
+screenshots:
+- https://media.sys.truenas.net/apps/nexmark/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/nexmark/screenshots/screenshot2.png
+- https://media.sys.truenas.net/apps/nexmark/screenshots/screenshot3.png
+train: community
+truenas_name: nexmark
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 0.1.0
+  questions_sha: 01db72bc13b7a5c28ec8ee195fc2932953aa544cff8c5716702bbfe0267f36a5
+  commit: 4a4888d96545d8b9baad0c0d5b15aa18cd29ff36
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/nexmark
+notes: []

@@ -1,0 +1,27 @@
+title: Playarr
+description: Media dashboard that brings Plex, Sonarr, Radarr, TMDB and your download clients together,
+  with an in-browser player and synchronized watch parties.
+icon: https://media.sys.truenas.net/apps/playarr/icons/icon.svg
+categories:
+- media
+keywords:
+- media
+- plex
+- sonarr
+- radarr
+home: https://github.com/Drew-Chase/playarr
+screenshots:
+- https://media.sys.truenas.net/apps/playarr/screenshots/screenshot1.jpg
+- https://media.sys.truenas.net/apps/playarr/screenshots/screenshot2.jpg
+- https://media.sys.truenas.net/apps/playarr/screenshots/screenshot3.jpg
+train: community
+truenas_name: playarr
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 2.1.0
+  questions_sha: 1df5413941d1151f9f013cfd579dcec16c357e5998f7013278fd54b2dae5175f
+  commit: 4a4888d96545d8b9baad0c0d5b15aa18cd29ff36
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/playarr
+notes: []
