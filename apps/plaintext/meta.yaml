@@ -1,0 +1,24 @@
+title: Plaintext
+description: An end-to-end encrypted password manager server that only ever holds ciphertext.
+icon: https://media.sys.truenas.net/apps/plaintext/icons/icon.svg
+categories:
+- security
+keywords:
+- password manager
+- passkeys
+- encryption
+home: https://getplaintext.org
+screenshots:
+- https://media.sys.truenas.net/apps/plaintext/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/plaintext/screenshots/screenshot2.png
+train: community
+truenas_name: plaintext
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 0.1.8
+  questions_sha: c2e9a5c71989053b0a3798d1d7eb13bdffd982f2fefca0e84b5f08e22eadd140
+  commit: 3ffc586bfd73609277b4b63fa2ebf369ce41cb5b
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/plaintext
+notes: []

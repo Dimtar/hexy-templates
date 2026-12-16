@@ -1,0 +1,25 @@
+title: SoundTouch Presets
+description: Makes the preset buttons of Bose SoundTouch speakers play internet radio again, without the
+  Bose cloud.
+icon: https://media.sys.truenas.net/apps/soundtouch-presets/icons/icon.png
+categories:
+- media
+keywords:
+- bose
+- soundtouch
+- radio
+home: https://github.com/AustrianApps/soundtouch-presets
+screenshots:
+- https://media.sys.truenas.net/apps/soundtouch-presets/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/soundtouch-presets/screenshots/screenshot2.png
+train: community
+truenas_name: soundtouch-presets
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 1.3.0
+  questions_sha: 54b063aa67b0dc1d6c03551a6f67e66e9278cfe1ad7b14367048e6c57430bd82
+  commit: 3ffc586bfd73609277b4b63fa2ebf369ce41cb5b
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/soundtouch-presets
+notes: []

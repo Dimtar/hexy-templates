@@ -1,0 +1,28 @@
+title: Dell Multi-Fan Controller
+description: Control your entire Dell PowerEdge fleet from one container with a live Web UI, smart fan
+  curves/PID, Home Assistant MQTT, and Prometheus metrics.
+icon: https://media.sys.truenas.net/apps/dell-multi-fan-controller/icons/icon.svg
+categories:
+- monitoring
+keywords:
+- dell
+- poweredge
+- idrac
+- ipmi
+- fan
+- monitoring
+home: https://github.com/BlueBlock/dell-multi-fan-controller
+screenshots:
+- https://media.sys.truenas.net/apps/dell-multi-fan-controller/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/dell-multi-fan-controller/screenshots/screenshot2.png
+train: community
+truenas_name: dell-multi-fan-controller
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 1.13.1
+  questions_sha: 49fd14c0cdd309f1ee3f9d38c68cf90af720866553c091d3ef9b209f1bf71625
+  commit: 3ffc586bfd73609277b4b63fa2ebf369ce41cb5b
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/dell-multi-fan-controller
+notes: []
