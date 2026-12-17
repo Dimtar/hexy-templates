@@ -372,12 +372,17 @@ img { max-width: 100%; }
 
 /* customiser */
 .customise { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); margin: 0 0 22px; box-shadow: var(--shadow); }
-.customise[open] { border-color: var(--accent); }
+.customise { overflow: hidden; border-color: var(--accent); }
 .customise.is-changed { border-color: var(--storage); }
-.customise > summary { cursor: pointer; list-style: none; padding: 14px 18px; display: flex; flex-direction: column; gap: 2px; }
+.customise > summary { cursor: pointer; list-style: none; padding: 14px 18px; display: flex; flex-direction: column; gap: 2px;
+  background: linear-gradient(90deg, var(--accent), color-mix(in srgb, var(--accent) 70%, var(--storage))); color: var(--accent-text); }
+.customise > summary:hover { filter: brightness(1.08); }
+.customise > summary:focus-visible { outline: 3px solid var(--accent-text); outline-offset: -5px; }
+.customise > summary .cz-sub { color: inherit; opacity: 0.85; }
 .customise > summary::-webkit-details-marker { display: none; }
 .cz-title { font-weight: 700; display: flex; align-items: center; gap: 8px; }
-.cz-title::before { content: "▸"; color: var(--accent); transition: transform 0.15s; display: inline-block; }
+.cz-title { font-size: 1.05rem; }
+.cz-title::before { content: "▸"; color: inherit; transition: transform 0.15s; display: inline-block; }
 .customise[open] .cz-title::before { transform: rotate(90deg); }
 .cz-sub { font-size: 0.88rem; padding-left: 20px; }
 .customise-inner { padding: 0 18px 16px; border-top: 1px solid var(--border); }
