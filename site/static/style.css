@@ -369,3 +369,47 @@ img { max-width: 100%; }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* customiser */
+.customise { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); margin: 0 0 22px; box-shadow: var(--shadow); }
+.customise[open] { border-color: var(--accent); }
+.customise.is-changed { border-color: var(--storage); }
+.customise > summary { cursor: pointer; list-style: none; padding: 14px 18px; display: flex; flex-direction: column; gap: 2px; }
+.customise > summary::-webkit-details-marker { display: none; }
+.cz-title { font-weight: 700; display: flex; align-items: center; gap: 8px; }
+.cz-title::before { content: "▸"; color: var(--accent); transition: transform 0.15s; display: inline-block; }
+.customise[open] .cz-title::before { transform: rotate(90deg); }
+.cz-sub { font-size: 0.88rem; padding-left: 20px; }
+.customise-inner { padding: 0 18px 16px; border-top: 1px solid var(--border); }
+.cz-intro { font-size: 0.88rem; margin: 12px 0 4px; }
+.customise h3 { font-size: 0.98rem; margin: 18px 0 2px; }
+.cz-hint { font-size: 0.85rem; margin: 0 0 8px; }
+.cz-row { display: grid; grid-template-columns: minmax(160px, 240px) 1fr; gap: 4px 14px; align-items: center; padding: 7px 0; border-top: 1px dashed var(--border); }
+.cz-row:first-of-type { border-top: 0; }
+.cz-label { font-size: 0.9rem; font-weight: 600; }
+.cz-label code { font: 0.78rem var(--mono); color: var(--muted); font-weight: 400; }
+.cz-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; min-width: 0; }
+.cz-controls input, .cz-controls select { font: inherit; font-size: 0.9rem; color: var(--text); background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 5px 8px; min-width: 0; }
+.cz-controls input[type="text"] { flex: 1 1 160px; font-family: var(--mono); font-size: 0.85rem; }
+.cz-controls input.cz-mount { flex: 0 1 150px; }
+.cz-controls input.cz-num { width: 90px; }
+.cz-controls input:focus, .cz-controls select:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.cz-sep { color: var(--muted); font-size: 0.85rem; }
+.cz-preview, .cz-msg { grid-column: 2; font-size: 0.8rem; }
+.cz-preview { color: var(--muted); }
+.cz-msg:empty { display: none; }
+.cz-error input, .cz-error select { border-color: #dc2626; }
+.cz-error .cz-msg { color: #dc2626; font-weight: 600; }
+.cz-warn .cz-msg { color: var(--warning); }
+.btn-small { padding: 4px 10px; font-size: 0.82rem; background: var(--surface-2); color: var(--text); border-color: var(--border); }
+.btn-small:hover { border-color: var(--accent); }
+.cz-add { margin-top: 6px; }
+.cz-footer { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--border); }
+.customise-status { margin: 0; font-size: 0.88rem; color: var(--muted); }
+.customise-status.cz-good { color: var(--storage); font-weight: 600; }
+.customise-status.cz-bad { color: #dc2626; font-weight: 600; }
+.btn[disabled], .btn.disabled { opacity: 0.45; cursor: not-allowed; }
+@media (max-width: 600px) {
+  .cz-row { grid-template-columns: 1fr; }
+  .cz-preview, .cz-msg { grid-column: 1; }
+}

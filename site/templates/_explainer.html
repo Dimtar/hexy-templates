@@ -5,7 +5,7 @@
           <span class="code-title">{{ app.slug }}.json</span>
           <div class="code-actions">
             {% if app.hexos_only %}<a class="btn btn-ghost" href="{{ app.official_url }}">View on GitHub</a>
-            {% else %}<a class="btn btn-ghost" href="{{ base }}apps/{{ app.slug }}/{{ app.slug }}.json" download>Download</a>{% endif %}
+            {% else %}<a class="btn btn-ghost" id="download" href="{{ base }}apps/{{ app.slug }}/{{ app.slug }}.json" download="{{ app.slug }}.json">Download</a>{% endif %}
             <button class="btn btn-primary" type="button" id="copy">Copy script</button>
           </div>
         </div>

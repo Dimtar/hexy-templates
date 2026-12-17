@@ -53,7 +53,10 @@ jobs:
         id: validate
         if: steps.sync.outputs.changed == 'true'
         continue-on-error: true
-        run: python tools/validate.py
+        # The second check makes sure the in-browser customiser still handles every script.
+        run: |
+          python tools/validate.py
+          python tools/check_explain_js.py
 
       - name: Publish changes
         if: steps.sync.outputs.changed == 'true' && steps.validate.outcome == 'success'

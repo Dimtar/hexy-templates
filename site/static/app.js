@@ -3,8 +3,8 @@
 // inside the code pane and draws a connector from the box to the code.
 (function () {
   const code = document.getElementById("code");
-  const boxes = Array.from(document.querySelectorAll(".box"));
-  const lines = Array.from(code.querySelectorAll(".ln"));
+  let boxes = Array.from(document.querySelectorAll(".box"));
+  let lines = Array.from(code.querySelectorAll(".ln"));
   const connector = document.getElementById("connector");
   const path = connector.querySelector("path");
   let active = null;
@@ -64,7 +64,10 @@
     draw();
   }
 
-  boxes.forEach((box) => {
+  function bindBoxes() {
+    boxes.forEach(bindBox);
+  }
+  function bindBox(box) {
     box.addEventListener("mouseenter", () => activate(box, true));
     box.addEventListener("mouseleave", () => activate(pinned, false));
     box.addEventListener("focus", () => activate(box, true));
@@ -76,7 +79,21 @@
         code.closest(".code-card").scrollIntoView({ behavior: "smooth", block: "start" });
       }
     });
-  });
+  }
+  bindBoxes();
+
+  // The customiser replaces the script lines and boxes; pick up the new ones.
+  window.HexyApp = {
+    refresh() {
+      clearTimeout(revealTimer);
+      active = null;
+      pinned = null;
+      boxes = Array.from(document.querySelectorAll(".box"));
+      lines = Array.from(code.querySelectorAll(".ln"));
+      bindBoxes();
+      draw();
+    },
+  };
 
   const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
   const sideBySide = matchMedia("(min-width: 961px)");
@@ -142,8 +159,8 @@
   // Copy button. Falls back to selecting a hidden textarea when the async
   // clipboard API is unavailable (plain http, older browsers).
   const copy = document.getElementById("copy");
-  const raw = document.getElementById("raw").value;
   copy.addEventListener("click", async () => {
+    const raw = document.getElementById("raw").value;
     let ok = false;
     try {
       await navigator.clipboard.writeText(raw);

@@ -28,6 +28,8 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Validate install scripts
         run: python tools/validate.py
+      - name: Check the customiser handles every script
+        run: python tools/check_explain_js.py
       - name: Build site
         # Served at the root of https://hexytemplates.com (custom domain).
         run: python tools/build.py --base /

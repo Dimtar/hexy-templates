@@ -6,6 +6,7 @@ The site has three parts:
 
 - **App library** (`/`): search and filter all apps.
 - **App pages** (`/apps/<app>/`): the install script on the left. On the right are numbered boxes that explain each part of the script. Hovering a box highlights the lines it covers.
+- **Customiser**: a "Customise this script" panel on each app page. People can move the app's folders, add shared folders, change ports and set CPU and memory limits. The script and its boxes are rebuilt in the browser (`site/static/customise.js`), using `site/static/explain.js`, a JavaScript port of `tools/explain.py`. Nothing is sent anywhere.
 - **HexOS-only apps**: apps HexOS curates that aren't in the TrueNAS catalogue (mostly game servers). They get a card and a page that sends people to HexOS and explains HexOS's own script. That script is fetched when the site is built (and the site rebuilds daily), never stored in this repo.
 - **Install guide** (`/guide/`): step-by-step instructions with screenshots.
 - **Updates** (`/updates/`): a plain-language list of new and changed apps, built from merged sync pull requests.
@@ -24,6 +25,7 @@ updates/<date>.yaml      one file per merged sync; drives the Updates page
 hexos-only/<app>.yaml    HexOS-only app cards: title, icon, categories, link, your own description
 tools/generate.py        drafts a script from a TrueNAS app's questions.yaml
 tools/explain.py         turns a script into the plain-language boxes
+tools/check_explain_js.py checks explain.js matches explain.py on every script (run in CI); change the two together
 tools/sync.py            compares apps/ with upstream TrueNAS
 tools/validate.py        checks scripts against HexOS's install-script rules
 tools/build.py           builds the static site into dist/

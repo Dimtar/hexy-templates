@@ -5,6 +5,15 @@ title: Frequently asked questions
 intro: Quick answers about installing apps on HexOS with custom install scripts.
 
 questions:
+  - id: customise
+    q: Can I change where an app keeps its files, or which port it uses?
+    a:
+      - Yes. Open any app page and expand "Customise this script". You can move each of the app's
+        folders to a different HexOS storage location or subfolder, give it access to more of your
+        shared folders, change its ports, and set how much processor and memory it can use.
+      - The script and its explanations update as you go, and the site checks your changes against
+        HexOS's rules before you can copy or download the script. It all happens in your browser, so
+        nothing you type is sent anywhere.
   - id: updates
     q: Does HexOS still detect updates for apps it doesn't curate?
     a:

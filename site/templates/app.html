@@ -50,7 +50,24 @@
     <li><span>3</span><div>Paste, then press <b>Install</b> — <a href="{{ base }}guide/">full guide with screenshots</a></div></li>
   </ol>
 
+  <details class="customise" id="customise" hidden data-slug="{{ app.slug }}" data-title="{{ app.title }}" data-notes='{{ (m.notes or [])|tojson }}'>
+    <summary>
+      <span class="cz-title">Customise this script</span>
+      <span class="muted cz-sub">Change where {{ app.title }} keeps its files, add shared folders, or pick different ports and limits</span>
+    </summary>
+    <div class="customise-inner">
+      <p class="muted cz-intro">Everything happens in your browser. The script and its explanations below update as you go.</p>
+      <div class="customise-body"></div>
+      <div class="cz-footer">
+        <p class="customise-status" role="status" aria-live="polite"></p>
+        <button class="btn btn-small cz-reset" type="button">Reset to the original</button>
+      </div>
+    </div>
+  </details>
+
   {% include "_explainer.html" %}
 </div>
 {% endblock %}
-{% block scripts %}<script src="{{ base }}static/app.js?v={{ v }}"></script>{% endblock %}
+{% block scripts %}<script src="{{ base }}static/app.js?v={{ v }}"></script>
+<script src="{{ base }}static/explain.js?v={{ v }}"></script>
+<script src="{{ base }}static/customise.js?v={{ v }}"></script>{% endblock %}
