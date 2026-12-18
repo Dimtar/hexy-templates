@@ -14,10 +14,10 @@ truenas_name: hermes-agent
 status: draft
 managed: generated
 upstream:
-  version: 1.0.45
-  app_version: v0.23.4
-  questions_sha: 2cee10b4371d6dee415179f84cc1f8125f1c6c152995df0251721741ee3c4014
-  commit: 3b9ff7e3ce91946c351df743cb9b2e16dd1b03a1
+  version: 1.0.55
+  app_version: v1.0.7
+  questions_sha: 542892f08fe744c915b51afd32dc0f4e2560a50ee6372ebfdcfbd2f9fa4f27a4
+  commit: 09ab10ab120ab3a1aee6bb5ea6be993efb7e7f71
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/hermes-agent
 notes: []
 curated: true

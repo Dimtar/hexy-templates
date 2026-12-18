@@ -1,0 +1,27 @@
+title: TinyBench.Tools
+description: 'A toolbox of 100+ small tools that run in your browser: PDF, image, media, developer and
+  on-device AI tools.'
+icon: https://media.sys.truenas.net/apps/tinybench/icons/icon.svg
+categories:
+- productivity
+keywords:
+- tools
+- pdf
+- image
+- developer
+- privacy
+- offline
+home: https://tinybench.tools
+screenshots:
+- https://media.sys.truenas.net/apps/tinybench/screenshots/screenshot1.png
+train: community
+truenas_name: tinybench
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 1.6.0
+  questions_sha: 67974525edf252ac2f853fb71b303c1e82e055d891cab949192c871d78ba1fae
+  commit: 09ab10ab120ab3a1aee6bb5ea6be993efb7e7f71
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/tinybench
+notes: []

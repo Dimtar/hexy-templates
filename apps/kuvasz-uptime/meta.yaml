@@ -1,0 +1,25 @@
+title: Kuvasz Uptime
+description: Kuvasz is an open-source, self-hosted uptime & SSL monitoring service with status pages,
+  maintenance windows, a REST API and MCP server.
+icon: https://media.sys.truenas.net/apps/kuvasz-uptime/icons/icon.svg
+categories:
+- monitoring
+keywords:
+- uptime
+- monitoring
+- status-page
+- ssl
+home: https://kuvasz-uptime.dev
+screenshots:
+- https://media.sys.truenas.net/apps/kuvasz-uptime/screenshots/screenshot1.webp
+train: community
+truenas_name: kuvasz-uptime
+status: draft
+managed: generated
+upstream:
+  version: 1.0.1
+  app_version: 4.10.1
+  questions_sha: c1161b50c60ccb218633e39b59f1b961d306d2c842b118b9f79232cd8f6325e6
+  commit: 09ab10ab120ab3a1aee6bb5ea6be993efb7e7f71
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/kuvasz-uptime
+notes: []

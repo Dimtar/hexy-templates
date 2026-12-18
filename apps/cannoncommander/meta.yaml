@@ -1,0 +1,26 @@
+title: CannonCommander
+description: CannonCommander is a two-pane file manager in the browser that copies in background jobs,
+  moves deletes to a trash first and opens rclone remotes.
+icon: https://media.sys.truenas.net/apps/cannoncommander/icons/icon.png
+categories:
+- storage
+keywords:
+- file manager
+- rclone
+home: https://github.com/junkerderprovinz/cannoncommander
+screenshots:
+- https://media.sys.truenas.net/apps/cannoncommander/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/cannoncommander/screenshots/screenshot2.png
+- https://media.sys.truenas.net/apps/cannoncommander/screenshots/screenshot3.png
+- https://media.sys.truenas.net/apps/cannoncommander/screenshots/screenshot4.png
+train: community
+truenas_name: cannoncommander
+status: draft
+managed: generated
+upstream:
+  version: 1.0.2
+  app_version: 1.6.0
+  questions_sha: bc16de414e13524f728ea007c2c0e12af9cf730ee9f151b042e9ff3372d2f629
+  commit: 09ab10ab120ab3a1aee6bb5ea6be993efb7e7f71
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/cannoncommander
+notes: []

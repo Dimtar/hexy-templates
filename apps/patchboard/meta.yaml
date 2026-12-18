@@ -1,0 +1,26 @@
+title: Patchboard
+description: A start page and control center for a home server. Finds your Docker apps, shows what needs
+  attention, and puts the fix one click away.
+icon: https://media.sys.truenas.net/apps/patchboard/icons/icon.svg
+categories:
+- productivity
+keywords:
+- dashboard
+- startpage
+- homelab
+home: https://patchboard.run
+screenshots:
+- https://media.sys.truenas.net/apps/patchboard/screenshots/screenshot1.webp
+- https://media.sys.truenas.net/apps/patchboard/screenshots/screenshot2.webp
+- https://media.sys.truenas.net/apps/patchboard/screenshots/screenshot3.webp
+train: community
+truenas_name: patchboard
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 1.33.0
+  questions_sha: 51cb8bebee6462f5693397864512e6e23f9bc1313eff9656c5b6ec124a13e02a
+  commit: 09ab10ab120ab3a1aee6bb5ea6be993efb7e7f71
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/patchboard
+notes: []

@@ -1,8 +1,8 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS yuvomi 1.0.78"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS yuvomi 1.0.116"
   },
   "requirements": {
     "locations": ["ApplicationsPerformance", "ApplicationsCapacity"],
@@ -31,7 +31,6 @@
     }
   ],
   "app_values": {
-    "yuvomi": {"session_secret": "$RANDOM_STRING(32)"},
     "storage": {
       "data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/yuvomi/data)",
       "backups": "$HOST_PATH($LOCATION(ApplicationsCapacity)/yuvomi/backups)",

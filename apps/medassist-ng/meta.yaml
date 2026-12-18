@@ -1,0 +1,29 @@
+title: MedAssist-ng
+description: MedAssist-ng is a self-hosted medication tracker and planner with stock monitoring, intake
+  schedules and reminder notifications.
+icon: https://media.sys.truenas.net/apps/medassist-ng/icons/icon.png
+categories:
+- health
+keywords:
+- medication
+- health
+- reminders
+- pharmacy
+- inventory
+home: https://github.com/DanielVolz/medassist-ng
+screenshots:
+- https://media.sys.truenas.net/apps/medassist-ng/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/medassist-ng/screenshots/screenshot2.png
+- https://media.sys.truenas.net/apps/medassist-ng/screenshots/screenshot3.png
+- https://media.sys.truenas.net/apps/medassist-ng/screenshots/screenshot4.png
+train: community
+truenas_name: medassist-ng
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 1.37.0
+  questions_sha: daa205ec2bb1484341797ea0ba000e7a852752490bd1a86d66604d34c883ad1c
+  commit: 09ab10ab120ab3a1aee6bb5ea6be993efb7e7f71
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/medassist-ng
+notes: []

@@ -18,9 +18,9 @@ truenas_name: bulwark-webmail
 status: draft
 managed: generated
 upstream:
-  version: 1.0.17
-  app_version: 1.12.0
-  questions_sha: c63ce36e824b93db569daa9433ecf6ffc9678a0426ff5cb45f2926d1fc13e2cb
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.0.45
+  app_version: 1.23.0
+  questions_sha: ee09cd79e7e55fc4353efd60caa7a15744951f5824bd6d32cadde8f19b7e1cb8
+  commit: 09ab10ab120ab3a1aee6bb5ea6be993efb7e7f71
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/bulwark-webmail
 notes: []

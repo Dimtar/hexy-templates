@@ -1,0 +1,24 @@
+title: Rustatio
+description: Rustatio simulates BitTorrent client activity and tracker announces through a web interface.
+icon: https://media.sys.truenas.net/apps/rustatio/icons/icon.png
+categories:
+- networking
+keywords:
+- bittorrent
+- simulation
+home: https://github.com/takitsu21/rustatio
+screenshots:
+- https://media.sys.truenas.net/apps/rustatio/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/rustatio/screenshots/screenshot2.png
+- https://media.sys.truenas.net/apps/rustatio/screenshots/screenshot3.png
+train: community
+truenas_name: rustatio
+status: draft
+managed: generated
+upstream:
+  version: 1.0.1
+  app_version: 2.19.0
+  questions_sha: 898f54a3ab76710d38aa38a5c3f869928eaba937769034a659aef504b1023549
+  commit: 09ab10ab120ab3a1aee6bb5ea6be993efb7e7f71
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/rustatio
+notes: []
