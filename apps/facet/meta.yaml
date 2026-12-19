@@ -1,0 +1,25 @@
+title: Facet
+description: Facet is a self-hosted personal website and portfolio builder. Keep one profile and publish
+  different pages from it for the public, recruiters or clients.
+icon: https://media.sys.truenas.net/apps/facet/icons/icon.png
+categories:
+- productivity
+keywords:
+- portfolio
+- resume
+- website
+home: https://github.com/jesposito/Facet
+screenshots:
+- https://media.sys.truenas.net/apps/facet/screenshots/screenshot1.webp
+- https://media.sys.truenas.net/apps/facet/screenshots/screenshot2.webp
+train: community
+truenas_name: facet
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 3.9.0
+  questions_sha: 94836ca3fbce2b380c661d2187c3a56b4c0cd4dca61d85c51aa67569e307bdb9
+  commit: 7bcade0f52f08c6aea6179f2fe0f1c5f2fa2df4f
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/facet
+notes: []

@@ -7,5 +7,15 @@ new:
 - patchboard
 - rustatio
 - tinybench
+- dropoff
+- emuleqt
+- facet
+- immich-public-proxy
 regenerated:
 - yuvomi
+curated:
+- borgwarehouse
+- convertx
+- ntfy
+- open-speed-test
+- tiny-media-manager

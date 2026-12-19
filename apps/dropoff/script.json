@@ -1,0 +1,32 @@
+{
+  "version": 5,
+  "script": {
+    "version": "0.1.0",
+    "changeLog": "Auto-generated draft from TrueNAS dropoff 1.0.0"
+  },
+  "requirements": {
+    "locations": ["ApplicationsPerformance"],
+    "specifications": ["2CORE"],
+    "permissions": ["READ_WRITE_LOCATIONS"],
+    "ports": [30681]
+  },
+  "ensure_directories_exists": [
+    {"path": "$LOCATION(ApplicationsPerformance)"},
+    {"path": "$LOCATION(ApplicationsPerformance)/dropoff"},
+    {
+      "path": "$LOCATION(ApplicationsPerformance)/dropoff/data",
+      "owner": {"user": "apps"},
+      "snapshot": {"id": "data"}
+    }
+  ],
+  "app_values": {
+    "dropoff": {"base_url": "http://$SERVER_LAN_IP:30681"},
+    "storage": {
+      "data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/dropoff/data)"
+    },
+    "network": {
+      "web_port": {"bind_mode": "published", "port_number": 30681}
+    },
+    "resources": {"limits": {"cpus": 2, "memory": "$MEMORY(10%, 4096)"}}
+  }
+}

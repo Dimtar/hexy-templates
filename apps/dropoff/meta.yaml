@@ -1,0 +1,25 @@
+title: Dropoff
+description: Simple self-hosted file sharing with large uploads, plain folders on disk, and expiring links.
+icon: https://media.sys.truenas.net/apps/dropoff/icons/icon.png
+categories:
+- productivity
+keywords:
+- file sharing
+- file transfer
+- upload
+home: https://github.com/austinclamon/dropoff
+screenshots:
+- https://media.sys.truenas.net/apps/dropoff/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/dropoff/screenshots/screenshot2.png
+- https://media.sys.truenas.net/apps/dropoff/screenshots/screenshot3.png
+train: community
+truenas_name: dropoff
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 2026.12.1
+  questions_sha: b886b5feb9f7329d2e1644f64f126b6c10e83a1157ad452638f70d0da6c20325
+  commit: 7bcade0f52f08c6aea6179f2fe0f1c5f2fa2df4f
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/dropoff
+notes: []

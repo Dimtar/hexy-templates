@@ -1,0 +1,27 @@
+title: eMule Qt
+description: eMule Qt is a cross-platform eMule client for the eD2K and Kad networks, with BitTorrent,
+  Usenet and a web UI. The desktop GUI runs in the browser via noVNC.
+icon: https://media.sys.truenas.net/apps/emuleqt/icons/icon.png
+categories:
+- media
+keywords:
+- emule
+- ed2k
+- kad
+- p2p
+- download
+- torrent
+home: https://emule-qt.org/
+screenshots:
+- https://media.sys.truenas.net/apps/emuleqt/screenshots/screenshot1.png
+train: community
+truenas_name: emuleqt
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 0.8.23
+  questions_sha: 2e700fb316ba5e1e1ff200844ae2e9ad6a6c5b8faaa72554ecb45c6e6d82de80
+  commit: 7bcade0f52f08c6aea6179f2fe0f1c5f2fa2df4f
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/emuleqt
+notes: []

@@ -1,0 +1,24 @@
+title: Immich Public Proxy
+description: Share your Immich photos and albums publicly without exposing your Immich instance to the
+  internet.
+icon: https://media.sys.truenas.net/apps/immich-public-proxy/icons/icon.svg
+categories:
+- media
+keywords:
+- media
+- immich
+- sharing
+home: https://github.com/alangrainger/immich-public-proxy
+screenshots:
+- https://media.sys.truenas.net/apps/immich-public-proxy/screenshots/screenshot1.webp
+train: community
+truenas_name: immich-public-proxy
+status: draft
+managed: generated
+upstream:
+  version: 1.0.1
+  app_version: 4.3.0
+  questions_sha: 4b46181a4832248e03202702b3bb23e5f831a1714d08bbad867f3159bf10f49f
+  commit: 7bcade0f52f08c6aea6179f2fe0f1c5f2fa2df4f
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/immich-public-proxy
+notes: []
