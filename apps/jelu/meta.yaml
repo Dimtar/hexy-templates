@@ -15,9 +15,9 @@ truenas_name: jelu
 status: draft
 managed: generated
 upstream:
-  version: 1.1.20
-  app_version: 0.87.3
-  questions_sha: 552816ae2d29714daef839f2763414ddb4e666e07a946e0320f8114b7fcfd459
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.36
+  app_version: 0.90.5
+  questions_sha: 85ce5957c28aa84c6c842f1df1ee0927eb565c52a0301258f99ff8fd52a7f487
+  commit: 7b242f6b3635730f67c5b374f4554526365865f5
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/jelu
 notes: []

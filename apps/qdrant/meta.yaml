@@ -18,9 +18,9 @@ truenas_name: qdrant
 status: draft
 managed: generated
 upstream:
-  version: 1.0.11
-  app_version: v1.19.1
-  questions_sha: 90b3db58f2ba141e348b1108dfd9276fdb7b01c05bcaae60cf7df6c1a16cf3e4
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.0.30
+  app_version: v1.21.0
+  questions_sha: 4d6399e074a256485f501649fc501e171cef8d0291844ab65087fc6849f380ed
+  commit: 7b242f6b3635730f67c5b374f4554526365865f5
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/qdrant
 notes: []

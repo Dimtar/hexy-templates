@@ -17,10 +17,10 @@ truenas_name: radarr
 status: draft
 managed: generated
 upstream:
-  version: 1.4.18
-  app_version: 6.4.4.10685
-  questions_sha: d66d99e79521d5ad89c00648005128acfbab1610036016b794fdfb1c4dc54032
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.4.36
+  app_version: 7.1.1.11035
+  questions_sha: b01878d1f09c4dcaabdba5eba57117c0b657adf94016b6a88d01a1fda15199b8
+  commit: 7b242f6b3635730f67c5b374f4554526365865f5
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/radarr
 notes: []
 curated: true

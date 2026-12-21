@@ -13,9 +13,9 @@ truenas_name: cleanuparr
 status: draft
 managed: generated
 upstream:
-  version: 1.1.38
-  app_version: 2.10.8
-  questions_sha: 8443e1250d23e34be12b6cc0a42eca67d178505f85aeca4fb62c78b276b25330
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.56
+  app_version: 2.11.3
+  questions_sha: 09cc25a05ce39bfca25b80638db7312f4c1558ec89a9c9e88a187054d075b85e
+  commit: 7b242f6b3635730f67c5b374f4554526365865f5
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/cleanuparr
 notes: []

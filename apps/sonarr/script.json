@@ -1,14 +1,14 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS sonarr 1.3.21"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS sonarr 1.3.46"
   },
   "requirements": {
     "locations": ["ApplicationsPerformance", "Media"],
     "specifications": ["2CORE"],
     "permissions": ["READ_WRITE_LOCATIONS"],
-    "ports": [30113]
+    "ports": [30113, 31090]
   },
   "ensure_directories_exists": [
     {"path": "$LOCATION(ApplicationsPerformance)"},
@@ -28,7 +28,8 @@
       ]
     },
     "network": {
-      "web_port": {"bind_mode": "published", "port_number": 30113}
+      "web_port": {"bind_mode": "published", "port_number": 30113},
+      "https_port": {"bind_mode": "published", "port_number": 31090}
     },
     "resources": {"limits": {"cpus": 2, "memory": "$MEMORY(10%, 4096)"}}
   }
