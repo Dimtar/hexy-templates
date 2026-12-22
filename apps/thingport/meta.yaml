@@ -1,0 +1,26 @@
+title: Thingport
+description: A self-hosted library that imports, organises, designs, and never loses your favourite 3D
+  print models.
+icon: https://media.sys.truenas.net/apps/thingport/icons/icon.png
+categories:
+- productivity
+keywords:
+- 3d-printing
+- models
+- library
+home: https://thingport.net/
+screenshots:
+- https://media.sys.truenas.net/apps/thingport/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/thingport/screenshots/screenshot2.png
+- https://media.sys.truenas.net/apps/thingport/screenshots/screenshot3.png
+train: community
+truenas_name: thingport
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 1.10.1
+  questions_sha: e40463689fa5a710ee6b589718512c1391d9c750366b76d07ba88c710d7b1b71
+  commit: 06585ad22fb98845f0fa5120cec4f0a3f6f4c550
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/thingport
+notes: []

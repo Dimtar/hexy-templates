@@ -1,0 +1,24 @@
+title: Hydra Torrent
+description: Hydra Torrent is a torrent client that searches, downloads and files movies and shows into
+  your Plex or Jellyfin library, with a built-in WireGuard VPN and kill switch.
+icon: https://media.sys.truenas.net/apps/hydra-torrent/icons/icon.png
+categories:
+- media
+keywords:
+- media
+- torrent
+- download
+home: https://hydratorrent.org/
+screenshots:
+- https://media.sys.truenas.net/apps/hydra-torrent/screenshots/screenshot1.png
+train: community
+truenas_name: hydra-torrent
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 1.6.2
+  questions_sha: da1cedffb3ce38cf04cff2bb260ca5fec23b1b4a96112c37390f26575990b20b
+  commit: 06585ad22fb98845f0fa5120cec4f0a3f6f4c550
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/hydra-torrent
+notes: []

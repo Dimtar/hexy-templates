@@ -1,0 +1,27 @@
+title: Lithium
+description: Lithium is a media server for movies, shows and music, with apps for desktop, phones and
+  TVs.
+icon: https://media.sys.truenas.net/apps/lithium/icons/icon.png
+categories:
+- media
+keywords:
+- media
+- movies
+- series
+- music
+- streaming
+home: https://lithium.stream
+screenshots:
+- https://media.sys.truenas.net/apps/lithium/screenshots/screenshot1.jpg
+- https://media.sys.truenas.net/apps/lithium/screenshots/screenshot2.jpg
+train: community
+truenas_name: lithium
+status: draft
+managed: generated
+upstream:
+  version: 1.0.1
+  app_version: 0.9.7
+  questions_sha: e4c43720505833bd59b8fcff85b611ff93f020cb8041c3a3285330c4b7bfb9c7
+  commit: 06585ad22fb98845f0fa5120cec4f0a3f6f4c550
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/lithium
+notes: []
