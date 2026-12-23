@@ -1,0 +1,35 @@
+{
+  "version": 5,
+  "script": {
+    "version": "0.1.0",
+    "changeLog": "Auto-generated draft from TrueNAS lunetka 1.0.0"
+  },
+  "requirements": {
+    "locations": ["ApplicationsPerformance"],
+    "specifications": ["2CORE"],
+    "permissions": ["READ_WRITE_LOCATIONS"],
+    "ports": [30688]
+  },
+  "ensure_directories_exists": [
+    {"path": "$LOCATION(ApplicationsPerformance)"},
+    {"path": "$LOCATION(ApplicationsPerformance)/lunetka"},
+    {
+      "path": "$LOCATION(ApplicationsPerformance)/lunetka/data",
+      "snapshot": {"id": "data"}
+    },
+    {
+      "path": "$LOCATION(ApplicationsPerformance)/lunetka/tailscale_socket",
+      "snapshot": {"id": "tailscale_socket"}
+    }
+  ],
+  "app_values": {
+    "storage": {
+      "data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/lunetka/data)",
+      "tailscale_socket": "$HOST_PATH($LOCATION(ApplicationsPerformance)/lunetka/tailscale_socket)"
+    },
+    "network": {
+      "web_port": {"bind_mode": "published", "port_number": 30688}
+    },
+    "resources": {"limits": {"cpus": 2, "memory": "$MEMORY(10%, 4096)"}}
+  }
+}

@@ -1,0 +1,28 @@
+title: LuNetka
+description: A live map of your home network with monitoring. A short wizard finds your devices and draws
+  the topology; then it shows which device is up, how fast each link is and what changed.
+icon: https://media.sys.truenas.net/apps/lunetka/icons/icon.svg
+categories:
+- monitoring
+keywords:
+- network
+- topology
+- map
+- monitoring
+- homelab
+home: https://github.com/oskar-stierand/lunetka
+screenshots:
+- https://media.sys.truenas.net/apps/lunetka/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/lunetka/screenshots/screenshot2.png
+- https://media.sys.truenas.net/apps/lunetka/screenshots/screenshot3.png
+train: community
+truenas_name: lunetka
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 0.9.12
+  questions_sha: fb2cf3a35e646e4b7c6c20f3bef60d1d7f8dc16c4972aca5e078f4974add4573
+  commit: 601110f85f860d12e42548166efd9aae3db834d5
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/lunetka
+notes: []

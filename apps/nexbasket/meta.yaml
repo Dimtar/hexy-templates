@@ -1,0 +1,29 @@
+title: nexbasket
+description: Shared shopping lists for a family or a small group, an alternative to Bring. Type what you
+  need and the icon finds itself; lists are shared with other accounts and follow on every device at once.
+icon: https://media.sys.truenas.net/apps/nexbasket/icons/icon.png
+categories:
+- productivity
+keywords:
+- shopping-list
+- groceries
+- bring-alternative
+- self-hosted
+- family
+home: https://github.com/DerKezorm/nexbasket
+screenshots:
+- https://media.sys.truenas.net/apps/nexbasket/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/nexbasket/screenshots/screenshot2.png
+- https://media.sys.truenas.net/apps/nexbasket/screenshots/screenshot3.png
+- https://media.sys.truenas.net/apps/nexbasket/screenshots/screenshot4.png
+train: community
+truenas_name: nexbasket
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 0.1.0
+  questions_sha: d773a4cf1df67f37a392b83da73e1034cbf9da11f83f50f0fc483376ff4566da
+  commit: 601110f85f860d12e42548166efd9aae3db834d5
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/nexbasket
+notes: []
