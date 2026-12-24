@@ -1,0 +1,24 @@
+title: LineDrive
+description: LineDrive is a DVR and program guide for HDHomeRun tuners.
+icon: https://media.sys.truenas.net/apps/linedrive/icons/icon.svg
+categories:
+- media
+keywords:
+- dvr
+- hdhomerun
+- livetv
+- recording
+- guide
+home: https://github.com/HansDandle/LineDrive
+screenshots: []
+train: community
+truenas_name: linedrive
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 4.3.1
+  questions_sha: 886da227e3a0294382e5857ad400bf5f0a078fcad82aa4f02227443c0c9a7263
+  commit: bb69d5aba9cda226c78474efc2ac51560f3923bb
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/linedrive
+notes: []

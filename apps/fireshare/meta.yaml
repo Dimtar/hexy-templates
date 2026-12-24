@@ -14,9 +14,9 @@ truenas_name: fireshare
 status: draft
 managed: generated
 upstream:
-  version: 1.1.39
-  app_version: 1.8.5
-  questions_sha: 4bbcaf43d03245aba7dc6d99ac8408f2f52dbb3731e2ef9a297acab9ec20201a
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.58
+  app_version: 2.0.0
+  questions_sha: 0eddba9cacccb74b505e8bf6243443b6bb92b2d3361c921cdd6c08f1a255f05f
+  commit: bb69d5aba9cda226c78474efc2ac51560f3923bb
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/fireshare
 notes: []

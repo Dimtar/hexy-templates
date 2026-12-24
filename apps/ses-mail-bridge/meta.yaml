@@ -1,0 +1,23 @@
+title: SES Mail Bridge
+description: Receive the mail of your domain through Amazon SES and deliver it to a local mail server,
+  without opening port 25 at home.
+icon: https://media.sys.truenas.net/apps/ses-mail-bridge/icons/icon.svg
+categories:
+- productivity
+keywords:
+- email
+- smtp
+- aws
+home: https://github.com/sth2258/ses-mail-bridge
+screenshots: []
+train: community
+truenas_name: ses-mail-bridge
+status: draft
+managed: generated
+upstream:
+  version: 1.0.1
+  app_version: 0.1.1
+  questions_sha: 6ce465b85bb1cd94b6cf8e89879e09286ebee2ae3b706290505ffc9f0054a744
+  commit: bb69d5aba9cda226c78474efc2ac51560f3923bb
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/ses-mail-bridge
+notes: []

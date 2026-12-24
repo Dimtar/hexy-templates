@@ -1,0 +1,26 @@
+title: Memento
+description: Memento is a note-taking app with notebooks, tasks, a journal and optional AI that finds
+  notes by meaning.
+icon: https://media.sys.truenas.net/apps/memento/icons/icon.png
+categories:
+- productivity
+keywords:
+- notes
+- journal
+- tasks
+- markdown
+- knowledge-base
+home: https://memento-note.com
+screenshots:
+- https://media.sys.truenas.net/apps/memento/screenshots/screenshot1.png
+train: community
+truenas_name: memento
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 1.2.2
+  questions_sha: 3d6db74f13c117afb02c14d05e93a7c7b22eb9b1d59a9c4575abf2808566c746
+  commit: bb69d5aba9cda226c78474efc2ac51560f3923bb
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/memento
+notes: []

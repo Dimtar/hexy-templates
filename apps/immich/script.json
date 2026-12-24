@@ -1,11 +1,15 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS immich 1.14.44"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS immich 1.14.86"
   },
   "requirements": {
-    "locations": ["ApplicationsPerformance", "Media"],
+    "locations": [
+      "ApplicationsPerformance",
+      "ApplicationsCapacity",
+      "Media"
+    ],
     "specifications": ["2CORE"],
     "permissions": ["READ_WRITE_LOCATIONS"],
     "ports": [30041]
@@ -13,10 +17,17 @@
   "ensure_directories_exists": [
     {"path": "$LOCATION(ApplicationsPerformance)"},
     {"path": "$LOCATION(ApplicationsPerformance)/immich"},
+    {"path": "$LOCATION(ApplicationsCapacity)"},
+    {"path": "$LOCATION(ApplicationsCapacity)/immich"},
     {"path": "$LOCATION(Media)", "network_share": true},
     {
       "path": "$LOCATION(ApplicationsPerformance)/immich/data",
+      "owner": {"user": "apps"},
       "snapshot": {"id": "data"}
+    },
+    {
+      "path": "$LOCATION(ApplicationsCapacity)/immich/cache",
+      "owner": {"user": "apps"}
     },
     {
       "path": "$LOCATION(ApplicationsPerformance)/immich/postgres_data",
@@ -31,6 +42,7 @@
     },
     "storage": {
       "data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/immich/data)",
+      "cache": "$HOST_PATH($LOCATION(ApplicationsCapacity)/immich/cache)",
       "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/immich/postgres_data)",
       "additional_storage": [
         "$MOUNTED_HOST_PATH($LOCATION(Media), /media)"

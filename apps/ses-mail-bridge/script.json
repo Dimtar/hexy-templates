@@ -1,0 +1,37 @@
+{
+  "version": 5,
+  "script": {
+    "version": "0.1.0",
+    "changeLog": "Auto-generated draft from TrueNAS ses-mail-bridge 1.0.1"
+  },
+  "installation_questions": [
+    {
+      "question": "Queue url",
+      "type": "text",
+      "key": "queue_url",
+      "required": true
+    },
+    {
+      "question": "Aws access key id",
+      "type": "text",
+      "key": "aws_access_key_id",
+      "required": true
+    },
+    {
+      "question": "Smtp host",
+      "type": "text",
+      "key": "smtp_host",
+      "required": true
+    }
+  ],
+  "requirements": {"locations": [], "specifications": ["2CORE"]},
+  "app_values": {
+    "ses_mail_bridge": {
+      "queue_url": "$QUESTION(queue_url)",
+      "aws_access_key_id": "$QUESTION(aws_access_key_id)",
+      "aws_secret_access_key": "$RANDOM_STRING(32)",
+      "smtp_host": "$QUESTION(smtp_host)"
+    },
+    "resources": {"limits": {"cpus": 2, "memory": "$MEMORY(10%, 4096)"}}
+  }
+}

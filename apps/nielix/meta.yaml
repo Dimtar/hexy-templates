@@ -1,0 +1,28 @@
+title: Nielix
+description: Nielix is a media server for your own films, series, music, photos and live TV, with apps
+  for Android, Android TV and the web.
+icon: https://media.sys.truenas.net/apps/nielix/icons/icon.png
+categories:
+- media
+keywords:
+- entertainment
+- movies
+- series
+- tv
+- media
+- streaming
+home: https://nielix.net/
+screenshots:
+- https://media.sys.truenas.net/apps/nielix/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/nielix/screenshots/screenshot2.png
+train: community
+truenas_name: nielix
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 0.4.4
+  questions_sha: 8f12ae602c4cfdbbdd368937d166f4895d0b1d7eee7c00cca841250f90b87c19
+  commit: bb69d5aba9cda226c78474efc2ac51560f3923bb
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/nielix
+notes: []

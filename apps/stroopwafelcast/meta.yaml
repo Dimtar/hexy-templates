@@ -1,0 +1,29 @@
+title: StroopwafelCast
+description: StroopwafelCast is a self-hosted media server for movies, TV shows, music, live TV and radio.
+icon: https://media.sys.truenas.net/apps/stroopwafelcast/icons/icon.svg
+categories:
+- media
+keywords:
+- media
+- movies
+- series
+- music
+- tv
+- radio
+- streaming
+home: https://stroopwafelcast.org/
+screenshots:
+- https://media.sys.truenas.net/apps/stroopwafelcast/screenshots/screenshot1.jpg
+- https://media.sys.truenas.net/apps/stroopwafelcast/screenshots/screenshot2.jpg
+- https://media.sys.truenas.net/apps/stroopwafelcast/screenshots/screenshot3.jpg
+train: community
+truenas_name: stroopwafelcast
+status: draft
+managed: generated
+upstream:
+  version: 1.0.1
+  app_version: 0.9.15
+  questions_sha: 0a8cf1592f0d4e883e753e38d82ef05e6f5ac04c589a831bf058efc7d060ca56
+  commit: bb69d5aba9cda226c78474efc2ac51560f3923bb
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/stroopwafelcast
+notes: []

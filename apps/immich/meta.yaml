@@ -13,10 +13,10 @@ truenas_name: immich
 status: draft
 managed: generated
 upstream:
-  version: 1.14.44
-  app_version: v3.2.4
-  questions_sha: 06902d73dfb3983b149cb6b7209d1df07fa01d103b33bfa00d612a8ea8810a98
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.14.86
+  app_version: v4.0.1
+  questions_sha: 31d5425e06cf527f703220bf327c12130e7f2521a76afb9ca6cc3f096fdd91ea
+  commit: bb69d5aba9cda226c78474efc2ac51560f3923bb
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/immich
 notes: []
 curated: true
