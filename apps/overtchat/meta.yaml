@@ -1,0 +1,25 @@
+title: OvertChat
+description: OvertChat is a self-hosted chat app for local and hosted AI models, with web, desktop, Android
+  and iOS clients.
+icon: https://media.sys.truenas.net/apps/overtchat/icons/icon.png
+categories:
+- ai
+keywords:
+- ai
+- llm
+- chat
+- ollama
+home: https://overtchat.com
+screenshots:
+- https://media.sys.truenas.net/apps/overtchat/screenshots/screenshot1.png
+train: community
+truenas_name: overtchat
+status: draft
+managed: generated
+upstream:
+  version: 1.0.1
+  app_version: 0.41.0
+  questions_sha: ce2e34f3a5c036357818708a27d275a1c426b1338adc7818926e1f01c60fa39f
+  commit: 04c22b7a87b0266980c45157a893c3b06d9d47fc
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/overtchat
+notes: []

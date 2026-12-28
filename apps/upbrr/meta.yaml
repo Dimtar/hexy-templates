@@ -1,0 +1,24 @@
+title: upbrr
+description: upbrr is a self-hosted application for preparing and submitting releases to private trackers.
+icon: https://media.sys.truenas.net/apps/upbrr/icons/icon.png
+categories:
+- media
+keywords:
+- media
+- torrent
+- private-tracker
+- upload
+home: https://github.com/autobrr/upbrr
+screenshots:
+- https://media.sys.truenas.net/apps/upbrr/screenshots/screenshot1.png
+train: community
+truenas_name: upbrr
+status: draft
+managed: generated
+upstream:
+  version: 1.0.1
+  app_version: 0.4.2
+  questions_sha: 2d83e4b8fbecaf6cace8339b0ea10ce1c6ea83e136d88b9c6d6ee4bd2345abe4
+  commit: 04c22b7a87b0266980c45157a893c3b06d9d47fc
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/upbrr
+notes: []

@@ -1,0 +1,27 @@
+title: Spyglass
+description: Spyglass is a request app for Jellyfin that gives every guest their own storage budget.
+icon: https://media.sys.truenas.net/apps/spyglass/icons/icon.svg
+categories:
+- media
+keywords:
+- media
+- jellyfin
+- requests
+- radarr
+- sonarr
+home: https://github.com/laith-droid/spyglass-for-jellyfin
+screenshots:
+- https://media.sys.truenas.net/apps/spyglass/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/spyglass/screenshots/screenshot2.png
+- https://media.sys.truenas.net/apps/spyglass/screenshots/screenshot3.png
+train: community
+truenas_name: spyglass
+status: draft
+managed: generated
+upstream:
+  version: 1.0.2
+  app_version: 1.18.0
+  questions_sha: c98e4d13becf1bd0b33a25064097b0f0194f80c5e719a6e39d0f0e1e3efb9b8b
+  commit: 04c22b7a87b0266980c45157a893c3b06d9d47fc
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/spyglass
+notes: []

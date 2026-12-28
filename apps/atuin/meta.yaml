@@ -1,0 +1,24 @@
+title: Atuin
+description: Sync server for Atuin, which keeps your shell history searchable and end-to-end encrypted
+  across machines.
+icon: https://media.sys.truenas.net/apps/atuin/icons/icon.svg
+categories:
+- productivity
+keywords:
+- shell
+- history
+- sync
+- terminal
+home: https://atuin.sh
+screenshots: []
+train: community
+truenas_name: atuin
+status: draft
+managed: generated
+upstream:
+  version: 1.0.2
+  app_version: 18.29.0
+  questions_sha: f41b7f667eefb6fbc5c34e9fdff03c024bcab7ae56a02593f478f6ac8a548a05
+  commit: 04c22b7a87b0266980c45157a893c3b06d9d47fc
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/atuin
+notes: []

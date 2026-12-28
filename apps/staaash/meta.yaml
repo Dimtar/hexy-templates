@@ -1,0 +1,28 @@
+title: Staaash
+description: A free, open-source file drive you run on your own server. Open any file in the browser,
+  share it with a link, and sync folders with your computer.
+icon: https://media.sys.truenas.net/apps/staaash/icons/icon.svg
+categories:
+- storage
+keywords:
+- files
+- drive
+- cloud-storage
+- sync
+- sharing
+home: https://staaash.org
+screenshots:
+- https://media.sys.truenas.net/apps/staaash/screenshots/screenshot1.jpg
+- https://media.sys.truenas.net/apps/staaash/screenshots/screenshot2.jpg
+- https://media.sys.truenas.net/apps/staaash/screenshots/screenshot3.jpg
+train: community
+truenas_name: staaash
+status: draft
+managed: generated
+upstream:
+  version: 1.0.3
+  app_version: v2.3.0
+  questions_sha: 61221ace47c69877e905fe3ea192e04a967f39404a59adff69b6aa6d29946804
+  commit: 04c22b7a87b0266980c45157a893c3b06d9d47fc
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/staaash
+notes: []

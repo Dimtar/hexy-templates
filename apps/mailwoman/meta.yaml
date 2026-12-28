@@ -1,0 +1,23 @@
+title: Mailwoman
+description: Mailwoman is a self-hosted postal-address parser and geocoder HTTP API.
+icon: https://media.sys.truenas.net/apps/mailwoman/icons/icon.svg
+categories:
+- productivity
+keywords:
+- geocoding
+- geocoder
+- address-parsing
+- postal-address
+home: https://mailwoman.post
+screenshots: []
+train: community
+truenas_name: mailwoman
+status: draft
+managed: generated
+upstream:
+  version: 1.0.1
+  app_version: 14.0.1-distroless
+  questions_sha: 84011a4aead22d3eb02072591f3cbd85a6fafd9f8a1bb56d5e3d158bbfca0964
+  commit: 04c22b7a87b0266980c45157a893c3b06d9d47fc
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/mailwoman
+notes: []

@@ -1,0 +1,27 @@
+title: Magic Frame
+description: Self-hosted home display that combines a photo frame, family board and Home Assistant dashboard.
+icon: https://media.sys.truenas.net/apps/magic-frame/icons/icon.svg
+categories:
+- productivity
+keywords:
+- dashboard
+- photo frame
+- home assistant
+- calendar
+- kiosk
+home: https://magicframe.dev
+screenshots:
+- https://media.sys.truenas.net/apps/magic-frame/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/magic-frame/screenshots/screenshot2.png
+- https://media.sys.truenas.net/apps/magic-frame/screenshots/screenshot3.png
+train: community
+truenas_name: magic-frame
+status: draft
+managed: generated
+upstream:
+  version: 1.0.3
+  app_version: 1.5.18
+  questions_sha: b5a73ed529cee8c625e46c6c9ce87ad102e50e4d57fed270718aad38eec4869e
+  commit: 04c22b7a87b0266980c45157a893c3b06d9d47fc
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/magic-frame
+notes: []

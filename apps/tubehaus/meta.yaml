@@ -15,9 +15,9 @@ truenas_name: tubehaus
 status: draft
 managed: generated
 upstream:
-  version: 1.0.4
-  app_version: 1.6.3
-  questions_sha: 6a95c86a70978a3ccc2fc7baed70a02999488f281732974814a44f8fa0f32e0c
-  commit: de4ea4f14311b64494dc28debd7cc0b44c337df3
+  version: 1.0.21
+  app_version: 3.1.1
+  questions_sha: 951058bca9a2881f288cd316447d8a7e62619f8d3755f41feb947689638c316d
+  commit: 04c22b7a87b0266980c45157a893c3b06d9d47fc
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/tubehaus
 notes: []

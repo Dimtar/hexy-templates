@@ -1,0 +1,41 @@
+{
+  "version": 5,
+  "script": {
+    "version": "0.1.0",
+    "changeLog": "Auto-generated draft from TrueNAS event-schedule 1.0.2"
+  },
+  "requirements": {
+    "locations": ["ApplicationsPerformance"],
+    "specifications": ["2CORE"],
+    "permissions": ["READ_WRITE_LOCATIONS"],
+    "ports": [30701]
+  },
+  "ensure_directories_exists": [
+    {"path": "$LOCATION(ApplicationsPerformance)"},
+    {"path": "$LOCATION(ApplicationsPerformance)/event-schedule"},
+    {
+      "path": "$LOCATION(ApplicationsPerformance)/event-schedule/storage",
+      "snapshot": {"id": "storage"}
+    },
+    {
+      "path": "$LOCATION(ApplicationsPerformance)/event-schedule/mariadb_data",
+      "owner": {"user": "netdata", "group": "docker"},
+      "snapshot": {"id": "mariadb_data"}
+    }
+  ],
+  "app_values": {
+    "event_schedule": {
+      "app_url": "http://$SERVER_LAN_IP:30701",
+      "db_password": "$RANDOM_STRING(16)",
+      "db_root_password": "$RANDOM_STRING(16)"
+    },
+    "storage": {
+      "storage": "$HOST_PATH($LOCATION(ApplicationsPerformance)/event-schedule/storage)",
+      "mariadb_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/event-schedule/mariadb_data)"
+    },
+    "network": {
+      "web_port": {"bind_mode": "published", "port_number": 30701}
+    },
+    "resources": {"limits": {"cpus": 2, "memory": "$MEMORY(10%, 4096)"}}
+  }
+}

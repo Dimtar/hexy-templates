@@ -1,0 +1,25 @@
+title: Event Schedule
+description: Event calendar with ticketing, appointment booking, newsletters and QR check-in
+icon: https://media.sys.truenas.net/apps/event-schedule/icons/icon.png
+categories:
+- productivity
+keywords:
+- events
+- calendar
+- tickets
+- booking
+home: https://eventschedule.com
+screenshots:
+- https://media.sys.truenas.net/apps/event-schedule/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/event-schedule/screenshots/screenshot2.png
+train: community
+truenas_name: event-schedule
+status: draft
+managed: generated
+upstream:
+  version: 1.0.2
+  app_version: 1.0.160
+  questions_sha: 525d3c99a49c33c9d803c7e8a7375b52433533c342032b511818ccb958a4c7fc
+  commit: 04c22b7a87b0266980c45157a893c3b06d9d47fc
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/event-schedule
+notes: []

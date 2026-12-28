@@ -1,8 +1,8 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS money 1.0.3"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS money 1.0.23"
   },
   "installation_questions": [
     {
@@ -25,15 +25,28 @@
     }
   ],
   "requirements": {
-    "locations": [],
+    "locations": ["ApplicationsPerformance"],
     "specifications": ["2CORE"],
+    "permissions": ["READ_WRITE_LOCATIONS"],
     "ports": [30530]
   },
+  "ensure_directories_exists": [
+    {"path": "$LOCATION(ApplicationsPerformance)"},
+    {"path": "$LOCATION(ApplicationsPerformance)/money"},
+    {
+      "path": "$LOCATION(ApplicationsPerformance)/money/data",
+      "owner": {"user": "apps"},
+      "snapshot": {"id": "data"}
+    }
+  ],
   "app_values": {
     "money": {
       "firefly_url": "$QUESTION(firefly_url)",
       "firefly_token": "$QUESTION(firefly_token)",
       "dash_password": "$QUESTION(dash_password)"
+    },
+    "storage": {
+      "data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/money/data)"
     },
     "network": {
       "web_port": {"bind_mode": "published", "port_number": 30530}
