@@ -1,0 +1,25 @@
+title: Wallos
+description: Wallos is a personal subscription tracker that helps you manage your recurring expenses.
+icon: https://media.sys.truenas.net/apps/wallos/icons/icon.png
+categories:
+- financial
+keywords:
+- finance
+- subscriptions
+- expenses
+home: https://github.com/ellite/Wallos
+screenshots:
+- https://media.sys.truenas.net/apps/wallos/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/wallos/screenshots/screenshot2.png
+- https://media.sys.truenas.net/apps/wallos/screenshots/screenshot3.png
+train: community
+truenas_name: wallos
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 6.2.1
+  questions_sha: 3e0443b684a4cbac4d8971ea5ba55e0f8075e4a740572c6d43636eb3b968eade
+  commit: f65bc03fed3523717a2e806a9e88674515a4369a
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/wallos
+notes: []

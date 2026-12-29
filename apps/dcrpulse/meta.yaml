@@ -1,0 +1,30 @@
+title: Decred Pulse
+description: A self-hosted dashboard for the full Decred stack - node, wallet, Lightning, DCRDEX, Bison
+  Relay and a block explorer.
+icon: https://media.sys.truenas.net/apps/dcrpulse/icons/icon.png
+categories:
+- financial
+keywords:
+- decred
+- cryptocurrency
+- blockchain
+- wallet
+- lightning
+home: https://github.com/karamble/dcrpulse
+screenshots:
+- https://media.sys.truenas.net/apps/dcrpulse/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/dcrpulse/screenshots/screenshot2.png
+- https://media.sys.truenas.net/apps/dcrpulse/screenshots/screenshot3.png
+- https://media.sys.truenas.net/apps/dcrpulse/screenshots/screenshot4.png
+- https://media.sys.truenas.net/apps/dcrpulse/screenshots/screenshot5.png
+train: community
+truenas_name: dcrpulse
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 2.0.1
+  questions_sha: f2001a92a45529b83c6c280a1415eade53e0aea29b3e0d3a4d146bca6f0f7b44
+  commit: f65bc03fed3523717a2e806a9e88674515a4369a
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/dcrpulse
+notes: []

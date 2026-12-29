@@ -1,0 +1,28 @@
+title: Llamble
+description: Llamble is a self-hosted place to hang out with text chat, voice and video rooms, screen
+  sharing, watch parties and games.
+icon: https://media.sys.truenas.net/apps/llamble/icons/icon.png
+categories:
+- productivity
+keywords:
+- chat
+- voice
+- video
+- streaming
+- games
+home: https://llamble.com
+screenshots:
+- https://media.sys.truenas.net/apps/llamble/screenshots/screenshot1.webp
+- https://media.sys.truenas.net/apps/llamble/screenshots/screenshot2.webp
+- https://media.sys.truenas.net/apps/llamble/screenshots/screenshot3.webp
+train: community
+truenas_name: llamble
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 0.2.110
+  questions_sha: dace7c4831584769bf6fe25a70a62b4885504b660ca20f694540b139c1e7440a
+  commit: f65bc03fed3523717a2e806a9e88674515a4369a
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/llamble
+notes: []

@@ -1,0 +1,66 @@
+{
+  "version": 5,
+  "script": {
+    "version": "0.1.0",
+    "changeLog": "Auto-generated draft from TrueNAS dcrpulse 1.0.0"
+  },
+  "requirements": {
+    "locations": ["ApplicationsPerformance"],
+    "specifications": ["2CORE"],
+    "permissions": ["READ_WRITE_LOCATIONS"],
+    "ports": [30726, 30728]
+  },
+  "ensure_directories_exists": [
+    {"path": "$LOCATION(ApplicationsPerformance)"},
+    {"path": "$LOCATION(ApplicationsPerformance)/dcrpulse"},
+    {
+      "path": "$LOCATION(ApplicationsPerformance)/dcrpulse/dcrd",
+      "snapshot": {"id": "dcrd"}
+    },
+    {
+      "path": "$LOCATION(ApplicationsPerformance)/dcrpulse/dcrwallet",
+      "snapshot": {"id": "dcrwallet"}
+    },
+    {
+      "path": "$LOCATION(ApplicationsPerformance)/dcrpulse/control",
+      "snapshot": {"id": "control"}
+    },
+    {
+      "path": "$LOCATION(ApplicationsPerformance)/dcrpulse/dcrlnd",
+      "snapshot": {"id": "dcrlnd"}
+    },
+    {
+      "path": "$LOCATION(ApplicationsPerformance)/dcrpulse/brclientd",
+      "snapshot": {"id": "brclientd"}
+    },
+    {
+      "path": "$LOCATION(ApplicationsPerformance)/dcrpulse/dcrdex",
+      "snapshot": {"id": "dcrdex"}
+    },
+    {
+      "path": "$LOCATION(ApplicationsPerformance)/dcrpulse/dashboard",
+      "snapshot": {"id": "dashboard"}
+    },
+    {
+      "path": "$LOCATION(ApplicationsPerformance)/dcrpulse/tor",
+      "snapshot": {"id": "tor"}
+    }
+  ],
+  "app_values": {
+    "storage": {
+      "dcrd": "$HOST_PATH($LOCATION(ApplicationsPerformance)/dcrpulse/dcrd)",
+      "dcrwallet": "$HOST_PATH($LOCATION(ApplicationsPerformance)/dcrpulse/dcrwallet)",
+      "control": "$HOST_PATH($LOCATION(ApplicationsPerformance)/dcrpulse/control)",
+      "dcrlnd": "$HOST_PATH($LOCATION(ApplicationsPerformance)/dcrpulse/dcrlnd)",
+      "brclientd": "$HOST_PATH($LOCATION(ApplicationsPerformance)/dcrpulse/brclientd)",
+      "dcrdex": "$HOST_PATH($LOCATION(ApplicationsPerformance)/dcrpulse/dcrdex)",
+      "dashboard": "$HOST_PATH($LOCATION(ApplicationsPerformance)/dcrpulse/dashboard)",
+      "tor": "$HOST_PATH($LOCATION(ApplicationsPerformance)/dcrpulse/tor)"
+    },
+    "network": {
+      "web_port": {"bind_mode": "published", "port_number": 30726},
+      "p2p_port": {"bind_mode": "published", "port_number": 30728}
+    },
+    "resources": {"limits": {"cpus": 2, "memory": "$MEMORY(10%, 4096)"}}
+  }
+}

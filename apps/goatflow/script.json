@@ -1,0 +1,66 @@
+{
+  "version": 5,
+  "script": {
+    "version": "0.1.0",
+    "changeLog": "Auto-generated draft from TrueNAS goatflow 1.0.1"
+  },
+  "installation_questions": [
+    {
+      "question": "Admin password",
+      "type": "password",
+      "key": "admin_password",
+      "required": true
+    },
+    {
+      "question": "Secure key",
+      "type": "password",
+      "key": "secure_key",
+      "required": true
+    }
+  ],
+  "requirements": {
+    "locations": ["ApplicationsPerformance"],
+    "specifications": ["2CORE"],
+    "permissions": ["READ_WRITE_LOCATIONS"],
+    "ports": [30696]
+  },
+  "ensure_directories_exists": [
+    {"path": "$LOCATION(ApplicationsPerformance)"},
+    {"path": "$LOCATION(ApplicationsPerformance)/goatflow"},
+    {
+      "path": "$LOCATION(ApplicationsPerformance)/goatflow/data",
+      "owner": {"user": "apps"},
+      "snapshot": {"id": "data"}
+    },
+    {
+      "path": "$LOCATION(ApplicationsPerformance)/goatflow/plugins",
+      "owner": {"user": "apps"},
+      "snapshot": {"id": "plugins"}
+    },
+    {
+      "path": "$LOCATION(ApplicationsPerformance)/goatflow/mariadb_data",
+      "owner": {"user": "netdata", "group": "docker"},
+      "snapshot": {"id": "mariadb_data"}
+    }
+  ],
+  "app_values": {
+    "goatflow": {
+      "db_password": "$RANDOM_STRING(16)",
+      "db_root_password": "$RANDOM_STRING(16)",
+      "redis_password": "$RANDOM_STRING(16)",
+      "admin_password": "$QUESTION(admin_password)",
+      "jwt_secret": "$RANDOM_STRING(32)",
+      "secure_key": "$QUESTION(secure_key)",
+      "base_url": "http://$SERVER_LAN_IP:30696"
+    },
+    "storage": {
+      "data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/goatflow/data)",
+      "plugins": "$HOST_PATH($LOCATION(ApplicationsPerformance)/goatflow/plugins)",
+      "mariadb_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/goatflow/mariadb_data)"
+    },
+    "network": {
+      "web_port": {"bind_mode": "published", "port_number": 30696}
+    },
+    "resources": {"limits": {"cpus": 2, "memory": "$MEMORY(10%, 4096)"}}
+  }
+}

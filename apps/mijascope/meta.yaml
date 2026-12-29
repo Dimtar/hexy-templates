@@ -1,0 +1,29 @@
+title: MijaScope
+description: MijaScope is a light, self-hosted alternative to Metabase for dashboards from MySQL, MariaDB,
+  PostgreSQL and SQLite.
+icon: https://media.sys.truenas.net/apps/mijascope/icons/icon.svg
+categories:
+- productivity
+keywords:
+- dashboards
+- analytics
+- business-intelligence
+- sql
+- mysql
+- postgresql
+home: https://mijascope.pages.dev
+screenshots:
+- https://media.sys.truenas.net/apps/mijascope/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/mijascope/screenshots/screenshot2.png
+- https://media.sys.truenas.net/apps/mijascope/screenshots/screenshot3.png
+train: community
+truenas_name: mijascope
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: v2.20.1
+  questions_sha: 904e6bafb97693e971dd918db25afd649550231833c22925c4951d83cea07177
+  commit: f65bc03fed3523717a2e806a9e88674515a4369a
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/mijascope
+notes: []

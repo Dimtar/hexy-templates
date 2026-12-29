@@ -1,0 +1,25 @@
+title: Suwayomi
+description: Suwayomi is a manga reader server that runs extensions built for Mihon (Tachiyomi).
+icon: https://media.sys.truenas.net/apps/suwayomi/icons/icon.svg
+categories:
+- media
+keywords:
+- media
+- manga
+- comics
+home: https://github.com/Suwayomi/Suwayomi-Server
+screenshots:
+- https://media.sys.truenas.net/apps/suwayomi/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/suwayomi/screenshots/screenshot2.png
+- https://media.sys.truenas.net/apps/suwayomi/screenshots/screenshot3.png
+train: community
+truenas_name: suwayomi
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: v2.4.2373-stable
+  questions_sha: 02776b8aab62a461fecda9019ca08de157f44aaef7b3294b8dfae7b37516f200
+  commit: f65bc03fed3523717a2e806a9e88674515a4369a
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/suwayomi
+notes: []

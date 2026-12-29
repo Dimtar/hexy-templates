@@ -1,0 +1,27 @@
+title: GoatFlow
+description: GoatFlow is an open-source support and ticket management platform with an agent UI, customer
+  portal, visual process engine, calendar, and plugin system.
+icon: https://media.sys.truenas.net/apps/goatflow/icons/icon.png
+categories:
+- productivity
+keywords:
+- ticketing
+- support
+- helpdesk
+- customer-portal
+home: https://goatflow.io
+screenshots:
+- https://media.sys.truenas.net/apps/goatflow/screenshots/screenshot1.webp
+- https://media.sys.truenas.net/apps/goatflow/screenshots/screenshot2.webp
+- https://media.sys.truenas.net/apps/goatflow/screenshots/screenshot3.png
+train: community
+truenas_name: goatflow
+status: draft
+managed: generated
+upstream:
+  version: 1.0.1
+  app_version: 0.20.1
+  questions_sha: 792f5e9708b1e95ef19854728686ce06e7391cbfca6988b21672e401a5fe5577
+  commit: f65bc03fed3523717a2e806a9e88674515a4369a
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/goatflow
+notes: []

@@ -1,0 +1,27 @@
+title: iCloud to Immich
+description: Move iCloud Photos or a Google Photos export into your own Immich, verified file by file,
+  then free up iCloud space if you want.
+icon: https://media.sys.truenas.net/apps/icloud-to-immich/icons/icon.svg
+categories:
+- media
+keywords:
+- media
+- immich
+- icloud
+- google-photos
+- migration
+home: https://github.com/xkenricx/icloud-to-immich
+screenshots:
+- https://media.sys.truenas.net/apps/icloud-to-immich/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/icloud-to-immich/screenshots/screenshot2.png
+train: community
+truenas_name: icloud-to-immich
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: v0.3.2
+  questions_sha: 50402cc3949a0a9557de47adf6c610ef10cde323b7892c73fc5c22c1a09cce00
+  commit: f65bc03fed3523717a2e806a9e88674515a4369a
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/icloud-to-immich
+notes: []

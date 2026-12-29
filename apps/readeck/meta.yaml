@@ -1,0 +1,26 @@
+title: Readeck
+description: Readeck is a read-it-later app and bookmark manager that saves the readable content of web
+  pages.
+icon: https://media.sys.truenas.net/apps/readeck/icons/icon.svg
+categories:
+- productivity
+keywords:
+- read-it-later
+- bookmarks
+- articles
+home: https://readeck.org
+screenshots:
+- https://media.sys.truenas.net/apps/readeck/screenshots/screenshot1.webp
+- https://media.sys.truenas.net/apps/readeck/screenshots/screenshot2.webp
+- https://media.sys.truenas.net/apps/readeck/screenshots/screenshot3.webp
+train: community
+truenas_name: readeck
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 0.23.6
+  questions_sha: 59df644ab41d5fcf957416f4f8e96adaedeef229c163af693e26424acf37d3fe
+  commit: f65bc03fed3523717a2e806a9e88674515a4369a
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/readeck
+notes: []

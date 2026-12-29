@@ -1,0 +1,54 @@
+{
+  "version": 5,
+  "script": {
+    "version": "0.1.0",
+    "changeLog": "Auto-generated draft from TrueNAS adguardhome-sync 1.0.0"
+  },
+  "installation_questions": [
+    {
+      "question": "Web username",
+      "type": "text",
+      "key": "web_username",
+      "required": true
+    },
+    {
+      "question": "Web password",
+      "type": "password",
+      "key": "web_password",
+      "required": true
+    },
+    {"question": "Url", "type": "text", "key": "url", "required": true},
+    {
+      "question": "Username",
+      "type": "text",
+      "key": "username",
+      "required": true
+    },
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
+    }
+  ],
+  "requirements": {
+    "locations": [],
+    "specifications": ["2CORE"],
+    "ports": [30716]
+  },
+  "app_values": {
+    "adguardhome_sync": {
+      "web_username": "$QUESTION(web_username)",
+      "web_password": "$QUESTION(web_password)",
+      "origin": {
+        "url": "$QUESTION(url)",
+        "username": "$QUESTION(username)",
+        "password": "$QUESTION(password)"
+      }
+    },
+    "network": {
+      "web_port": {"bind_mode": "published", "port_number": 30716}
+    },
+    "resources": {"limits": {"cpus": 2, "memory": "$MEMORY(10%, 4096)"}}
+  }
+}

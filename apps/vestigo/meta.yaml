@@ -1,0 +1,26 @@
+title: Vestigo
+description: Vestigo is a self-hosted game tracker. It keeps your play time, sessions and achievements
+  from Steam, Xbox, PlayStation, Nintendo and more in one place.
+icon: https://media.sys.truenas.net/apps/vestigo/icons/icon.png
+categories:
+- games
+keywords:
+- games
+- playtime
+- tracker
+home: https://github.com/cmgfender/playtracker
+screenshots:
+- https://media.sys.truenas.net/apps/vestigo/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/vestigo/screenshots/screenshot2.png
+- https://media.sys.truenas.net/apps/vestigo/screenshots/screenshot3.png
+train: community
+truenas_name: vestigo
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 1.3.0
+  questions_sha: 58fcbfc9321e480e964bbbfce99a9cc75f031c931ee71d7dea6d05b36009d4a1
+  commit: f65bc03fed3523717a2e806a9e88674515a4369a
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/vestigo
+notes: []

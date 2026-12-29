@@ -1,0 +1,28 @@
+title: Tagwise
+description: Tagwise identifies, tags and organizes your music library, with covers, lyrics, a preview
+  of every change and undo.
+icon: https://media.sys.truenas.net/apps/tagwise/icons/icon.png
+categories:
+- media
+keywords:
+- media
+- music
+- metadata
+- tagger
+- musicbrainz
+home: https://github.com/DeleONwd94/tagwise
+screenshots:
+- https://media.sys.truenas.net/apps/tagwise/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/tagwise/screenshots/screenshot2.png
+- https://media.sys.truenas.net/apps/tagwise/screenshots/screenshot3.png
+train: community
+truenas_name: tagwise
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 1.2.0.10
+  questions_sha: 6d904b3fdf73002b9d07b5315f4e6e4456a5eb7eb82cb93ad8fe699ee2d2c474
+  commit: f65bc03fed3523717a2e806a9e88674515a4369a
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/tagwise
+notes: []

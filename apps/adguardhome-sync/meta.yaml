@@ -1,0 +1,22 @@
+title: AdGuardHome Sync
+description: Synchronize the configuration of an AdGuard Home instance to one or more replicas.
+icon: https://media.sys.truenas.net/apps/adguardhome-sync/icons/icon.svg
+categories:
+- networking
+keywords:
+- adguard
+- dns
+- sync
+home: https://github.com/bakito/adguardhome-sync
+screenshots: []
+train: community
+truenas_name: adguardhome-sync
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: v0.10.4
+  questions_sha: 15b961b68979720f70792d0f29dc03120f42e7321084342bdb358348074570c9
+  commit: f65bc03fed3523717a2e806a9e88674515a4369a
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/adguardhome-sync
+notes: []

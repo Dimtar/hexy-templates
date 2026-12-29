@@ -1,0 +1,24 @@
+title: UpSnap
+description: UpSnap is a web app to wake, monitor and shut down devices on your network.
+icon: https://media.sys.truenas.net/apps/upsnap/icons/icon.svg
+categories:
+- networking
+keywords:
+- wol
+- wake-on-lan
+home: https://github.com/seriousm4x/UpSnap
+screenshots:
+- https://media.sys.truenas.net/apps/upsnap/screenshots/screenshot1.webp
+- https://media.sys.truenas.net/apps/upsnap/screenshots/screenshot2.webp
+- https://media.sys.truenas.net/apps/upsnap/screenshots/screenshot3.webp
+train: community
+truenas_name: upsnap
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 5.7.7
+  questions_sha: c4a0178520f453b0f2273854c5526270571b70d9ddb4b51da4cbce78aa25a3ce
+  commit: f65bc03fed3523717a2e806a9e88674515a4369a
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/upsnap
+notes: []

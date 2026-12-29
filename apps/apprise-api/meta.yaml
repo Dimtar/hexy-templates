@@ -1,0 +1,26 @@
+title: Apprise API
+description: Apprise API is a notification gateway that sends messages to many notification services through
+  a single API and web interface.
+icon: https://media.sys.truenas.net/apps/apprise-api/icons/icon.png
+categories:
+- productivity
+keywords:
+- notifications
+- api
+- gateway
+home: https://github.com/caronc/apprise-api
+screenshots:
+- https://media.sys.truenas.net/apps/apprise-api/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/apprise-api/screenshots/screenshot2.png
+- https://media.sys.truenas.net/apps/apprise-api/screenshots/screenshot3.png
+train: community
+truenas_name: apprise-api
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 2.4.0
+  questions_sha: f7b41cfc6ae81aae1340fe43766b743bf4d2141b2b3e7b5ed4da0c450f84ef18
+  commit: f65bc03fed3523717a2e806a9e88674515a4369a
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/apprise-api
+notes: []

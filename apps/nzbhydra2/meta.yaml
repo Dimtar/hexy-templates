@@ -1,0 +1,25 @@
+title: NZBHydra2
+description: NZBHydra2 is a meta search for Usenet and torrent indexers.
+icon: https://media.sys.truenas.net/apps/nzbhydra2/icons/icon.png
+categories:
+- media
+keywords:
+- indexer
+- usenet
+- search
+home: https://github.com/theotherp/nzbhydra2
+screenshots:
+- https://media.sys.truenas.net/apps/nzbhydra2/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/nzbhydra2/screenshots/screenshot2.png
+- https://media.sys.truenas.net/apps/nzbhydra2/screenshots/screenshot3.png
+train: community
+truenas_name: nzbhydra2
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 9.6.0
+  questions_sha: fb774b7a91ebe7627f407476f3c19c71d3488ad0e526908f744428931571e1e3
+  commit: f65bc03fed3523717a2e806a9e88674515a4369a
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/nzbhydra2
+notes: []

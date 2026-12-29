@@ -1,0 +1,26 @@
+title: SilverBullet
+description: SilverBullet is a programmable knowledge base that keeps your notes as Markdown files.
+icon: https://media.sys.truenas.net/apps/silverbullet/icons/icon.png
+categories:
+- productivity
+keywords:
+- notes
+- markdown
+- wiki
+- knowledge-base
+home: https://silverbullet.md
+screenshots:
+- https://media.sys.truenas.net/apps/silverbullet/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/silverbullet/screenshots/screenshot2.png
+- https://media.sys.truenas.net/apps/silverbullet/screenshots/screenshot3.png
+train: community
+truenas_name: silverbullet
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 3.0.1
+  questions_sha: 567215c85c4ad3cdf381313620226bdae62c9ee67e5bbd82e9e25096e18f08ea
+  commit: f65bc03fed3523717a2e806a9e88674515a4369a
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/silverbullet
+notes: []

@@ -1,0 +1,22 @@
+title: The Lounge
+description: The Lounge is a self-hosted web IRC client that stays connected while you are offline.
+icon: https://media.sys.truenas.net/apps/thelounge/icons/icon.svg
+categories:
+- productivity
+keywords:
+- irc
+- chat
+home: https://thelounge.chat
+screenshots:
+- https://media.sys.truenas.net/apps/thelounge/screenshots/screenshot1.png
+train: community
+truenas_name: thelounge
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 4.5.2
+  questions_sha: 4202cfb5c9bc0aca3cf9a54a8ba1ff1744bbe8ee38698e66ea36ac2c5f66d655
+  commit: f65bc03fed3523717a2e806a9e88674515a4369a
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/thelounge
+notes: []

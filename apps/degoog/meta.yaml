@@ -1,0 +1,25 @@
+title: Degoog
+description: Degoog is a search aggregator that queries multiple search engines and shows the results
+  in one place.
+icon: https://media.sys.truenas.net/apps/degoog/icons/icon.svg
+categories:
+- productivity
+keywords:
+- search
+- metasearch
+home: https://github.com/degoog-org/degoog
+screenshots:
+- https://media.sys.truenas.net/apps/degoog/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/degoog/screenshots/screenshot2.png
+- https://media.sys.truenas.net/apps/degoog/screenshots/screenshot3.png
+train: community
+truenas_name: degoog
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 1.3.0
+  questions_sha: a1133bc199145fb58ddfd4c3dabc088c6b65dfe61c75748a271eb9bd4a87adb4
+  commit: f65bc03fed3523717a2e806a9e88674515a4369a
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/degoog
+notes: []

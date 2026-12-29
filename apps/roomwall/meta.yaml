@@ -1,0 +1,26 @@
+title: Roomwall
+description: Roomwall is a page for browsing Chaturbate's live rooms and watching several of them together.
+  For adults (18+).
+icon: https://media.sys.truenas.net/apps/roomwall/icons/icon.jpg
+categories:
+- media
+keywords:
+- media
+- streaming
+- nsfw
+- adult
+home: https://github.com/kabibabes/roomwall
+screenshots:
+- https://media.sys.truenas.net/apps/roomwall/screenshots/screenshot1.jpg
+- https://media.sys.truenas.net/apps/roomwall/screenshots/screenshot2.jpg
+train: community
+truenas_name: roomwall
+status: draft
+managed: generated
+upstream:
+  version: 1.0.1
+  app_version: 1.3.0
+  questions_sha: be5a952db6d9f75125517f75ef7ba821efe0893ae63d110bab5cdb2d1f6eceae
+  commit: f65bc03fed3523717a2e806a9e88674515a4369a
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/roomwall
+notes: []
