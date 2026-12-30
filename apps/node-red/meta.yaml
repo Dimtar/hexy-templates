@@ -14,9 +14,9 @@ truenas_name: node-red
 status: draft
 managed: generated
 upstream:
-  version: 1.4.23
-  app_version: 5.0.7-24
-  questions_sha: 68e4a56db46ebee53a9d93cc36236c8ce01b0c1aae06753defaf6d2c93f177af
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.4.45
+  app_version: 5.0.12-24
+  questions_sha: 2543d3bd01b765302ccb4a88fca4a683b576b7c60660a00f0b304e6ce2780212
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/node-red
 notes: []

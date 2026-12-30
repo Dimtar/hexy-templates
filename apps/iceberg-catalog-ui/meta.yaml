@@ -23,9 +23,9 @@ truenas_name: iceberg-catalog-ui
 status: draft
 managed: generated
 upstream:
-  version: 1.0.0
-  app_version: 0.2.1
-  questions_sha: c0f65c0a36e83cceddfc010b50510c685bbd1f9e275c8cf59dd6935f81c75ae8
-  commit: 5515aef08321f1400441fea91b7763a290e8a592
+  version: 1.0.6
+  app_version: 0.5.0
+  questions_sha: f0145cf25530fab1fd59d91b33fceb7ce71a4553d91cc1af46b97ed0e8925f8c
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/iceberg-catalog-ui
 notes: []

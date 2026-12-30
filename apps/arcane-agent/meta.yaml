@@ -14,9 +14,9 @@ truenas_name: arcane-agent
 status: draft
 managed: generated
 upstream:
-  version: 1.0.1
-  app_version: v3.1.1
-  questions_sha: 11aeeeab814224b0a6a79be190f0acd16c66afe9d051fa5756b60e883a44ecdb
-  commit: 4b8978b8ad1d7ffc46c78a4cf760fc32d172b037
+  version: 1.0.13
+  app_version: v3.5.1
+  questions_sha: 5fc02cf06438994adb5881c00c42d4e26816e0026316c5c7c4ac1a47db4817ab
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/arcane-agent
 notes: []

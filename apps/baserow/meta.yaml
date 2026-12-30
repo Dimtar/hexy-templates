@@ -17,9 +17,9 @@ truenas_name: baserow
 status: draft
 managed: generated
 upstream:
-  version: 1.2.49
-  app_version: 2.4.0
-  questions_sha: 17debc4c7a3cc8ffde063095823acaffd2fa646589b7f305b5df10d5917b03a9
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.3.0
+  app_version: 3.0.2
+  questions_sha: 3fa3667d05fd15134e9693c34036cb3ab6c50e6e5ea3aca5508d76d77b950274
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/baserow
 notes: []

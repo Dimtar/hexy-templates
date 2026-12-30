@@ -1,8 +1,8 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS goatflow 1.0.1"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS goatflow 1.1.0"
   },
   "installation_questions": [
     {
@@ -15,6 +15,18 @@
       "question": "Secure key",
       "type": "password",
       "key": "secure_key",
+      "required": true
+    },
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
+    },
+    {
+      "question": "Password 2",
+      "type": "password",
+      "key": "password_2",
       "required": true
     }
   ],
@@ -36,27 +48,23 @@
       "path": "$LOCATION(ApplicationsPerformance)/goatflow/plugins",
       "owner": {"user": "apps"},
       "snapshot": {"id": "plugins"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/goatflow/mariadb_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "mariadb_data"}
     }
   ],
   "app_values": {
     "goatflow": {
-      "db_password": "$RANDOM_STRING(16)",
-      "db_root_password": "$RANDOM_STRING(16)",
-      "redis_password": "$RANDOM_STRING(16)",
       "admin_password": "$QUESTION(admin_password)",
       "jwt_secret": "$RANDOM_STRING(32)",
       "secure_key": "$QUESTION(secure_key)",
       "base_url": "http://$SERVER_LAN_IP:30696"
     },
+    "mariadb": {
+      "password": "$QUESTION(password)",
+      "root_password": "$RANDOM_STRING(16)"
+    },
+    "redis": {"password": "$QUESTION(password_2)"},
     "storage": {
       "data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/goatflow/data)",
-      "plugins": "$HOST_PATH($LOCATION(ApplicationsPerformance)/goatflow/plugins)",
-      "mariadb_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/goatflow/mariadb_data)"
+      "plugins": "$HOST_PATH($LOCATION(ApplicationsPerformance)/goatflow/plugins)"
     },
     "network": {
       "web_port": {"bind_mode": "published", "port_number": 30696}

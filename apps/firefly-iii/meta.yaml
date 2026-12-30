@@ -16,10 +16,10 @@ truenas_name: firefly-iii
 status: draft
 managed: generated
 upstream:
-  version: 1.9.65
-  app_version: version-6.7.7
-  questions_sha: 513e362ea959539a98f4ac54f8e976313ec2749e22ba1202b9adeefcfa9c5151
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.10.0
+  app_version: version-6.7.25
+  questions_sha: 9efa5ce03ba2b67e47e71fd324937f8450f126db89eb1e3c7e2f8cccd3090023
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/firefly-iii
 notes: []
 curated: true

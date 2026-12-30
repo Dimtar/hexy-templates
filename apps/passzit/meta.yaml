@@ -21,9 +21,9 @@ truenas_name: passzit
 status: draft
 managed: generated
 upstream:
-  version: 1.0.0
-  app_version: 0.9.10
-  questions_sha: 8590ec5bb115f020f86e7e341e8e87ce8d1f8927baca010f2e7c8df55cf81d4e
-  commit: ce1772b1b2f0ebfd38c92e421505a7ac311956d9
+  version: 1.1.1
+  app_version: 0.9.22
+  questions_sha: 4920ba68204edce1d67f8e62d44a97e965fb5640c6d1b172716bba5553e06ac7
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/passzit
 notes: []

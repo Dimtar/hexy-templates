@@ -12,10 +12,10 @@ truenas_name: wiki-js
 status: draft
 managed: generated
 upstream:
-  version: 2.0.1
-  app_version: 3.0.2
-  questions_sha: 3ec578ed43f2a1da32b00fd98aa03cda6a7b772ec7201a185c22074b724fd14c
-  commit: 3197f4907995386127ef5a1a1d951b4c04dd272c
+  version: 2.1.0
+  app_version: 3.13.0
+  questions_sha: 157c5c3ef9d7ddf5a4b887feb0e968bede2c6fc18f1835dfdb4522415d34d698
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/wiki-js
 notes: []
 curated: true

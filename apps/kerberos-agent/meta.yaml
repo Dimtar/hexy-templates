@@ -17,9 +17,9 @@ truenas_name: kerberos-agent
 status: draft
 managed: generated
 upstream:
-  version: 1.1.46
-  app_version: v3.12.7
-  questions_sha: 5792856277528b821b440dfb916647c821143fd6b98102cfce852b443e9ea69d
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.76
+  app_version: v3.17.3
+  questions_sha: 314296a14f128fbbbe8a3a7f30a36240ec47b4fbfe34cce7f951cf533c89ff6e
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/kerberos-agent
 notes: []

@@ -16,9 +16,9 @@ truenas_name: librechat
 status: draft
 managed: generated
 upstream:
-  version: 1.2.74
-  app_version: v0.8.7
-  questions_sha: 552da8622d72c0467081b24f17383fdc420b527b589e79e2c2ab497d33b02c94
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.4.1
+  app_version: v0.9.0
+  questions_sha: a18a0d9836347b57811e172820cc5a3f8cdb1f7560074d900fbc08e3eb194618
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/librechat
 notes: []

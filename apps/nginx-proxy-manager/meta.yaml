@@ -17,10 +17,10 @@ truenas_name: nginx-proxy-manager
 status: draft
 managed: generated
 upstream:
-  version: 1.3.11
-  app_version: 2.16.0
-  questions_sha: 09cf9b72d11cec644801f0aaf02067b4d5bf9777e56883fb525f478ebb88d005
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.3.24
+  app_version: 2.17.1
+  questions_sha: d9b0aa576119715126b4336de5d32bc3c886301da846709e381507f8a2b40762
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/nginx-proxy-manager
 notes: []
 curated: true

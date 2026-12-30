@@ -17,9 +17,9 @@ truenas_name: orderrestro
 status: draft
 managed: generated
 upstream:
-  version: 1.0.0
-  app_version: 1.48.0
-  questions_sha: 894939e9d0856eb123704f7db1037544680b88f432d5c7f006f276199bf7acf8
-  commit: 249bd1e925aaeaa843af3acf95f8c16b4ec07e0c
+  version: 1.1.0
+  app_version: 1.58.3
+  questions_sha: 76bfebe2fe3256829bc95e2a4787b5cf655db0d9278c15a032c1cf89dad7aba5
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/orderrestro
 notes: []

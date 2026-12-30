@@ -18,10 +18,10 @@ truenas_name: jellystat
 status: draft
 managed: generated
 upstream:
-  version: 1.2.34
+  version: 1.3.0
   app_version: 1.1.12
-  questions_sha: 0986a42ee8b03c186a69e229ce12b99c0ff08a90165990b7b53384e238c42f0f
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  questions_sha: 1a0e31e4f187f900a8fe48af13217ac916f500a458a4e5bd76841e288ac7d402
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/jellystat
 notes: []
 curated: true

@@ -12,9 +12,9 @@ truenas_name: directus
 status: draft
 managed: generated
 upstream:
-  version: 1.2.48
-  app_version: 12.4.1
-  questions_sha: 2e010b28fc752ea38a74576042c04bcc7c3e7b119964a1776f5c324a92bccc5a
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.3.0
+  app_version: 12.8.0
+  questions_sha: dc7f3e47cfdd074315fb9dfd2e917c40466ee64bbbf91168f7fa616b8f17a1aa
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/directus
 notes: []

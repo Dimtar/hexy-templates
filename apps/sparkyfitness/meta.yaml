@@ -16,10 +16,10 @@ truenas_name: sparkyfitness
 status: draft
 managed: generated
 upstream:
-  version: 1.0.58
-  app_version: v1.13.2
-  questions_sha: 47e76ef2e6b31dc42d83abcd07da674c86af80e3aeb18e1b7436d20dfb1e4835
-  commit: bb69d5aba9cda226c78474efc2ac51560f3923bb
+  version: 1.1.0
+  app_version: v1.14.1
+  questions_sha: 90147afc66814ebe3ce7f094f938f2b938c4375e25be4719c01efbc70df34c46
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/sparkyfitness
 notes: []
 curated: true

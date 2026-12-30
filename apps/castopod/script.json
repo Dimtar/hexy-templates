@@ -1,14 +1,26 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS castopod 1.4.14"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS castopod 1.5.0"
   },
   "installation_questions": [
     {
       "question": "Analytics salt",
       "type": "password",
       "key": "analytics_salt",
+      "required": true
+    },
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
+    },
+    {
+      "question": "Password 2",
+      "type": "password",
+      "key": "password_2",
       "required": true
     }
   ],
@@ -25,24 +37,20 @@
     {
       "path": "$LOCATION(ApplicationsPerformance)/castopod/data",
       "snapshot": {"id": "data"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/castopod/mariadb_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "mariadb_data"}
     }
   ],
   "app_values": {
     "castopod": {
-      "db_password": "$RANDOM_STRING(16)",
-      "db_root_password": "$RANDOM_STRING(16)",
-      "redis_password": "$RANDOM_STRING(16)",
       "analytics_salt": "$QUESTION(analytics_salt)",
       "base_url": "http://$SERVER_LAN_IP:30085"
     },
+    "mariadb": {
+      "password": "$QUESTION(password)",
+      "root_password": "$RANDOM_STRING(16)"
+    },
+    "redis": {"password": "$QUESTION(password_2)"},
     "storage": {
       "data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/castopod/data)",
-      "mariadb_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/castopod/mariadb_data)",
       "additional_storage": [
         "$MOUNTED_HOST_PATH($LOCATION(Media), /media)"
       ]

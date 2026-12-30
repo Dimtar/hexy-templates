@@ -21,9 +21,9 @@ truenas_name: vectura-garage-server
 status: draft
 managed: generated
 upstream:
-  version: 1.0.0
-  app_version: 1.5.0
-  questions_sha: ed30681bae61b38625555cf75ed4858f302b3b00b506d61b692e75e44acd079d
-  commit: f65bc03fed3523717a2e806a9e88674515a4369a
+  version: 1.1.0
+  app_version: 1.7.0
+  questions_sha: f832d535bcbf45763c10b6c4711d19cc771ede27616504317573d5197446678f
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/vectura-garage-server
 notes: []

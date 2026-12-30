@@ -14,9 +14,9 @@ truenas_name: zwave-js-ui
 status: draft
 managed: generated
 upstream:
-  version: 1.1.30
-  app_version: 11.24.2
-  questions_sha: aa3b00df1e55210282e10e17e3d81fdab29f2d05522067c3228be7515d910d60
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.52
+  app_version: 11.29.0
+  questions_sha: a3145609187a2245d273c08587d4e9ce552feda13ffe7ba0865beea576c501ba
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/zwave-js-ui
 notes: []

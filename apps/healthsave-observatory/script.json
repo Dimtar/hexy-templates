@@ -1,8 +1,8 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS healthsave-observatory 1.0.1"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS healthsave-observatory 1.1.0"
   },
   "installation_questions": [
     {
@@ -15,6 +15,12 @@
       "question": "Web password",
       "type": "password",
       "key": "web_password",
+      "required": true
+    },
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
       "required": true
     }
   ],
@@ -38,23 +44,17 @@
       "path": "$LOCATION(ApplicationsPerformance)/healthsave-observatory/genetics",
       "owner": {"user": "apps"},
       "snapshot": {"id": "genetics"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/healthsave-observatory/postgres_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "postgres_data"}
     }
   ],
   "app_values": {
     "healthsave_observatory": {
-      "db_password": "$RANDOM_STRING(16)",
       "api_key": "$QUESTION(api_key)",
       "web_password": "$QUESTION(web_password)"
     },
+    "postgres": {"password": "$QUESTION(password)"},
     "storage": {
       "web_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/healthsave-observatory/web_data)",
-      "genetics": "$HOST_PATH($LOCATION(ApplicationsPerformance)/healthsave-observatory/genetics)",
-      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/healthsave-observatory/postgres_data)"
+      "genetics": "$HOST_PATH($LOCATION(ApplicationsPerformance)/healthsave-observatory/genetics)"
     },
     "network": {
       "web_port": {"bind_mode": "published", "port_number": 30661},

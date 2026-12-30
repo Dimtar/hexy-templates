@@ -13,9 +13,9 @@ truenas_name: traccar
 status: draft
 managed: generated
 upstream:
-  version: 1.2.42
-  app_version: 6.16.0
-  questions_sha: ee7773977d53702044010412995fe4a6c83eb7ff599b1028937737c530f9eb97
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.3.0
+  app_version: 6.18.1
+  questions_sha: b7e9d9f5bc6cda19bbbe0335f7487b571340e86e636c60c88742b89d80877931
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/traccar
 notes: []

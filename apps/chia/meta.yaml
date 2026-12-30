@@ -15,9 +15,9 @@ truenas_name: chia
 status: draft
 managed: generated
 upstream:
-  version: 1.3.20
-  app_version: 2.7.5
-  questions_sha: 348543f80dd6bf9d8e26e4ec4d4ac68c5a47ee9257d951b5ffc5bb9252191ac2
-  commit: 3197f4907995386127ef5a1a1d951b4c04dd272c
+  version: 1.3.27
+  app_version: 2.7.6
+  questions_sha: 76bafd00c6e2c6afcff3f6754dcd67cc78e35a2045e66ae57aeac7ee3f4e191c
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/chia
 notes: []

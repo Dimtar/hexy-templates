@@ -14,9 +14,9 @@ truenas_name: metube
 status: draft
 managed: generated
 upstream:
-  version: 1.4.88
-  app_version: 2026.12.17
-  questions_sha: d353bda20c60736f1580ca3a4c6c94092b28e0452837c26fc84fffa9ec41ed45
-  commit: 7b242f6b3635730f67c5b374f4554526365865f5
+  version: 1.4.92
+  app_version: 2026.12.25
+  questions_sha: 4902a46b01fc630f7ade549367e13057603499aa312775a191b2d2ad0f0d0b9f
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/metube
 notes: []

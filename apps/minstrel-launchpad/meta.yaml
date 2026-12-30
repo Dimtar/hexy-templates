@@ -22,9 +22,9 @@ truenas_name: minstrel-launchpad
 status: draft
 managed: generated
 upstream:
-  version: 1.0.0
-  app_version: 0.5.0
-  questions_sha: ce84172f2d64cef75441eed9ab8bbcd9d3900f1c7f602eafc5046cf927bd1aba
-  commit: 09ab10ab120ab3a1aee6bb5ea6be993efb7e7f71
+  version: 1.0.4
+  app_version: 0.6.1
+  questions_sha: d5156c79df7a7525d75f0ab324731c3e301f1aa4fe324a8e6580c2fade34a955
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/minstrel-launchpad
 notes: []

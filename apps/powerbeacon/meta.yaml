@@ -15,9 +15,9 @@ truenas_name: powerbeacon
 status: draft
 managed: generated
 upstream:
-  version: 1.0.13
-  app_version: 1.0.6
-  questions_sha: b9640d5dd1c78f0babb5fbe2a8fbfabf452c99c0c70ec221e7001bf78b9e53cf
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.0
+  app_version: 1.0.8
+  questions_sha: b7f9b3147d61aed2cc7e90b2238ab82029f4771666af23b00d23172cfd6777c2
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/powerbeacon
 notes: []

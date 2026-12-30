@@ -13,9 +13,9 @@ truenas_name: backrest
 status: draft
 managed: generated
 upstream:
-  version: 1.1.13
-  app_version: v1.14.1
-  questions_sha: aec380de741116730dfd7af6559b30b0cd7e0678435a5285d80dce6aa1755f8a
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.27
+  app_version: v1.15.1
+  questions_sha: e96dc75b5a7a882dc5e07515b1946f9f7d9c9b37c1e98b22853f304adaccddbc
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/backrest
 notes: []

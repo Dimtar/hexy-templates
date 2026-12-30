@@ -1,9 +1,23 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS nocodb 1.2.43"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS nocodb 1.3.0"
   },
+  "installation_questions": [
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
+    },
+    {
+      "question": "Password 2",
+      "type": "password",
+      "key": "password_2",
+      "required": true
+    }
+  ],
   "requirements": {
     "locations": ["ApplicationsPerformance"],
     "specifications": ["2CORE"],
@@ -17,22 +31,14 @@
       "path": "$LOCATION(ApplicationsPerformance)/nocodb/data",
       "owner": {"user": "apps"},
       "snapshot": {"id": "data"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/nocodb/postgres_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "postgres_data"}
     }
   ],
   "app_values": {
-    "nocodb": {
-      "db_password": "$RANDOM_STRING(16)",
-      "redis_password": "$RANDOM_STRING(16)",
-      "jwt_secret": "$RANDOM_STRING(32)"
-    },
+    "nocodb": {"jwt_secret": "$RANDOM_STRING(32)"},
+    "postgres": {"password": "$QUESTION(password)"},
+    "redis": {"password": "$QUESTION(password_2)"},
     "storage": {
-      "data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/nocodb/data)",
-      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/nocodb/postgres_data)"
+      "data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/nocodb/data)"
     },
     "network": {
       "web_port": {"bind_mode": "published", "port_number": 30183}

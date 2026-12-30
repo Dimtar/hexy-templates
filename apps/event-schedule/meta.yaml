@@ -17,9 +17,9 @@ truenas_name: event-schedule
 status: draft
 managed: generated
 upstream:
-  version: 1.0.2
-  app_version: 1.0.160
-  questions_sha: 525d3c99a49c33c9d803c7e8a7375b52433533c342032b511818ccb958a4c7fc
-  commit: 04c22b7a87b0266980c45157a893c3b06d9d47fc
+  version: 1.1.1
+  app_version: 1.0.161
+  questions_sha: 09eea6822ba14eff9facc4f08e77ee8e4e7cc4505287800049200791ab51dfdf
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/event-schedule
 notes: []

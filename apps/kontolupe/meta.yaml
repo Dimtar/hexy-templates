@@ -20,9 +20,9 @@ truenas_name: kontolupe
 status: draft
 managed: generated
 upstream:
-  version: 1.0.0
-  app_version: 1.1.0
-  questions_sha: 8e1cc2b011f77c60f388219054ade22391729857b685e2502a199253035a82f5
-  commit: 4a4888d96545d8b9baad0c0d5b15aa18cd29ff36
+  version: 1.0.3
+  app_version: 1.2.0
+  questions_sha: f1098aa305d0455b5e182b6f0557ef6dc474bc2e967579a4e750cc4df8b159f8
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/kontolupe
 notes: []

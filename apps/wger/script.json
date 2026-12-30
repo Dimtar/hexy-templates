@@ -1,9 +1,23 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS wger 2.0.19"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS wger 2.1.0"
   },
+  "installation_questions": [
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
+    },
+    {
+      "question": "Password 2",
+      "type": "password",
+      "key": "password_2",
+      "required": true
+    }
+  ],
   "requirements": {
     "locations": ["ApplicationsPerformance", "Media"],
     "specifications": ["2CORE"],
@@ -21,27 +35,21 @@
     {
       "path": "$LOCATION(ApplicationsPerformance)/wger/beat",
       "snapshot": {"id": "beat"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/wger/postgres_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "postgres_data"}
     }
   ],
   "app_values": {
     "wger": {
-      "db_password": "$RANDOM_STRING(16)",
-      "redis_password": "$RANDOM_STRING(16)",
       "secret_key": "$RANDOM_STRING(32)",
       "jwt_private_key": "$RANDOM_STRING(32)",
       "jwt_public_key": "$RANDOM_STRING(32)",
       "site_url": "http://$SERVER_LAN_IP:30170"
     },
+    "postgres": {"password": "$QUESTION(password)"},
+    "redis": {"password": "$QUESTION(password_2)"},
     "storage": {
       "static": "$HOST_PATH($LOCATION(ApplicationsPerformance)/wger/static)",
       "media": "$HOST_PATH($LOCATION(Media))",
-      "beat": "$HOST_PATH($LOCATION(ApplicationsPerformance)/wger/beat)",
-      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/wger/postgres_data)"
+      "beat": "$HOST_PATH($LOCATION(ApplicationsPerformance)/wger/beat)"
     },
     "network": {
       "web_port": {"bind_mode": "published", "port_number": 30170}

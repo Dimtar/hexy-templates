@@ -15,10 +15,10 @@ truenas_name: handbrake
 status: draft
 managed: generated
 upstream:
-  version: 2.3.16
-  app_version: v26.09.1
-  questions_sha: 1cdf230f83c45def58d1f5a8ae024de04e2cc9885ed0b9b7e3e5161f5e3065cb
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 2.3.30
+  app_version: v26.12.3
+  questions_sha: d4f999e5cadaa7ec0dcca2d46e20b3dd2489b0f1341cc1a2cdfa1721ac51d608
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/handbrake
 notes: []
 curated: true

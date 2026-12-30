@@ -19,9 +19,9 @@ truenas_name: agent-hub
 status: draft
 managed: generated
 upstream:
-  version: 1.1.0
+  version: 1.1.2
   app_version: 0.8.0
-  questions_sha: 15a727b11cd6fb68667d81468f23434a470ac0f3903c107fbca35a4b33ba64ea
-  commit: 3cd64c91d19299a385d95b3f9e1ddfc051119e36
+  questions_sha: d01c2cbab221ff86ed77bc4f4ab17a52de10be50f784cc83c4590d42f7964d9f
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/agent-hub
 notes: []

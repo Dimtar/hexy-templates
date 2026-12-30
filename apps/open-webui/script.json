@@ -1,9 +1,17 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS open-webui 1.3.28"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS open-webui 1.4.0"
   },
+  "installation_questions": [
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
+    }
+  ],
   "requirements": {
     "locations": ["ApplicationsPerformance"],
     "specifications": ["2CORE"],
@@ -23,10 +31,8 @@
     }
   ],
   "app_values": {
-    "open_webui": {
-      "redis_password": "$RANDOM_STRING(16)",
-      "webui_secret_key": "$RANDOM_STRING(32)"
-    },
+    "open_webui": {"webui_secret_key": "$RANDOM_STRING(32)"},
+    "redis": {"password": "$QUESTION(password)"},
     "storage": {
       "data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/open-webui/data)",
       "ollama": "$HOST_PATH($LOCATION(ApplicationsPerformance)/open-webui/ollama)"

@@ -12,9 +12,9 @@ truenas_name: grocy
 status: draft
 managed: generated
 upstream:
-  version: 1.1.29
+  version: 1.1.31
   app_version: 4.8.0
-  questions_sha: 34085cce50f9e97c5ec6fec6bff142142806b254d563607d4d4b1acbcd830964
-  commit: 7b242f6b3635730f67c5b374f4554526365865f5
+  questions_sha: b4ada6ea520a3de986acf31bf935392b2749be07556b668f4a94704004f1d90a
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/grocy
 notes: []

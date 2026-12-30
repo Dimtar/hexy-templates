@@ -16,9 +16,9 @@ truenas_name: peertube
 status: draft
 managed: generated
 upstream:
-  version: 1.0.55
-  app_version: v9.0.0
-  questions_sha: 8d66f8a729fa8b77c105ba15b43d0dcda03aa1b04dab951877c0b67c1b8b44f3
-  commit: 249bd1e925aaeaa843af3acf95f8c16b4ec07e0c
+  version: 1.1.0
+  app_version: v9.0.1
+  questions_sha: 68d2cf8addd168672b2fd93933251d9c341b64f9bdabc5e5fe82c607fc57eeb6
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/peertube
 notes: []

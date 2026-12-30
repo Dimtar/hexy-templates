@@ -13,9 +13,9 @@ truenas_name: mailpit
 status: draft
 managed: generated
 upstream:
-  version: 1.1.25
-  app_version: v1.31.4
-  questions_sha: 1653ba84f4146262e390fedc544e9df1d777fd8d3e364c71ba75d3b8da4ec814
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.45
+  app_version: v1.35.1
+  questions_sha: 9e293f5a6c4e35dd1ea6999fa745efe61a1020b3b2ae559a789319f40fffb3f7
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/mailpit
 notes: []

@@ -1,5 +1,5 @@
 title: UniHub
-description: Self-hosted mail, contacts, calendars, tasks and recordings.
+description: 'Self-hosted Teams and Outlook alternative: E2EE chat, calls, mail, calendar and tasks.'
 icon: https://media.sys.truenas.net/apps/unihub/icons/icon.png
 categories:
 - productivity
@@ -8,7 +8,7 @@ keywords:
 - contacts
 - calendar
 - tasks
-home: https://github.com/mrksrus/selfhost-unihub
+home: https://rus.family/unihub/
 screenshots:
 - https://media.sys.truenas.net/apps/unihub/screenshots/screenshot1.png
 - https://media.sys.truenas.net/apps/unihub/screenshots/screenshot2.png
@@ -18,9 +18,9 @@ truenas_name: unihub
 status: draft
 managed: generated
 upstream:
-  version: 1.0.0
-  app_version: 0.28.4
-  questions_sha: 96e9719a4cd5d9e83bd0f07c825b368c7a79d67540b783d3667526a9dc2bcc4a
-  commit: 4dda88572397f9e84adfa9372c91dd63601919c3
+  version: 1.1.1
+  app_version: 0.50.3
+  questions_sha: 18aea7726c0eb1d3a724b5ae7af335a1e65ee0f14dc79e23785e09f4de44bdfd
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/unihub
 notes: []

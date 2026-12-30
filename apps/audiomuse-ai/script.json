@@ -1,15 +1,25 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS audiomuse-ai 1.0.44"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS audiomuse-ai 1.1.0"
   },
+  "installation_questions": [
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
+    },
+    {
+      "question": "Password 2",
+      "type": "password",
+      "key": "password_2",
+      "required": true
+    }
+  ],
   "requirements": {
-    "locations": [
-      "ApplicationsCapacity",
-      "ApplicationsPerformance",
-      "Media"
-    ],
+    "locations": ["ApplicationsCapacity", "Media"],
     "specifications": ["2CORE"],
     "permissions": ["READ_WRITE_LOCATIONS"],
     "ports": [30431]
@@ -17,27 +27,17 @@
   "ensure_directories_exists": [
     {"path": "$LOCATION(ApplicationsCapacity)"},
     {"path": "$LOCATION(ApplicationsCapacity)/audiomuse-ai"},
-    {"path": "$LOCATION(ApplicationsPerformance)"},
-    {"path": "$LOCATION(ApplicationsPerformance)/audiomuse-ai"},
     {"path": "$LOCATION(Media)", "network_share": true},
     {
       "path": "$LOCATION(ApplicationsCapacity)/audiomuse-ai/temp_audio",
       "owner": {"user": "apps"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/audiomuse-ai/postgres_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "postgres_data"}
     }
   ],
   "app_values": {
-    "audiomuse": {
-      "db_password": "$RANDOM_STRING(16)",
-      "redis_password": "$RANDOM_STRING(16)"
-    },
+    "postgres": {"password": "$QUESTION(password)"},
+    "redis": {"password": "$QUESTION(password_2)"},
     "storage": {
       "temp_audio": "$HOST_PATH($LOCATION(ApplicationsCapacity)/audiomuse-ai/temp_audio)",
-      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/audiomuse-ai/postgres_data)",
       "additional_storage": [
         "$MOUNTED_HOST_PATH($LOCATION(Media), /media)"
       ]

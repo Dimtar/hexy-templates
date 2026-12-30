@@ -19,9 +19,9 @@ truenas_name: goatflow
 status: draft
 managed: generated
 upstream:
-  version: 1.0.1
+  version: 1.1.0
   app_version: 0.20.1
-  questions_sha: 792f5e9708b1e95ef19854728686ce06e7391cbfca6988b21672e401a5fe5577
-  commit: f65bc03fed3523717a2e806a9e88674515a4369a
+  questions_sha: ee9737324224112fe00d5bb64128bcd44a82aa8b4506e15ebd239cb92a301537
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/goatflow
 notes: []

@@ -14,9 +14,9 @@ truenas_name: yamtrack
 status: draft
 managed: generated
 upstream:
-  version: 1.2.41
-  app_version: 0.26.3
-  questions_sha: 0f32a0ad0cc8348ccef1b66f2e9e105b2af2887eeb46489fa6698c90b9610746
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.3.0
+  app_version: 0.27.0
+  questions_sha: 4141f1ea2cf528dba2ed11a3467a532af985fef56cb0bdb3e979f3832b6c6dd8
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/yamtrack
 notes: []

@@ -13,9 +13,9 @@ truenas_name: concourse
 status: draft
 managed: generated
 upstream:
-  version: 1.2.41
-  app_version: 8.3.1
-  questions_sha: cf80e9bbb294e46d6d5d2caad29a0734245326789d78ba827ee9b7da0f4a51fc
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.3.0
+  app_version: 8.3.4
+  questions_sha: 31f46c9f81b5c1fa400863a08cffafd51c21f83e3a9400dc7f5803cbd6a80e89
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/concourse
 notes: []

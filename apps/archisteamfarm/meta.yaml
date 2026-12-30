@@ -15,9 +15,9 @@ truenas_name: archisteamfarm
 status: draft
 managed: generated
 upstream:
-  version: 1.1.27
-  app_version: 6.3.10.3
-  questions_sha: 8430f36571fec65e3f27c9e29d0aa6a0a25b04f9726dfa3966de530f8cea8faf
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.51
+  app_version: 7.0.1.9
+  questions_sha: 94f3f9cfa3ffde2e623e194cd2b946681f53ca319f44e46e0c26b3b701ad83dc
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/archisteamfarm
 notes: []

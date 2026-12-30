@@ -16,10 +16,10 @@ truenas_name: lidarr
 status: draft
 managed: generated
 upstream:
-  version: 1.4.14
-  app_version: 3.1.6.5078
-  questions_sha: da342d9beea056c7ee89beacb33d74a0bb2119c74030bd959dd70c7e4bc87295
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.4.30
+  app_version: 4.0.0.5292
+  questions_sha: 111f3923d52ecf765006dc51e50bf71d75090b2364d163ca652879a056f5a870
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/lidarr
 notes: []
 curated: true

@@ -1,4 +1,4 @@
-title: MinIO Console
+title: MinIO Console (Deprecated)
 description: Simple UI for MinIO Object Storage
 icon: https://media.sys.truenas.net/apps/minio-console/icons/icon.png
 categories:
@@ -16,9 +16,9 @@ truenas_name: minio-console
 status: draft
 managed: generated
 upstream:
-  version: 1.1.7
+  version: 1.1.20
   app_version: v1.8.1
-  questions_sha: 65d65bd6dfd5614d62759ba1e39c76eaf2089c7f45af56746ec504134e190f64
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  questions_sha: 41efb3e046dc1bec1e48495dba47f70afcbe771c4e7958252074a9958e312f37
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/minio-console
 notes: []

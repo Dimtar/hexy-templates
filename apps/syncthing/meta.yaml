@@ -18,10 +18,10 @@ truenas_name: syncthing
 status: draft
 managed: generated
 upstream:
-  version: 1.3.21
-  app_version: 2.1.7
-  questions_sha: 5e5c6c0aeb065e638ace2c424785f5d3da96bb3f68a052e23aa5039d00dd6a52
-  commit: c675b3a455ddb70c3bd9038ba265826978192a4f
+  version: 1.3.28
+  app_version: 2.2.0
+  questions_sha: bac47d7279d0b49b90f0adaaf45cf7701c98c64dcec03621c6840fa5228678df
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/stable/syncthing
 notes: []
 curated: true

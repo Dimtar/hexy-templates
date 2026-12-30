@@ -14,9 +14,9 @@ truenas_name: lancache-monolithic
 status: draft
 managed: generated
 upstream:
-  version: 1.1.7
+  version: 1.1.19
   app_version: latest
-  questions_sha: 3789c25c40e901aabbcea894cfaa39a40e04044714fea69c6a5e1e143b941767
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  questions_sha: 99b5db3208d0473bb9cfa6ff9ddd64fda00bec2d5505891da1155c784fc5c771
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/lancache-monolithic
 notes: []

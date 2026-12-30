@@ -17,9 +17,9 @@ truenas_name: bookshelf
 status: draft
 managed: generated
 upstream:
-  version: 1.1.9
+  version: 1.1.18
   app_version: hardcover-v0.4.21.182
-  questions_sha: 95f33980d122d8d19f1167aff49d9dba3f2ef54b4fbc2cfc16bf85b9a19d061c
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  questions_sha: bfe5ef1453a4944cbe0a3378fdb500757810c1007155ec2d9401736eddd9c726
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/bookshelf
 notes: []

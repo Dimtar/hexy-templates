@@ -14,9 +14,9 @@ truenas_name: umami
 status: draft
 managed: generated
 upstream:
-  version: 1.2.35
-  app_version: 3.4.0
-  questions_sha: 1eb977ac91619fd6c7e764a4a4a8aa8fbba0cf31d7b37f0c2631dae359c83ae4
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.3.0
+  app_version: 3.5.1
+  questions_sha: 55efb4f84d26826ba465bd4b8ca27d196c58aacb3965d498fbb88db84dcfcc87
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/umami
 notes: []

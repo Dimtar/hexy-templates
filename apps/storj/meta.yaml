@@ -16,9 +16,9 @@ truenas_name: storj
 status: draft
 managed: generated
 upstream:
-  version: 1.4.7
+  version: 1.4.20
   app_version: latest
-  questions_sha: d2812a1b0b20937c5cc0f691109dfe4c263dbe699bd1cb8f5d59f006b5f26884
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  questions_sha: 3b40afd8a2409d8357c7a69dd59fc50410ea84c3379c45a967aedd18e9e5498b
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/stable/storj
 notes: []

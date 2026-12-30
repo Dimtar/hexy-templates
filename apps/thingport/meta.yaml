@@ -18,9 +18,9 @@ truenas_name: thingport
 status: draft
 managed: generated
 upstream:
-  version: 1.0.0
+  version: 1.1.0
   app_version: 1.10.1
-  questions_sha: e40463689fa5a710ee6b589718512c1391d9c750366b76d07ba88c710d7b1b71
-  commit: 06585ad22fb98845f0fa5120cec4f0a3f6f4c550
+  questions_sha: f6cd5d71be0fe25f4ca26243fcd130042552a239dfa11484cd33b4f4a8c1e7d5
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/thingport
 notes: []

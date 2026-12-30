@@ -15,9 +15,9 @@ truenas_name: netbird-client
 status: draft
 managed: generated
 upstream:
-  version: 1.1.52
-  app_version: 0.80.0
-  questions_sha: 1cd63b65cb236afa26053c35aac1774c42b4c16469537231b86630c35740e294
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.79
+  app_version: 0.86.1
+  questions_sha: 414fcfc20a98cf49e4ad6e303ba02d588c64c892757831ab5d6a01cd4d9f8978
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/netbird-client
 notes: []

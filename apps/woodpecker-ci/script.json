@@ -1,8 +1,8 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS woodpecker-ci 1.2.40"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS woodpecker-ci 1.3.0"
   },
   "installation_questions": [
     {
@@ -17,6 +17,12 @@
         {"text": "Bitbucket", "value": "bitbucket"},
         {"text": "GitLab", "value": "gitlab"}
       ]
+    },
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
     }
   ],
   "requirements": {
@@ -32,23 +38,17 @@
       "path": "$LOCATION(ApplicationsPerformance)/woodpecker-ci/agent_config",
       "owner": {"user": "apps"},
       "snapshot": {"id": "agent_config"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/woodpecker-ci/postgres_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "postgres_data"}
     }
   ],
   "app_values": {
     "woodpecker": {
-      "db_password": "$RANDOM_STRING(16)",
       "external_url": "http://$SERVER_LAN_IP:30166",
       "agent_secret": "$RANDOM_STRING(32)",
       "forge": {"type": "$QUESTION(type)"}
     },
+    "postgres": {"password": "$QUESTION(password)"},
     "storage": {
-      "agent_config": "$HOST_PATH($LOCATION(ApplicationsPerformance)/woodpecker-ci/agent_config)",
-      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/woodpecker-ci/postgres_data)"
+      "agent_config": "$HOST_PATH($LOCATION(ApplicationsPerformance)/woodpecker-ci/agent_config)"
     },
     "network": {
       "http_port": {"bind_mode": "published", "port_number": 30166},

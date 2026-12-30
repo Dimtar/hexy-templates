@@ -1,8 +1,8 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.1",
-    "changeLog": "Regenerated for TrueNAS lens 1.2.39"
+    "version": "0.1.2",
+    "changeLog": "Regenerated for TrueNAS lens 1.4.0"
   },
   "installation_questions": [
     {
@@ -34,6 +34,18 @@
       "type": "text",
       "key": "default_admin_name",
       "required": true
+    },
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
+    },
+    {
+      "question": "Password 2",
+      "type": "password",
+      "key": "password_2",
+      "required": true
     }
   ],
   "requirements": {
@@ -46,19 +58,12 @@
     {"path": "$LOCATION(ApplicationsPerformance)"},
     {"path": "$LOCATION(ApplicationsPerformance)/lens"},
     {
-      "path": "$LOCATION(ApplicationsPerformance)/lens/mongodb_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "mongodb_data"}
-    },
-    {
       "path": "$LOCATION(ApplicationsPerformance)/lens/uploads",
       "snapshot": {"id": "uploads"}
     }
   ],
   "app_values": {
     "lens": {
-      "db_password": "$RANDOM_STRING(16)",
-      "redis_password": "$RANDOM_STRING(16)",
       "jwt_secret": "$RANDOM_STRING(32)",
       "hostname": "$SERVER_LAN_IP",
       "frontend_url": "http://$SERVER_LAN_IP:30306",
@@ -68,8 +73,9 @@
       "default_admin_password": "$QUESTION(default_admin_password)",
       "default_admin_name": "$QUESTION(default_admin_name)"
     },
+    "redis": {"password": "$QUESTION(password)"},
+    "mongodb": {"password": "$QUESTION(password_2)"},
     "storage": {
-      "mongodb_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/lens/mongodb_data)",
       "uploads": "$HOST_PATH($LOCATION(ApplicationsPerformance)/lens/uploads)"
     },
     "network": {

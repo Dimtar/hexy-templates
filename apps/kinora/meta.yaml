@@ -18,9 +18,9 @@ truenas_name: kinora
 status: draft
 managed: generated
 upstream:
-  version: 1.0.3
-  app_version: v1.1.1
-  questions_sha: 199a213ac388edf8eaddb4b729ed48f95da6880586c802d896b61f884c681ce5
-  commit: 5515aef08321f1400441fea91b7763a290e8a592
+  version: 1.0.16
+  app_version: v1.2.4
+  questions_sha: a9f62b7567ab728d4d36b4ea1cdcbe674d10df17df9e2fc21dc52bbce44a2ba4
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/kinora
 notes: []

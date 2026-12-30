@@ -17,9 +17,9 @@ truenas_name: split-pro
 status: draft
 managed: generated
 upstream:
-  version: 1.0.42
-  app_version: v2.1.6
-  questions_sha: d8a4e2cbdefb8211a70af3decf1e87510ea6345b2840680539150d33037639c0
-  commit: c675b3a455ddb70c3bd9038ba265826978192a4f
+  version: 1.1.2
+  app_version: v2.2.1
+  questions_sha: 08f4a932d25f3d0db9ee7d53d2145b24daab9e1f967128d3680480222fa425f4
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/split-pro
 notes: []

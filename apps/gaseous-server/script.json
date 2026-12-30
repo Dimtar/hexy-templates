@@ -1,8 +1,8 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS gaseous-server 1.3.9"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS gaseous-server 1.4.0"
   },
   "installation_questions": [
     {
@@ -16,6 +16,12 @@
       "type": "password",
       "key": "igdb_client_secret",
       "required": true
+    },
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
     }
   ],
   "requirements": {
@@ -28,24 +34,20 @@
     {"path": "$LOCATION(ApplicationsPerformance)"},
     {"path": "$LOCATION(ApplicationsPerformance)/gaseous-server"},
     {
-      "path": "$LOCATION(ApplicationsPerformance)/gaseous-server/mariadb_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "mariadb_data"}
-    },
-    {
       "path": "$LOCATION(ApplicationsPerformance)/gaseous-server/data",
       "snapshot": {"id": "data"}
     }
   ],
   "app_values": {
     "gaseous": {
-      "db_password": "$RANDOM_STRING(16)",
-      "db_root_password": "$RANDOM_STRING(16)",
       "igdb_client_id": "$QUESTION(igdb_client_id)",
       "igdb_client_secret": "$QUESTION(igdb_client_secret)"
     },
+    "mariadb": {
+      "password": "$QUESTION(password)",
+      "root_password": "$RANDOM_STRING(16)"
+    },
     "storage": {
-      "mariadb_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/gaseous-server/mariadb_data)",
       "data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/gaseous-server/data)"
     },
     "network": {

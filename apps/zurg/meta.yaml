@@ -17,9 +17,9 @@ truenas_name: zurg
 status: draft
 managed: generated
 upstream:
-  version: 1.0.0
-  app_version: v1.0.1
-  questions_sha: e3a4da25fb4359d309fac50e4e3dc12cd53343c10fbb2dea05f75773da5f3033
-  commit: ca83c6a5a95b0825d1431d02cde121bfaedeb645
+  version: 1.0.3
+  app_version: v1.0.2
+  questions_sha: 9aad94d3da08a5ff032b843c983f50627b7aabfeaac57f71afb0f855a15b3c4f
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/zurg
 notes: []

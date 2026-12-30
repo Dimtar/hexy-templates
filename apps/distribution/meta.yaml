@@ -13,9 +13,9 @@ truenas_name: distribution
 status: draft
 managed: generated
 upstream:
-  version: 1.3.10
-  app_version: 3.1.2
-  questions_sha: 0d46b64f279882e8930e31f25dcb2485c807c88c7232091767f9b9d007001538
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.3.33
+  app_version: 3.1.5
+  questions_sha: 6a018642f5c27c1e64fbb9f206cb4f082303f92f4aa466fa11c2b84e587dc357
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/distribution
 notes: []

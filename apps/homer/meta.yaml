@@ -13,9 +13,9 @@ truenas_name: homer
 status: draft
 managed: generated
 upstream:
-  version: 2.3.11
-  app_version: v26.08.3
-  questions_sha: 0ff693fff6a014695541f65e7f87706dcc6638884806fd68fd6d29d55ab1aa3e
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 2.3.24
+  app_version: v26.11.2
+  questions_sha: 926433758c37e15f52c4e2c703c5428a9e8c98d048d1e77c609c0a2070d2a6c5
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/homer
 notes: []

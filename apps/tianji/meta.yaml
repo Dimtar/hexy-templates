@@ -22,9 +22,9 @@ truenas_name: tianji
 status: draft
 managed: generated
 upstream:
-  version: 1.2.71
-  app_version: 1.33.7
-  questions_sha: f6e2315119c4ac59fc4d2cc3091faeff882b44979e8e5a294ab6aaffdfc4da89
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.3.2
+  app_version: 2.2.12
+  questions_sha: b380b541f8a8ceb1b7516366b8f84db50ff90c8dcb6928008bc5b30ae786902a
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/tianji
 notes: []

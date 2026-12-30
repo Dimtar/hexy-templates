@@ -17,10 +17,10 @@ truenas_name: sportarr
 status: draft
 managed: generated
 upstream:
-  version: 1.0.11
-  app_version: 4.1.9.1119
-  questions_sha: 78c27238aa1852c5b4f94d259582f72d6ca0e27b0b2d93c0c30b425743b3e199
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.0.31
+  app_version: 4.1.18.1128
+  questions_sha: 4151eb4c0f93ca6888bb3eb4f3d67dbdd2a653313a6f1650416302000d4b452b
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/sportarr
 notes: []
 curated: true

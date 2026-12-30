@@ -15,9 +15,9 @@ truenas_name: npmplus
 status: draft
 managed: generated
 upstream:
-  version: 1.1.17
-  app_version: 2026-07-24-r1
-  questions_sha: cd5318bd8551360502e19360b71e93fc2bfc1ad92ffacdde654c8a8701bd35b6
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.33
+  app_version: 2026-12-19-r1
+  questions_sha: 0880d86b379a03315285c7810f4874b5b5dd62400ea8af79ef25324941eae710
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/npmplus
 notes: []

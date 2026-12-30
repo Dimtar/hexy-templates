@@ -1,11 +1,19 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS mempool 1.2.13"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS mempool 1.3.0"
   },
+  "installation_questions": [
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
+    }
+  ],
   "requirements": {
-    "locations": ["ApplicationsCapacity", "ApplicationsPerformance"],
+    "locations": ["ApplicationsCapacity"],
     "specifications": ["2CORE"],
     "permissions": ["READ_WRITE_LOCATIONS"],
     "ports": [3006]
@@ -13,24 +21,16 @@
   "ensure_directories_exists": [
     {"path": "$LOCATION(ApplicationsCapacity)"},
     {"path": "$LOCATION(ApplicationsCapacity)/mempool"},
-    {"path": "$LOCATION(ApplicationsPerformance)"},
-    {"path": "$LOCATION(ApplicationsPerformance)/mempool"},
-    {"path": "$LOCATION(ApplicationsCapacity)/mempool/cache"},
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/mempool/mariadb_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "mariadb_data"}
-    }
+    {"path": "$LOCATION(ApplicationsCapacity)/mempool/cache"}
   ],
   "app_values": {
-    "mempool": {
-      "db_password": "$RANDOM_STRING(16)",
-      "db_root_password": "$RANDOM_STRING(16)",
-      "bitcoind_rpc_password": "$RANDOM_STRING(16)"
+    "mempool": {"bitcoind_rpc_password": "$RANDOM_STRING(16)"},
+    "mariadb": {
+      "password": "$QUESTION(password)",
+      "root_password": "$RANDOM_STRING(16)"
     },
     "storage": {
-      "cache": "$HOST_PATH($LOCATION(ApplicationsCapacity)/mempool/cache)",
-      "mariadb_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/mempool/mariadb_data)"
+      "cache": "$HOST_PATH($LOCATION(ApplicationsCapacity)/mempool/cache)"
     },
     "network": {
       "web_ui_port": {"bind_mode": "published", "port_number": 3006}

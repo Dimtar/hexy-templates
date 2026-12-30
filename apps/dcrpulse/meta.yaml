@@ -22,9 +22,9 @@ truenas_name: dcrpulse
 status: draft
 managed: generated
 upstream:
-  version: 1.0.0
-  app_version: 2.0.1
-  questions_sha: f2001a92a45529b83c6c280a1415eade53e0aea29b3e0d3a4d146bca6f0f7b44
-  commit: f65bc03fed3523717a2e806a9e88674515a4369a
+  version: 1.0.2
+  app_version: 2.0.2
+  questions_sha: cff771dc3c734a2ce24068d392e220acc612def0011b48d5f85773115eaeb044
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/dcrpulse
 notes: []

@@ -13,9 +13,9 @@ truenas_name: logseq
 status: draft
 managed: generated
 upstream:
-  version: 1.3.7
+  version: 1.3.18
   app_version: latest
-  questions_sha: 9145b0711640d150ddecb1d77ac378edb850f4cc7099a2f885adf74a3d4bcb6f
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  questions_sha: 7c10fe0a35dc140fac5ef90769b093e87b82c4599d7c441951157efb71806c77
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/logseq
 notes: []

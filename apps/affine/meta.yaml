@@ -14,10 +14,10 @@ truenas_name: affine
 status: draft
 managed: generated
 upstream:
-  version: 1.2.46
-  app_version: 0.27.4
-  questions_sha: c43cfdb4db63612b61b3a4cf23c584e3b812f5d0d4fc731717538bee18b8e79f
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.3.0
+  app_version: 0.27.5
+  questions_sha: da8e1e6fe904dd39033d49b02f06af98dd22d6d6b88045d9777fccf18b26b82d
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/affine
 notes: []
 curated: true

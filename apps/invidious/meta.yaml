@@ -18,9 +18,9 @@ truenas_name: invidious
 status: draft
 managed: generated
 upstream:
-  version: 1.7.67
+  version: 1.8.0
   app_version: 2.20261114.0
-  questions_sha: df3fb1a79c547822e39f3d0c638b722107bed021344cd583bf5e566d63847fd4
-  commit: 09ab10ab120ab3a1aee6bb5ea6be993efb7e7f71
+  questions_sha: 2a022e44e384035eedffd053dc1d6e2b827de3ab2201facfbc982c043e05042c
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/invidious
 notes: []

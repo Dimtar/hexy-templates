@@ -1,9 +1,17 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS wordpress 1.4.18"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS wordpress 1.5.0"
   },
+  "installation_questions": [
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
+    }
+  ],
   "requirements": {
     "locations": ["ApplicationsPerformance"],
     "specifications": ["2CORE"],
@@ -15,21 +23,15 @@
     {
       "path": "$LOCATION(ApplicationsPerformance)/wordpress/data",
       "snapshot": {"id": "data"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/wordpress/mariadb_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "mariadb_data"}
     }
   ],
   "app_values": {
-    "wordpress": {
-      "db_password": "$RANDOM_STRING(16)",
-      "db_root_password": "$RANDOM_STRING(16)"
+    "mariadb": {
+      "password": "$QUESTION(password)",
+      "root_password": "$RANDOM_STRING(16)"
     },
     "storage": {
-      "data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/wordpress/data)",
-      "mariadb_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/wordpress/mariadb_data)"
+      "data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/wordpress/data)"
     },
     "resources": {"limits": {"cpus": 2, "memory": "$MEMORY(10%, 4096)"}}
   }

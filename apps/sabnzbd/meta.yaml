@@ -17,10 +17,10 @@ truenas_name: sabnzbd
 status: tested
 managed: generated
 upstream:
-  version: 1.3.15
-  app_version: 5.1.3
-  questions_sha: 900e24fa48cb218a6a136bb0c797d37c8cfd386f58a33918a2d1a9192e2e1749
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.3.30
+  app_version: 5.2.0
+  questions_sha: d7b1dc74a53f28cd888e810bf53a9734d5a2d750ace2e8db57005fd8b555a2cf
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/sabnzbd
 notes: []
 curated: true

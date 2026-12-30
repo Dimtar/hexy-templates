@@ -1,8 +1,8 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS anki-sync-server 1.1.10"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS anki-sync-server 1.2.24"
   },
   "requirements": {
     "locations": ["ApplicationsPerformance"],
@@ -15,7 +15,6 @@
     {"path": "$LOCATION(ApplicationsPerformance)/anki-sync-server"},
     {
       "path": "$LOCATION(ApplicationsPerformance)/anki-sync-server/data",
-      "owner": {"user": "apps"},
       "snapshot": {"id": "data"}
     }
   ],

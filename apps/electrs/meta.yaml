@@ -15,9 +15,9 @@ truenas_name: electrs
 status: draft
 managed: generated
 upstream:
-  version: 1.1.10
+  version: 1.1.21
   app_version: v0.12.0
-  questions_sha: 95f0f5ea5566347474c28393c6feb51ea9a54777dfd85507e430553ad48d20a1
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  questions_sha: 7699eb5cea6d6126562000c1dd09c951e86ffe0f14f4da920a3a46f461c9e79d
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/electrs
 notes: []

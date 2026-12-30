@@ -15,9 +15,9 @@ truenas_name: domain-locker
 status: draft
 managed: generated
 upstream:
-  version: 1.0.45
-  app_version: 0.3.1
-  questions_sha: 45db159cbcf9c03a53a28523577448237120b7bdf2f457713641a01b34e18a04
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.0
+  app_version: 0.3.13
+  questions_sha: 10ac280941cfb87afb2c4743b73e095551c9fdc13f065e42d496836c87c3c58a
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/domain-locker
 notes: []

@@ -17,9 +17,9 @@ truenas_name: bitmagnet
 status: draft
 managed: generated
 upstream:
-  version: 1.2.32
+  version: 1.3.0
   app_version: v0.10.1
-  questions_sha: fc93e804d0c790f01a7f98248c01bcb68befe59d20ddbc49df8a371a03d76a24
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  questions_sha: 7eb516e038661f475008c925157a04ee44b0188a258aefda19f4db51d2625f3f
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/bitmagnet
 notes: []

@@ -19,9 +19,9 @@ truenas_name: healthsave-observatory
 status: draft
 managed: generated
 upstream:
-  version: 1.0.1
-  app_version: v1.6.2
-  questions_sha: 37c5641838c9489ada0c47ce4f4d90db2f97ea941cef5619c6e088bf911601f0
-  commit: ca83c6a5a95b0825d1431d02cde121bfaedeb645
+  version: 1.1.0
+  app_version: v1.9.16
+  questions_sha: bc79d8715d62b2cc5976780d28a2601eafaf97e70aa84f09fdac8531069c6844
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/healthsave-observatory
 notes: []

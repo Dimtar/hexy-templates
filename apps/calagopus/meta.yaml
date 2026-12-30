@@ -19,10 +19,10 @@ truenas_name: calagopus
 status: draft
 managed: generated
 upstream:
-  version: 1.0.36
-  app_version: 1.2.3-aio
-  questions_sha: 2a500660dd6ffd1f2b2190cfaaa89f27add3d92c7d650e820aa0edb0d442c9a7
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.0
+  app_version: 1.2.11-aio
+  questions_sha: 9b5e554a68763f57545ea017d0d7b07dac493b446f56d7dac24a5354b28f5d5e
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/calagopus
 notes: []
 curated: true

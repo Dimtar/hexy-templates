@@ -17,9 +17,9 @@ truenas_name: monero-wallet-rpc
 status: draft
 managed: generated
 upstream:
-  version: 1.1.10
-  app_version: v0.18.5.1
-  questions_sha: 5ba9b4ed8238ba0180adee2967d8e02450c4d5f794847dcbcdebafb34559e2d3
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.27
+  app_version: v0.18.5.5
+  questions_sha: 14da891ed7a27d9eeee86b9be8da9680d5683fc5b00e911462aeb21f0f65fa00
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/monero-wallet-rpc
 notes: []

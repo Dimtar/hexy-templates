@@ -13,9 +13,9 @@ truenas_name: beszel-hub
 status: draft
 managed: generated
 upstream:
-  version: 1.1.15
-  app_version: 0.21.0
-  questions_sha: 900ff0c76bbbaca5f8797eefbb1a3e48d2ad5febe67260fc9c086b7141079e91
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.29
+  app_version: 0.22.0
+  questions_sha: eba0ff7fa7d670634f0b63f635cab7f1bb98e0f094b4fb8ca89b3db6b26d8053
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/beszel-hub
 notes: []

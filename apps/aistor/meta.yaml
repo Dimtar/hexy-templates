@@ -14,9 +14,9 @@ truenas_name: aistor
 status: draft
 managed: generated
 upstream:
-  version: 1.1.33
+  version: 1.1.34
   app_version: RELEASE.2026-09-19T17-05-25Z
-  questions_sha: ae115963dac3969ec976402d35b56ee969846f5ab5cdae43d7c37a2b8de67132
-  commit: 04c22b7a87b0266980c45157a893c3b06d9d47fc
+  questions_sha: 7c40b145497bf6a1ede0b242c846ed580da791ad05209f2caf7a0ede544a72d8
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/stable/aistor
 notes: []

@@ -13,10 +13,10 @@ truenas_name: flaresolverr
 status: draft
 managed: generated
 upstream:
-  version: 1.2.10
+  version: 1.2.22
   app_version: v3.5.2
-  questions_sha: 104b1e3d90aba40d69fe176dfea45fbf4b99883a18f489f3f0b4d1ae0704a53a
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  questions_sha: 370e9fbe5e35605649f16b4b65c29f36c30747b5ec1d2ac3f826c446691a5831
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/flaresolverr
 notes: []
 curated: true

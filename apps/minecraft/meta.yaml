@@ -14,10 +14,10 @@ truenas_name: minecraft
 status: draft
 managed: generated
 upstream:
-  version: 1.15.35
-  app_version: 2026.10.1-java21
-  questions_sha: 5cf15233fa418a1376652b1cbd52a831384adb07c90361c23b4a27e2bb84a6b3
-  commit: 3197f4907995386127ef5a1a1d951b4c04dd272c
+  version: 1.15.46
+  app_version: 2026.12.2-java21
+  questions_sha: 4273498045161b57ce2f3bb93c6715d2fbb13a3b889d43b205cea73c17bd0e2b
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/minecraft
 notes: []
 curated: true

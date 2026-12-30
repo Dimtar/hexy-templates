@@ -16,10 +16,10 @@ truenas_name: sonarr
 status: draft
 managed: generated
 upstream:
-  version: 1.3.46
-  app_version: 5.0.0.3190
-  questions_sha: 25af3b1c82be82a2d10a95a30902f78b0ac03d97c8908fa45adbe4d8d11c4b53
-  commit: 7b242f6b3635730f67c5b374f4554526365865f5
+  version: 1.3.49
+  app_version: 5.0.0.3250
+  questions_sha: 8f8343485e24a86c5880eb4d02bab8b0948c3a8722662f1a04253ca44660119f
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/sonarr
 notes: []
 curated: true

@@ -13,9 +13,9 @@ truenas_name: flame
 status: draft
 managed: generated
 upstream:
-  version: 1.3.8
+  version: 1.3.17
   app_version: 2.4.0
-  questions_sha: 7632b97b315e32560839b720258f2becf4d5ac271ff17eff46686b5a350f7246
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  questions_sha: a692cfc081e56aa34cde3a8ac179deb5b7e2b6a1a48936f6bcb8d834e6d31de6
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/flame
 notes: []

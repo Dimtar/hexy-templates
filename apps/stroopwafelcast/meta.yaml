@@ -21,9 +21,9 @@ truenas_name: stroopwafelcast
 status: draft
 managed: generated
 upstream:
-  version: 1.0.1
-  app_version: 0.9.15
-  questions_sha: 0a8cf1592f0d4e883e753e38d82ef05e6f5ac04c589a831bf058efc7d060ca56
-  commit: bb69d5aba9cda226c78474efc2ac51560f3923bb
+  version: 1.0.4
+  app_version: 0.9.17
+  questions_sha: 3376c27e7f15f87e76272c578280d584e6cfaf925dd3128e05618bba3b161b6f
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/stroopwafelcast
 notes: []

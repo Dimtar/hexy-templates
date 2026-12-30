@@ -18,9 +18,9 @@ truenas_name: roundcube
 status: draft
 managed: generated
 upstream:
-  version: 1.6.35
-  app_version: 1.7.4-apache
-  questions_sha: 57366b16f42a1b3f689a18efff8b17061e526ce40d05c1f9a742ab956daead53
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.7.0
+  app_version: 1.7.7-apache
+  questions_sha: f3f3162eda2f1959cda8eabbd368f16354b28196406302ef803b9cf6ca4478f2
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/roundcube
 notes: []

@@ -19,9 +19,9 @@ truenas_name: komodo
 status: draft
 managed: generated
 upstream:
-  version: 1.3.21
-  app_version: 2.3.3
-  questions_sha: 063e074053b63992fef9628813715a8bf810bc10b5ac24cd34f16e1760498b4c
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.5.0
+  app_version: 2.4.0
+  questions_sha: 402aa32071f139c99d9ecf00650793bbc7eb8c26f53a5d813ea1e9560c8e453f
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/komodo
 notes: []

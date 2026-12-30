@@ -17,9 +17,9 @@ truenas_name: paperclip
 status: draft
 managed: generated
 upstream:
-  version: 1.0.4
-  app_version: 2026.1012.0
-  questions_sha: 89ddeffb0c3f1ce481dd6fead6fe54fe828f33454c9cb5724de3a48d347a8823
-  commit: c675b3a455ddb70c3bd9038ba265826978192a4f
+  version: 1.1.0
+  app_version: 2026.1221.0
+  questions_sha: 5b1a2d57d19ae446573ed51bf8878b98e0c2bed1bddb9ee8968c6352df4b94fd
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/paperclip
 notes: []

@@ -16,9 +16,9 @@ truenas_name: lyrion-music-server
 status: draft
 managed: generated
 upstream:
-  version: 1.1.8
+  version: 1.1.24
   app_version: 9.1.2-stable
-  questions_sha: b127d69ee00a1aa8721526ba1c9bf483cd36ae347627daae37185dbb75b92a39
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  questions_sha: 0c51254da08baa548e2c7602a0900d1c1eaea7f9bd0664e84607ead642a09932
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/lyrion-music-server
 notes: []

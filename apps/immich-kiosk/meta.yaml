@@ -12,9 +12,9 @@ truenas_name: immich-kiosk
 status: draft
 managed: generated
 upstream:
-  version: 1.0.24
-  app_version: 0.44.1
-  questions_sha: 694c34b5824a65016f6f1126b2c297d998eedc109f1a433315dd9d492648aeae
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.0.44
+  app_version: 0.48.1
+  questions_sha: 1511eaa9a34bc82049dc816011ee1fe695c68e145147fb499e892693d0cb3172
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/immich-kiosk
 notes: []

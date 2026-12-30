@@ -17,9 +17,9 @@ truenas_name: kuvasz-uptime
 status: draft
 managed: generated
 upstream:
-  version: 1.0.1
-  app_version: 4.10.1
-  questions_sha: c1161b50c60ccb218633e39b59f1b961d306d2c842b118b9f79232cd8f6325e6
-  commit: 09ab10ab120ab3a1aee6bb5ea6be993efb7e7f71
+  version: 1.1.0
+  app_version: 4.11.1
+  questions_sha: c01d2f7970eba8620f2085b1276181fc9a01ef5ca10c4956830610e1f35129b1
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/kuvasz-uptime
 notes: []

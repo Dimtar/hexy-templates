@@ -1,5 +1,6 @@
 title: VaultBridge
-description: Self-hosted REST and semantic search bridge for Obsidian Markdown vaults.
+description: Self-hosted knowledge search for Markdown vaults with local semantic indexing, REST/MCP access,
+  and a web dashboard.
 icon: https://media.sys.truenas.net/apps/vaultbridge/icons/icon.webp
 categories:
 - productivity
@@ -9,15 +10,17 @@ keywords:
 - notes
 - semantic-search
 home: https://github.com/mrtrollex/VaultBridge
-screenshots: []
+screenshots:
+- https://media.sys.truenas.net/apps/vaultbridge/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/vaultbridge/screenshots/screenshot2.png
 train: community
 truenas_name: vaultbridge
 status: draft
 managed: generated
 upstream:
-  version: 1.0.3
-  app_version: 1.3.0
-  questions_sha: 727f42198bac817c6d95b837b9ee4c71eeddb7919706f74736f9f5498dca7403
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.0.21
+  app_version: 1.7.2
+  questions_sha: 13edcccdecf9a2fcf5585614df2fe52bd595851d764298f2227638f77ee7dba3
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/vaultbridge
 notes: []

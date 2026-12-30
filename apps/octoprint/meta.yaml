@@ -14,9 +14,9 @@ truenas_name: octoprint
 status: draft
 managed: generated
 upstream:
-  version: 1.1.9
-  app_version: 1.11.8
-  questions_sha: c2c3ae5abb8a11ede009d023ed918f598eff9f9ec418fb8f29fc1c7042af1215
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.20
+  app_version: 2.0.2
+  questions_sha: 4a1ecdfaa791117d20c828eb625ba9e2568d52bda8001aff4418d18fc959466b
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/octoprint
 notes: []

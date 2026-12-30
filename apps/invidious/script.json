@@ -1,14 +1,20 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS invidious 1.7.37"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS invidious 1.8.0"
   },
   "installation_questions": [
     {
       "question": "Companion key",
       "type": "password",
       "key": "companion_key",
+      "required": true
+    },
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
       "required": true
     }
   ],
@@ -34,23 +40,17 @@
     },
     {
       "path": "$LOCATION(ApplicationsCapacity)/invidious/companion_cache"
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/invidious/postgres_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "postgres_data"}
     }
   ],
   "app_values": {
     "invidious": {
-      "db_password": "$RANDOM_STRING(16)",
       "hmac_secret": "$RANDOM_STRING(32)",
       "companion_key": "$QUESTION(companion_key)"
     },
+    "postgres": {"password": "$QUESTION(password)"},
     "storage": {
       "config": "$HOST_PATH($LOCATION(ApplicationsPerformance)/invidious/config)",
       "companion_cache": "$HOST_PATH($LOCATION(ApplicationsCapacity)/invidious/companion_cache)",
-      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/invidious/postgres_data)",
       "additional_storage": [
         "$MOUNTED_HOST_PATH($LOCATION(Media), /media)"
       ]

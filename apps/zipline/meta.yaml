@@ -13,9 +13,9 @@ truenas_name: zipline
 status: draft
 managed: generated
 upstream:
-  version: 1.2.42
-  app_version: 4.8.0
-  questions_sha: 6ef53487fd75fd93cb2fcbbb57c85d4f1865c284c3459e5254aa2a4e6825095b
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.3.0
+  app_version: 4.8.5
+  questions_sha: 1f4cdf6b7404bae8a707e85f44ddc8b1342a7b45d1c89ffa122ac4146e8e1bdf
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/zipline
 notes: []

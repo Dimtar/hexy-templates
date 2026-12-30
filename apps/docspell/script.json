@@ -1,38 +1,25 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS docspell 1.2.32"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS docspell 1.3.0"
   },
-  "requirements": {
-    "locations": ["ApplicationsPerformance"],
-    "specifications": ["2CORE"],
-    "permissions": ["READ_WRITE_LOCATIONS"],
-    "ports": [30261]
-  },
-  "ensure_directories_exists": [
-    {"path": "$LOCATION(ApplicationsPerformance)"},
-    {"path": "$LOCATION(ApplicationsPerformance)/docspell"},
+  "installation_questions": [
     {
-      "path": "$LOCATION(ApplicationsPerformance)/docspell/solr_data",
-      "owner": {"user": "apps"},
-      "snapshot": {"id": "solr_data"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/docspell/postgres_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "postgres_data"}
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
     }
   ],
+  "requirements": {
+    "locations": [],
+    "specifications": ["2CORE"],
+    "ports": [30261]
+  },
   "app_values": {
-    "docspell": {
-      "db_password": "$RANDOM_STRING(16)",
-      "server_secret": "$RANDOM_STRING(32)"
-    },
-    "storage": {
-      "solr_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/docspell/solr_data)",
-      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/docspell/postgres_data)"
-    },
+    "docspell": {"server_secret": "$RANDOM_STRING(32)"},
+    "postgres": {"password": "$QUESTION(password)"},
     "network": {
       "web_port": {"bind_mode": "published", "port_number": 30261}
     },

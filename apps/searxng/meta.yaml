@@ -12,10 +12,10 @@ truenas_name: searxng
 status: draft
 managed: generated
 upstream:
-  version: 1.4.125
-  app_version: 2026.10.2-26b90797e
-  questions_sha: 869aec6ec2517399c6775b5e0a3ae4091f98c08541c5c9a054cefd633c89cea0
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.5.0
+  app_version: 2026.12.29-520f91eae
+  questions_sha: ef19761a6a6fd7c1c54be126af7898d5d0c0c26d6ea2486aa3feb6a8d596adaa
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/searxng
 notes: []
 curated: true

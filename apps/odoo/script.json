@@ -1,9 +1,17 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS odoo 1.6.44"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS odoo 1.7.0"
   },
+  "installation_questions": [
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
+    }
+  ],
   "requirements": {
     "locations": ["ApplicationsPerformance"],
     "specifications": ["2CORE"],
@@ -20,19 +28,13 @@
     {
       "path": "$LOCATION(ApplicationsPerformance)/odoo/addons",
       "snapshot": {"id": "addons"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/odoo/postgres_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "postgres_data"}
     }
   ],
   "app_values": {
-    "odoo": {"db_password": "$RANDOM_STRING(16)"},
+    "postgres": {"password": "$QUESTION(password)"},
     "storage": {
       "data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/odoo/data)",
-      "addons": "$HOST_PATH($LOCATION(ApplicationsPerformance)/odoo/addons)",
-      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/odoo/postgres_data)"
+      "addons": "$HOST_PATH($LOCATION(ApplicationsPerformance)/odoo/addons)"
     },
     "network": {
       "web_port": {"bind_mode": "published", "port_number": 30062}

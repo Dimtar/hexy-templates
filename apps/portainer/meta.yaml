@@ -16,9 +16,9 @@ truenas_name: portainer
 status: draft
 managed: generated
 upstream:
-  version: 1.7.13
-  app_version: 2.45.1
-  questions_sha: 6595f0acca84fe2dbaa5f482518195563e211a779205b8c07a453003f81562c8
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.7.29
+  app_version: 2.45.6
+  questions_sha: 60bcf9692cbaf5605dbe80c2234692abfc1a04065c3b842edaa057a515c8f9cc
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/portainer
 notes: []

@@ -13,9 +13,9 @@ truenas_name: flood
 status: draft
 managed: generated
 upstream:
-  version: 1.2.20
-  app_version: 4.16.2
-  questions_sha: 9b786cdb4277ed121d493884fc58e2054695bccd32619a8053cf0d3b80a45f66
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.2.39
+  app_version: 4.20.1
+  questions_sha: 5f474710967ea5367901cf04ac0366bb0a288b27907115b5e996468abe94ebc1
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/flood
 notes: []

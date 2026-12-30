@@ -18,9 +18,9 @@ truenas_name: wardrowbe
 status: draft
 managed: generated
 upstream:
-  version: 1.0.0
-  app_version: 1.14.0
-  questions_sha: ce952632e5fd20375e0cb35b870712ecea3f5e92a28a833d65c5e694886f7d2c
-  commit: bbae47f3c0aa7e53a5689673e2e7ffd05601c5f9
+  version: 1.1.0
+  app_version: 1.16.0-backend
+  questions_sha: 232f39203991f60326a7440d27a09a91d320a5da143c4158c945ce8c2dedd5af
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/wardrowbe
 notes: []

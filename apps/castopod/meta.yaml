@@ -14,9 +14,9 @@ truenas_name: castopod
 status: draft
 managed: generated
 upstream:
-  version: 1.4.14
+  version: 1.5.0
   app_version: 1.14.1
-  questions_sha: 968ee6dffccba2628598608b022883b359d55d34cdb42270df2aa4708f1544f8
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  questions_sha: 38f7d44dc32591928f5cac684f40ed6a15d843995afbe3231a0fcd6af0270ac0
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/castopod
 notes: []

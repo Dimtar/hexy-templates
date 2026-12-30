@@ -1,11 +1,23 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS vikunja 2.0.69"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS vikunja 2.1.0"
   },
   "installation_questions": [
-    {"question": "Url", "type": "text", "key": "url", "required": true}
+    {"question": "Url", "type": "text", "key": "url", "required": true},
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
+    },
+    {
+      "question": "Password 2",
+      "type": "password",
+      "key": "password_2",
+      "required": true
+    }
   ],
   "requirements": {
     "locations": ["ApplicationsPerformance"],
@@ -19,23 +31,17 @@
     {
       "path": "$LOCATION(ApplicationsPerformance)/vikunja/data",
       "snapshot": {"id": "data"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/vikunja/postgres_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "postgres_data"}
     }
   ],
   "app_values": {
     "vikunja": {
       "url": "$QUESTION(url)",
-      "jwt_secret": "$RANDOM_STRING(32)",
-      "db_password": "$RANDOM_STRING(16)",
-      "redis_password": "$RANDOM_STRING(16)"
+      "jwt_secret": "$RANDOM_STRING(32)"
     },
+    "postgres": {"password": "$QUESTION(password)"},
+    "redis": {"password": "$QUESTION(password_2)"},
     "storage": {
-      "data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/vikunja/data)",
-      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/vikunja/postgres_data)"
+      "data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/vikunja/data)"
     },
     "network": {
       "web_port": {"bind_mode": "published", "port_number": 30107}

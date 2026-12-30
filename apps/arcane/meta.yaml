@@ -14,9 +14,9 @@ truenas_name: arcane
 status: draft
 managed: generated
 upstream:
-  version: 1.0.118
-  app_version: v3.1.1
-  questions_sha: ef3841b7ce00e659b75ccc8885cc4de224911780324779d8395902a5e35fbccb
-  commit: 3b9ff7e3ce91946c351df743cb9b2e16dd1b03a1
+  version: 1.0.129
+  app_version: v3.5.1
+  questions_sha: a634547e38c1e6274e6f52a9b254824c3b0ddd6048e34c8836e8b16a9d9cb850
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/arcane
 notes: []

@@ -21,10 +21,10 @@ truenas_name: emby
 status: draft
 managed: generated
 upstream:
-  version: 1.4.9
-  app_version: 4.10.1.0
-  questions_sha: 0a4837a1ec4c97d14f5cb88bc45832f7ae3be7f558ef9630ad0f80c2e229f420
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.4.20
+  app_version: 4.10.3.0
+  questions_sha: 8ea7fbd63b6d883c85a1983a9cca584e5e26a0f71ae0ea9cfe9c171b8631ea11
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/stable/emby
 notes: []
 curated: true

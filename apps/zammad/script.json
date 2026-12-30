@@ -1,14 +1,26 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS zammad 1.2.69"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS zammad 1.3.0"
   },
   "installation_questions": [
     {
-      "question": "Elastic password",
+      "question": "Password",
       "type": "password",
-      "key": "elastic_password",
+      "key": "password",
+      "required": true
+    },
+    {
+      "question": "Password 2",
+      "type": "password",
+      "key": "password_2",
+      "required": true
+    },
+    {
+      "question": "Password 3",
+      "type": "password",
+      "key": "password_3",
       "required": true
     }
   ],
@@ -24,27 +36,14 @@
     {
       "path": "$LOCATION(ApplicationsPerformance)/zammad/data",
       "snapshot": {"id": "data"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/zammad/es_data",
-      "snapshot": {"id": "es_data"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/zammad/postgres_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "postgres_data"}
     }
   ],
   "app_values": {
-    "zammad": {
-      "db_password": "$RANDOM_STRING(16)",
-      "elastic_password": "$QUESTION(elastic_password)",
-      "redis_password": "$RANDOM_STRING(16)"
-    },
+    "postgres": {"password": "$QUESTION(password)"},
+    "redis": {"password": "$QUESTION(password_2)"},
+    "elasticsearch": {"password": "$QUESTION(password_3)"},
     "storage": {
-      "data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/zammad/data)",
-      "es_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/zammad/es_data)",
-      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/zammad/postgres_data)"
+      "data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/zammad/data)"
     },
     "network": {
       "web_port": {"bind_mode": "published", "port_number": 30338}

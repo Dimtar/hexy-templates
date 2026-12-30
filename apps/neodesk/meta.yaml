@@ -16,9 +16,9 @@ truenas_name: neodesk
 status: draft
 managed: generated
 upstream:
-  version: 1.0.1
-  app_version: v4.0.0
-  questions_sha: c37b42c4656c9efb2a51318ff90ac0d86a468e278587b5bed4ecf4f74f64e285
-  commit: ca83c6a5a95b0825d1431d02cde121bfaedeb645
+  version: 1.0.4
+  app_version: v4.3.5
+  questions_sha: 05d0b850c09d219b7b45d9f075571ed35e42a187fae8c77042f74754f8e86c6e
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/neodesk
 notes: []

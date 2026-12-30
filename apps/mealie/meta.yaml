@@ -14,10 +14,10 @@ truenas_name: mealie
 status: draft
 managed: generated
 upstream:
-  version: 1.9.11
-  app_version: v3.29.0
-  questions_sha: 07251990c8f9667ba731ffa4be50599a80ef11e6f93e10456e1284b0e8f4aaa3
-  commit: c675b3a455ddb70c3bd9038ba265826978192a4f
+  version: 1.10.0
+  app_version: v3.33.0
+  questions_sha: 54858395b1c7e4796657371105c2880d13bfd791d979169c3f3c1e5e7594ebf3
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/mealie
 notes: []
 curated: true

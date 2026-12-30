@@ -1,9 +1,17 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS planka 2.3.34"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS planka 2.4.0"
   },
+  "installation_questions": [
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
+    }
+  ],
   "requirements": {
     "locations": ["ApplicationsPerformance", "ApplicationsCapacity"],
     "specifications": ["2CORE"],
@@ -23,23 +31,17 @@
     {
       "path": "$LOCATION(ApplicationsCapacity)/planka/logs",
       "owner": {"user": "apps"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/planka/postgres_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "postgres_data"}
     }
   ],
   "app_values": {
     "planka": {
-      "db_password": "$RANDOM_STRING(16)",
       "secret_key": "$RANDOM_STRING(32)",
       "base_url": "http://$SERVER_LAN_IP:30034"
     },
+    "postgres": {"password": "$QUESTION(password)"},
     "storage": {
       "data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/planka/data)",
-      "logs": "$HOST_PATH($LOCATION(ApplicationsCapacity)/planka/logs)",
-      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/planka/postgres_data)"
+      "logs": "$HOST_PATH($LOCATION(ApplicationsCapacity)/planka/logs)"
     },
     "network": {
       "web_port": {"bind_mode": "published", "port_number": 30034}

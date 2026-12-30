@@ -14,9 +14,9 @@ truenas_name: dockge
 status: draft
 managed: generated
 upstream:
-  version: 1.3.8
+  version: 1.3.17
   app_version: 1.5.0
-  questions_sha: 442c801503f97dba6cab839b84bb8d9a9ede8bf66f291678700fc6dfd3eed110
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  questions_sha: bf886b08a42268e227cdec6cb7f0ce7a9ff7f93403d8157ee8c495e93dedba41
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/dockge
 notes: []

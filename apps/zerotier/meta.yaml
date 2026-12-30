@@ -13,9 +13,9 @@ truenas_name: zerotier
 status: draft
 managed: generated
 upstream:
-  version: 1.3.7
+  version: 1.3.18
   app_version: 1.14.2
-  questions_sha: 7bb8b12998619e2d13ba32fa963c3aa6da9c4da5f6c003eb2089f13d9ef389ee
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  questions_sha: 5be7237e3fcdcb7c3e32ec14a43d5bcdff57984908f9875559f8758b836f6620
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/zerotier
 notes: []

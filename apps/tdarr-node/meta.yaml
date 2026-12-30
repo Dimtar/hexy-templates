@@ -13,9 +13,9 @@ truenas_name: tdarr-node
 status: draft
 managed: generated
 upstream:
-  version: 1.1.44
-  app_version: 2.94.01
-  questions_sha: e978b5536d92ae71aaca49cdf6b60757f437a2aba2d1369e99b7eb10be0e5799
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.70
+  app_version: 3.14.00
+  questions_sha: 782b8cc9118376a2d6f8960c70f7a9b2792697470a67eb5d1e81948993e1fdef
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/tdarr-node
 notes: []

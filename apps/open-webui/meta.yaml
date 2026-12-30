@@ -17,10 +17,10 @@ truenas_name: open-webui
 status: draft
 managed: generated
 upstream:
-  version: 1.3.28
-  app_version: v0.11.4
-  questions_sha: 013d625f134086479dbb60c32d549e9adcb5ef8eabf644a516a203a284176fc1
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.4.0
+  app_version: v0.14.3
+  questions_sha: d5af0689a18ddd34b5241efe3a7e1c904cf71f78c1f0b2f6db18ca5d572cb939
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/open-webui
 notes: []
 curated: true

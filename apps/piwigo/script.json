@@ -1,8 +1,8 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS piwigo 1.4.11"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS piwigo 1.5.0"
   },
   "installation_questions": [
     {
@@ -21,6 +21,12 @@
       "question": "Admin email",
       "type": "text",
       "key": "admin_email",
+      "required": true
+    },
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
       "required": true
     }
   ],
@@ -41,25 +47,21 @@
     {
       "path": "$LOCATION(ApplicationsPerformance)/piwigo/gallery",
       "snapshot": {"id": "gallery"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/piwigo/mariadb_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "mariadb_data"}
     }
   ],
   "app_values": {
     "piwigo": {
-      "db_password": "$RANDOM_STRING(16)",
-      "db_root_password": "$RANDOM_STRING(16)",
       "admin_name": "$QUESTION(admin_name)",
       "admin_password": "$QUESTION(admin_password)",
       "admin_email": "$QUESTION(admin_email)"
     },
+    "mariadb": {
+      "password": "$QUESTION(password)",
+      "root_password": "$RANDOM_STRING(16)"
+    },
     "storage": {
       "config": "$HOST_PATH($LOCATION(ApplicationsPerformance)/piwigo/config)",
       "gallery": "$HOST_PATH($LOCATION(ApplicationsPerformance)/piwigo/gallery)",
-      "mariadb_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/piwigo/mariadb_data)",
       "additional_storage": [
         "$MOUNTED_HOST_PATH($LOCATION(Media), /media)"
       ]

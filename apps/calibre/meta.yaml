@@ -19,9 +19,9 @@ truenas_name: calibre
 status: draft
 managed: generated
 upstream:
-  version: 1.2.20
-  app_version: 9.15.0
-  questions_sha: b72141891c1f06750ea1bb2eedefd8b2f85d89454ee51685e4a1b81d4069c10e
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.2.42
+  app_version: 9.21.0
+  questions_sha: 4ccd4ba55c0ca5019c9fa02913b7c70b1faee1b48ab336314fa2fce18d546318
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/calibre
 notes: []

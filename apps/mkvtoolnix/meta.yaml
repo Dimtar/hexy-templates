@@ -13,10 +13,10 @@ truenas_name: mkvtoolnix
 status: draft
 managed: generated
 upstream:
-  version: 1.1.16
-  app_version: v26.09.2
-  questions_sha: 44ff2f8b4deff0e86f2708f8b2f281b9d3e9b012d2f36ff00edbbf88d781513d
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.30
+  app_version: v26.12.2
+  questions_sha: 1db30b1f92896f1a3a815eb0d8d52031d6bd932d40de48a3faaa9ee6a04603c4
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/mkvtoolnix
 notes: []
 curated: true

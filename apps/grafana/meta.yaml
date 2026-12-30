@@ -17,9 +17,9 @@ truenas_name: grafana
 status: draft
 managed: generated
 upstream:
-  version: 1.4.27
-  app_version: 13.3.0
-  questions_sha: 6691c8f9ebb644108aa9deda8ba7035630e9def00b151ea7b0876c28cdf67333
-  commit: 3197f4907995386127ef5a1a1d951b4c04dd272c
+  version: 1.4.36
+  app_version: 13.4.1
+  questions_sha: 34681f83a33c9d048a3707129f83bdc8b4d1b763482663a11034b300fbd686d1
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/grafana
 notes: []

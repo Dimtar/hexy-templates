@@ -14,9 +14,9 @@ truenas_name: dashy
 status: draft
 managed: generated
 upstream:
-  version: 2.0.54
-  app_version: 4.7.17
-  questions_sha: f43fe2af181d6b770cb6cd9ec2be37a305fd6e0e28f3034d2b6adfdf3717b87f
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 2.0.90
+  app_version: 4.10.15
+  questions_sha: 0173d006233e40fc53dad81dc2f400c3def315456520eaa7b6f510dd61d61052
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/dashy
 notes: []

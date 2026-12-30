@@ -14,9 +14,9 @@ truenas_name: bitcoind-knots
 status: draft
 managed: generated
 upstream:
-  version: 1.1.28
+  version: 1.1.31
   app_version: v29.4.2
-  questions_sha: f7a39e73791980273228bc7b36b19e566ae8c188ac14b9fcdc66396eadffd982
-  commit: 44b1900f7e5ef6b2b2fb54a7a831de32bfec6573
+  questions_sha: 0dedab7c8a2aa1694c3fd8a09618a9847251e2b9c646f4a34b26b7c2acf63aef
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/bitcoind-knots
 notes: []

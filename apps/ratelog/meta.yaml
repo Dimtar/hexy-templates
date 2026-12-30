@@ -16,10 +16,10 @@ truenas_name: ratelog
 status: draft
 managed: generated
 upstream:
-  version: 1.0.15
-  app_version: v2.0.1
-  questions_sha: b262da2e46218382568c46958855366d92130ac85c7977859620cffe70556286
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.0
+  app_version: v2.8.0
+  questions_sha: 5d89c36d8ccab1bfa369fc02bf84248c4dae1eedb85b1e8ceab91aa16ad2a1e3
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/ratelog
 notes: []
 curated: true

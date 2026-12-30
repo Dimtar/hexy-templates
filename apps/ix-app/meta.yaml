@@ -11,9 +11,9 @@ truenas_name: ix-app
 status: draft
 managed: generated
 upstream:
-  version: 1.4.4
-  app_version: 1.4.3
-  questions_sha: 6e9ec3c4372c59c8f9e4a4161d85069354ad34c289ecd4753033c34828d2db0c
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.4.13
+  app_version: 1.4.13
+  questions_sha: 814bc5e8b843980caaf7a50b2d60a0b349739e07ab16416a3a1309c1865ed474
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/stable/ix-app
 notes: []

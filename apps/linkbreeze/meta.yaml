@@ -20,9 +20,9 @@ truenas_name: linkbreeze
 status: draft
 managed: generated
 upstream:
-  version: 1.0.0
-  app_version: 1.6.1
-  questions_sha: 7786b3d9b5ee6d7a34b36d39e3686e1ec85d6a74c6330513303aebafe61da52d
-  commit: bbae47f3c0aa7e53a5689673e2e7ffd05601c5f9
+  version: 1.0.9
+  app_version: v1.6.5
+  questions_sha: 894c547d330de92d0bef3513da446fd1d421c6957561f2220bfca40b7deea933
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/linkbreeze
 notes: []

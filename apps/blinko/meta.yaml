@@ -14,10 +14,10 @@ truenas_name: blinko
 status: draft
 managed: generated
 upstream:
-  version: 1.0.24
-  app_version: 1.8.8
-  questions_sha: 4cb948ce5e8502fe14aecad7a8d53f8ee5b8fbc26ab2013e7744439c5aa6e10d
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.0
+  app_version: 1.8.9
+  questions_sha: 0da4f8a5e2a4d38c54b679cf36f05767cfd284e593cc92ec6f30fc3f400e5767
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/blinko
 notes: []
 curated: true

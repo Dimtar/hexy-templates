@@ -13,9 +13,9 @@ truenas_name: rdt-client
 status: draft
 managed: generated
 upstream:
-  version: 1.1.24
-  app_version: 2.0.142
-  questions_sha: 8addfe3d3d87ed5531d2c0d2b6f01789b9ec8e096bbcdf9838d2f80f5d9a6a52
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.38
+  app_version: 2.0.150
+  questions_sha: db0c463b312f5343b7e8c22451eb5eb47bbd48a1c8749045acc6fcef31c7c1c1
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/rdt-client
 notes: []

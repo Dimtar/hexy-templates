@@ -13,10 +13,10 @@ truenas_name: scrypted
 status: draft
 managed: generated
 upstream:
-  version: 1.1.12
-  app_version: v0.147.0-noble-full
-  questions_sha: b9e15bd8988e2fa7d6efeff1c6c24b9f3981e2152c29500f6ebceb2f2b459db3
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.28
+  app_version: v0.151.0-noble-full
+  questions_sha: 0c6a5b3be88b78c9b3e9d6893bff7584e9cea49c8939c2163852782d527451f5
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/scrypted
 notes: []
 curated: true

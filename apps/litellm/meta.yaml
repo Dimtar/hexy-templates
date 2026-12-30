@@ -16,9 +16,9 @@ truenas_name: litellm
 status: draft
 managed: generated
 upstream:
-  version: 1.0.10
-  app_version: v1.106.2
-  questions_sha: 5ad2b45bb1580ce026c4251936d2224f1ea9ee921ca3803a5ab8e200ea2e8933
-  commit: c675b3a455ddb70c3bd9038ba265826978192a4f
+  version: 1.1.0
+  app_version: 1.115.1
+  questions_sha: d2c129b0902cb66b98cd2aea7bab24898558a85f2702db3a2d7543f5adc6cffc
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/litellm
 notes: []

@@ -1,14 +1,20 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS litellm 1.0.10"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS litellm 1.1.0"
   },
   "installation_questions": [
     {
       "question": "Salt key",
       "type": "password",
       "key": "salt_key",
+      "required": true
+    },
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
       "required": true
     }
   ],
@@ -25,22 +31,16 @@
       "path": "$LOCATION(ApplicationsPerformance)/litellm/config",
       "owner": {"user": "apps"},
       "snapshot": {"id": "config"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/litellm/postgres_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "postgres_data"}
     }
   ],
   "app_values": {
     "litellm": {
-      "db_password": "$RANDOM_STRING(16)",
       "master_key": "$RANDOM_STRING(32)",
       "salt_key": "$QUESTION(salt_key)"
     },
+    "postgres": {"password": "$QUESTION(password)"},
     "storage": {
-      "config": "$HOST_PATH($LOCATION(ApplicationsPerformance)/litellm/config)",
-      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/litellm/postgres_data)"
+      "config": "$HOST_PATH($LOCATION(ApplicationsPerformance)/litellm/config)"
     },
     "network": {
       "web_port": {"bind_mode": "published", "port_number": 30528}

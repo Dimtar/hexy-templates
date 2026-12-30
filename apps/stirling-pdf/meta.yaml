@@ -17,9 +17,9 @@ truenas_name: stirling-pdf
 status: draft
 managed: generated
 upstream:
-  version: 1.1.32
-  app_version: 3.0.2
-  questions_sha: ac6c771d2c5ec17ed65184e71ec7b96dbaa0fd7624f0756a89c331b7322e9799
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.53
+  app_version: 3.6.3
+  questions_sha: 5e9b0ad6737b57c4e0b66ac2a954d73014fe99d208190bd872a07398ecf281ad
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/stirling-pdf
 notes: []

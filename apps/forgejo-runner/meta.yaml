@@ -14,9 +14,9 @@ truenas_name: forgejo-runner
 status: draft
 managed: generated
 upstream:
-  version: 2.0.24
-  app_version: 13.2.0
-  questions_sha: 60b50db22b6d8a1c90dea7472eb93b2a087a89f23e4282349bc927b80d634261
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 2.0.40
+  app_version: 13.3.0
+  questions_sha: e10e7bfe7da48e78bafdef0169b5cccf411de2c502130a23ca7f686a92f379ff
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/forgejo-runner
 notes: []

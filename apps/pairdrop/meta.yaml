@@ -13,10 +13,10 @@ truenas_name: pairdrop
 status: draft
 managed: generated
 upstream:
-  version: 1.1.7
-  app_version: v1.11.2
-  questions_sha: 6b32a0165fc7eafc19a4188031540c831a53dd3a9897e071a58304a5f5d73a96
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.19
+  app_version: v1.11.3
+  questions_sha: 489e18051b672e19367b8abfe1cc5dd638adc9b00cfe687adbe50c3fa6a95f9b
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/pairdrop
 notes: []
 curated: true

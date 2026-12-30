@@ -17,9 +17,9 @@ truenas_name: anki-sync-server
 status: draft
 managed: generated
 upstream:
-  version: 1.1.10
-  app_version: 25.09.2
-  questions_sha: e676ca0added4691e0f8c5776ebfd6a0c3418ed7ba8dd9a81db747e011e5ae8f
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.2.24
+  app_version: 26.09.5
+  questions_sha: dd1bfe97970b37ee0c2d5da85461599045addce1e5fd05020438550d82eb7d92
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/anki-sync-server
 notes: []

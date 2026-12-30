@@ -15,9 +15,9 @@ truenas_name: komga
 status: draft
 managed: generated
 upstream:
-  version: 1.4.17
-  app_version: 1.28.1
-  questions_sha: 994911be4d8787ed0634993cb2505efe2de215b1b064b225238690925c33d844
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.4.35
+  app_version: 1.30.3
+  questions_sha: 78f18073ae6d4feea2a337c007b01b34b7d08d24804e1bbaf1690d1e1b73e384
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/komga
 notes: []

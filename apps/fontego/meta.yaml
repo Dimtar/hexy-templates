@@ -19,9 +19,9 @@ truenas_name: fontego
 status: draft
 managed: generated
 upstream:
-  version: 1.0.0
-  app_version: 0.3.0
-  questions_sha: b33e1572543b186a18c4b617f8e5975ab55485d4401745dec1b19d9bcfcd75f4
-  commit: 3cd64c91d19299a385d95b3f9e1ddfc051119e36
+  version: 1.0.3
+  app_version: 0.4.0
+  questions_sha: 73fdb668a8e1210823eb077dd8906ee331fec2fdc425cc7ae5ba1d12d7e09226
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/fontego
 notes: []

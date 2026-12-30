@@ -17,9 +17,9 @@ truenas_name: monero-lws
 status: draft
 managed: generated
 upstream:
-  version: 1.2.10
-  app_version: '1.0'
-  questions_sha: d35b5503c76eb319b1743117973f9e4de7d4989dfe71af4ed53bc45d8445ed85
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.2.26
+  app_version: v1.0.6
+  questions_sha: ee708486aae94aba60e10f3ddcd7cea268d60117c2bb6f38d1efabbe7296caea
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/monero-lws
 notes: []

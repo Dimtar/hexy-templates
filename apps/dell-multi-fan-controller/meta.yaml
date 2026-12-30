@@ -20,9 +20,9 @@ truenas_name: dell-multi-fan-controller
 status: draft
 managed: generated
 upstream:
-  version: 1.1.2
+  version: 1.1.3
   app_version: 1.17.3
-  questions_sha: fd341e2cc79020cbcd501e8536dd9c3d8771517aaf0b81ad9731e752295b38b5
-  commit: 04c22b7a87b0266980c45157a893c3b06d9d47fc
+  questions_sha: bdbce8a95107ebea421be0bcb0c1273face85276cca40ff9460a838fa4a68fb4
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/dell-multi-fan-controller
 notes: []

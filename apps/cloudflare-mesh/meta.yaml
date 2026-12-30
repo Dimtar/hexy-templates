@@ -14,9 +14,9 @@ truenas_name: cloudflare-mesh
 status: draft
 managed: generated
 upstream:
-  version: 1.0.1
-  app_version: 2026.7.0
-  questions_sha: b69ba0dcc007227351bd4b2b9ba3001b3c057636ba7fb8f7e1f0d2299992e51a
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.0.12
+  app_version: 2026.10.0
+  questions_sha: 29bcba6da2a5c00cac91f3fd813e646b7dd73487af98c1b20a49be5edd27dd2f
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/cloudflare-mesh
 notes: []

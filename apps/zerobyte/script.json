@@ -1,8 +1,8 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS zerobyte 1.1.35"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS zerobyte 1.1.53"
   },
   "requirements": {
     "locations": ["ApplicationsPerformance"],
@@ -15,6 +15,7 @@
     {"path": "$LOCATION(ApplicationsPerformance)/zerobyte"},
     {
       "path": "$LOCATION(ApplicationsPerformance)/zerobyte/config",
+      "owner": {"user": "apps"},
       "snapshot": {"id": "config"}
     }
   ],

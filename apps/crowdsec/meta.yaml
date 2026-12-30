@@ -15,9 +15,9 @@ truenas_name: crowdsec
 status: draft
 managed: generated
 upstream:
-  version: 1.0.1
-  app_version: v1.8.2
-  questions_sha: 37d0e86a9943a9f2e46037555164a962613de04682057b207cae43b7073ad1aa
-  commit: 459b8f6f295a87ac5978ff3386866ccae30c3a47
+  version: 1.0.6
+  app_version: v1.8.3
+  questions_sha: 3bc2b870582fea6ba4504d4a8061a234f812542160e83bcb715a180b2a1a85e0
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/crowdsec
 notes: []

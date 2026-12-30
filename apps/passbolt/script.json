@@ -1,9 +1,17 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS passbolt 1.4.16"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS passbolt 1.5.0"
   },
+  "installation_questions": [
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
+    }
+  ],
   "requirements": {
     "locations": ["ApplicationsPerformance"],
     "specifications": ["2CORE"],
@@ -21,23 +29,17 @@
     {
       "path": "$LOCATION(ApplicationsPerformance)/passbolt/jwt",
       "snapshot": {"id": "jwt"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/passbolt/mariadb_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "mariadb_data"}
     }
   ],
   "app_values": {
-    "passbolt": {
-      "db_password": "$RANDOM_STRING(16)",
-      "db_root_password": "$RANDOM_STRING(16)",
-      "app_url": "http://$SERVER_LAN_IP:30097"
+    "passbolt": {"app_url": "http://$SERVER_LAN_IP:30097"},
+    "mariadb": {
+      "password": "$QUESTION(password)",
+      "root_password": "$RANDOM_STRING(16)"
     },
     "storage": {
       "gpg": "$HOST_PATH($LOCATION(ApplicationsPerformance)/passbolt/gpg)",
-      "jwt": "$HOST_PATH($LOCATION(ApplicationsPerformance)/passbolt/jwt)",
-      "mariadb_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/passbolt/mariadb_data)"
+      "jwt": "$HOST_PATH($LOCATION(ApplicationsPerformance)/passbolt/jwt)"
     },
     "network": {
       "web_port": {"bind_mode": "published", "port_number": 30097}

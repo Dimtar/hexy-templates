@@ -13,10 +13,10 @@ truenas_name: donetick
 status: draft
 managed: generated
 upstream:
-  version: 1.1.12
-  app_version: v0.1.80
-  questions_sha: cfad4c6a19a8e0ceaaad0c1bd5083cda5242bdab29c0a25edc5dd7d83b2dd862
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.29
+  app_version: v0.1.91
+  questions_sha: a96e1aa7b4eac67757ebb95ddb4910b82818d9fb626cfefbb983b26bcdfc56f3
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/donetick
 notes: []
 curated: true

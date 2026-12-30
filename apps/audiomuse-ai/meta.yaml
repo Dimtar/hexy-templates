@@ -18,9 +18,9 @@ truenas_name: audiomuse-ai
 status: draft
 managed: generated
 upstream:
-  version: 1.0.44
-  app_version: 3.6.3
-  questions_sha: 205e560b82180f33124486ec28538a820b20a5bd6feef26ce03030f9b8a15507
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.0
+  app_version: 3.9.0
+  questions_sha: 38dafef2448210d9e88b1af48a4042e868dd064bc2bd7b1fcfb85ea042999ad9
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/audiomuse-ai
 notes: []

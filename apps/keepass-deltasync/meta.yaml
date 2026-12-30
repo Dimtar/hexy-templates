@@ -17,9 +17,9 @@ truenas_name: keepass-deltasync
 status: draft
 managed: generated
 upstream:
-  version: 1.0.6
-  app_version: 0.6.0
-  questions_sha: f1ad32941267769157ed2b562e1531dbf2ee2b84b76dfd402b33ecad0d90a570
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.0
+  app_version: 0.6.2
+  questions_sha: 5f4fc331b03832547396114fe5e25eb0becb05dbd0c00d7946bbc99f1aa64202
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/keepass-deltasync
 notes: []

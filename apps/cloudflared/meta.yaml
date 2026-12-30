@@ -15,9 +15,9 @@ truenas_name: cloudflared
 status: draft
 managed: generated
 upstream:
-  version: 2.0.23
-  app_version: 2026.9.3
-  questions_sha: 6d8c58c44ba250a1951edde3ff6acd3a4a9d3f74db2d5734e322a13c431057b0
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 2.0.48
+  app_version: 2026.12.2
+  questions_sha: d1816b9a677e2edc51349a91b0b1ed5b81393d0e23e7851b25949c96325ac777
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/cloudflared
 notes: []

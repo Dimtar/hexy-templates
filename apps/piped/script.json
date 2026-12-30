@@ -1,8 +1,8 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS piped 1.2.31"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS piped 1.3.0"
   },
   "installation_questions": [
     {
@@ -16,33 +16,31 @@
       "type": "password",
       "key": "proxy_url",
       "required": true
+    },
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
     }
   ],
   "requirements": {
-    "locations": ["ApplicationsPerformance", "Media"],
+    "locations": ["Media"],
     "specifications": ["2CORE"],
     "permissions": ["READ_WRITE_LOCATIONS"],
     "ports": [30271, 30272, 30273]
   },
   "ensure_directories_exists": [
-    {"path": "$LOCATION(ApplicationsPerformance)"},
-    {"path": "$LOCATION(ApplicationsPerformance)/piped"},
-    {"path": "$LOCATION(Media)", "network_share": true},
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/piped/postgres_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "postgres_data"}
-    }
+    {"path": "$LOCATION(Media)", "network_share": true}
   ],
   "app_values": {
     "piped": {
-      "db_password": "$RANDOM_STRING(16)",
       "backend_url": "$QUESTION(backend_url)",
       "frontend_url": "http://$SERVER_LAN_IP:30271",
       "proxy_url": "$QUESTION(proxy_url)"
     },
+    "postgres": {"password": "$QUESTION(password)"},
     "storage": {
-      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/piped/postgres_data)",
       "additional_storage": [
         "$MOUNTED_HOST_PATH($LOCATION(Media), /media)"
       ]

@@ -17,9 +17,9 @@ truenas_name: pgadmin
 status: draft
 managed: generated
 upstream:
-  version: 1.3.13
-  app_version: '9.18'
-  questions_sha: 97de19c499ebdadb6d8724e878eacccbf262af11bc1de136e574f1c5ae5962f5
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.3.26
+  app_version: '9.20'
+  questions_sha: 9f97cbff20172d90829a28561461e8b2059d84e4c986bdc7249a1229115dcda4
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/pgadmin
 notes: []

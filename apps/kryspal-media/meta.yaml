@@ -23,9 +23,9 @@ truenas_name: kryspal-media
 status: draft
 managed: generated
 upstream:
-  version: 1.0.1
-  app_version: 0.9.16
-  questions_sha: 98bb9b51cecd7de3af6c5b96ad5a279238956c5c58ab4e51bc0da3db9d7f3a87
-  commit: 90ee0e031320b6b758863a854ced5e60f4c40010
+  version: 1.1.0
+  app_version: 1.0.0
+  questions_sha: afa7a080814c9289370b1f9eb6b174a023777d4a3513e1b9237890ab0df4b31e
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/kryspal-media
 notes: []

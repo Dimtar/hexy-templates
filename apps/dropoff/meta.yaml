@@ -17,9 +17,9 @@ truenas_name: dropoff
 status: draft
 managed: generated
 upstream:
-  version: 1.0.0
-  app_version: 2026.12.1
-  questions_sha: b886b5feb9f7329d2e1644f64f126b6c10e83a1157ad452638f70d0da6c20325
-  commit: 7bcade0f52f08c6aea6179f2fe0f1c5f2fa2df4f
+  version: 1.0.3
+  app_version: 2026.12.2
+  questions_sha: 5e26813226d68d9ee0084b12ed7e418b519ff8d317ac6e3a056cac5be3feb951
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/dropoff
 notes: []

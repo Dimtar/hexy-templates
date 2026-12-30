@@ -22,10 +22,10 @@ truenas_name: nevu
 status: draft
 managed: generated
 upstream:
-  version: 1.1.9
+  version: 1.1.20
   app_version: 1.4.3
-  questions_sha: 9c30e714650beced4a4e269fda6fff1dbeb5a9028b3c1787c643c97cf7f622ab
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  questions_sha: 842a4201a1dedc9058f3e8679899372e38a10f49e875e9f9354d8aeebf405a68
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/nevu
 notes: []
 curated: true

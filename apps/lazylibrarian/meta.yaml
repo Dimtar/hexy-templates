@@ -14,9 +14,9 @@ truenas_name: lazylibrarian
 status: draft
 managed: generated
 upstream:
-  version: 1.1.93
-  app_version: 978c264e-ls362
-  questions_sha: fe5b95b60cb31e758730684a754d23f332bc40d084f83fe631fdecb6df33e864
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.160
+  app_version: 488f2e3f-ls434
+  questions_sha: 433138b354d1114a6f2c3e2495c5cd5da25060c7c951763ff6e1a2a043d6bb21
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/lazylibrarian
 notes: []

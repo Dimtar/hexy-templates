@@ -23,9 +23,9 @@ truenas_name: scanvento
 status: draft
 managed: generated
 upstream:
-  version: 1.0.4
-  app_version: 0.0.16
-  questions_sha: cd3b8d4529d279bc585be1239072b80a2d2508750cbbb734f1c96e41ce3089e8
-  commit: 4dda88572397f9e84adfa9372c91dd63601919c3
+  version: 1.1.0
+  app_version: 0.0.99
+  questions_sha: 2ee319187b1c92b816072948d5d552f184c9fdf7aff9bc6ef1cb6dc16c6e356a
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/scanvento
 notes: []

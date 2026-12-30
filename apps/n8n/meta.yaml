@@ -17,10 +17,10 @@ truenas_name: n8n
 status: draft
 managed: generated
 upstream:
-  version: 1.10.133
-  app_version: 2.42.2
-  questions_sha: 93144650765f66a6672a2490c22172b371235ac8b91fd03ee4cb07267f5f7426
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.11.0
+  app_version: 3.8.2
+  questions_sha: c677d5b185d6b6778805d147fc3d8be58a1ceade6f5f7c7f5d36549fca104c76
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/n8n
 notes: []
 curated: true

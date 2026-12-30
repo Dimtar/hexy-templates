@@ -1,9 +1,17 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS openfamily 1.0.9"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS openfamily 1.1.0"
   },
+  "installation_questions": [
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
+    }
+  ],
   "requirements": {
     "locations": ["ApplicationsPerformance"],
     "specifications": ["2CORE"],
@@ -17,21 +25,13 @@
       "path": "$LOCATION(ApplicationsPerformance)/openfamily/uploads",
       "owner": {"user": "apps"},
       "snapshot": {"id": "uploads"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/openfamily/postgres_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "postgres_data"}
     }
   ],
   "app_values": {
-    "openfamily": {
-      "db_password": "$RANDOM_STRING(16)",
-      "jwt_secret": "$RANDOM_STRING(32)"
-    },
+    "openfamily": {"jwt_secret": "$RANDOM_STRING(32)"},
+    "postgres": {"password": "$QUESTION(password)"},
     "storage": {
-      "uploads": "$HOST_PATH($LOCATION(ApplicationsPerformance)/openfamily/uploads)",
-      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/openfamily/postgres_data)"
+      "uploads": "$HOST_PATH($LOCATION(ApplicationsPerformance)/openfamily/uploads)"
     },
     "network": {
       "web_port": {"bind_mode": "published", "port_number": 30488}

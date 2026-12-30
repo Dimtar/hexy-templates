@@ -19,9 +19,9 @@ truenas_name: filebrowser-quantum
 status: draft
 managed: generated
 upstream:
-  version: 1.1.32
-  app_version: 1.5.6-stable
-  questions_sha: 752fd72995b1bfade0e0759c5ff1b785f63128a4c1e31fb3b15b140556b8eea2
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.50
+  app_version: 2.1.1-stable
+  questions_sha: 6fc905707e2d04a535960611369dc2d6c309412ae2684a09efde55be989885ae
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/filebrowser-quantum
 notes: []

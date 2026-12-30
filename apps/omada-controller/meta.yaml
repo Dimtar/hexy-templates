@@ -15,9 +15,9 @@ truenas_name: omada-controller
 status: draft
 managed: generated
 upstream:
-  version: 1.4.12
-  app_version: 6.3.0.45
-  questions_sha: acb081cdb8cd28a3c46137bb2048f46706b7346892116e75868abd93e38e9c08
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.4.36
+  app_version: 6.4.0.53
+  questions_sha: 4e270b09e6df525cb7efb4fbfa3eb896b70f5f0c2ab71217f8bb9fe5c1e71eec
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/omada-controller
 notes: []

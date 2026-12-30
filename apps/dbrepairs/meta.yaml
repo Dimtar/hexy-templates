@@ -16,9 +16,9 @@ truenas_name: dbrepairs
 status: draft
 managed: generated
 upstream:
-  version: 1.0.5
-  app_version: 0.2.2
-  questions_sha: 13c20d654b4473594d31edd6125636e004b2a5b25861106a2c27354f44e41311
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.0
+  app_version: 0.2.4
+  questions_sha: 2d873131d437884049056c69be1519d2b70d2b3a8f6331c992379f9a3e801c4c
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/dbrepairs
 notes: []

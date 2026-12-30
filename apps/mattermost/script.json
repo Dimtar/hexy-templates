@@ -1,9 +1,17 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS mattermost 1.2.46"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS mattermost 1.3.0"
   },
+  "installation_questions": [
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
+    }
+  ],
   "requirements": {
     "locations": ["ApplicationsPerformance", "ApplicationsCapacity"],
     "specifications": ["2CORE"],
@@ -35,26 +43,18 @@
     {
       "path": "$LOCATION(ApplicationsPerformance)/mattermost/bleve_indexes",
       "snapshot": {"id": "bleve_indexes"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/mattermost/postgres_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "postgres_data"}
     }
   ],
   "app_values": {
-    "mattermost": {
-      "db_password": "$RANDOM_STRING(16)",
-      "site_url": "http://$SERVER_LAN_IP:30252"
-    },
+    "mattermost": {"site_url": "http://$SERVER_LAN_IP:30252"},
+    "postgres": {"password": "$QUESTION(password)"},
     "storage": {
       "config": "$HOST_PATH($LOCATION(ApplicationsPerformance)/mattermost/config)",
       "data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/mattermost/data)",
       "logs": "$HOST_PATH($LOCATION(ApplicationsCapacity)/mattermost/logs)",
       "plugins": "$HOST_PATH($LOCATION(ApplicationsPerformance)/mattermost/plugins)",
       "client_plugins": "$HOST_PATH($LOCATION(ApplicationsPerformance)/mattermost/client_plugins)",
-      "bleve_indexes": "$HOST_PATH($LOCATION(ApplicationsPerformance)/mattermost/bleve_indexes)",
-      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/mattermost/postgres_data)"
+      "bleve_indexes": "$HOST_PATH($LOCATION(ApplicationsPerformance)/mattermost/bleve_indexes)"
     },
     "network": {
       "web_port": {"bind_mode": "published", "port_number": 30252},

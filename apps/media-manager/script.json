@@ -1,14 +1,20 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS media-manager 1.2.30"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS media-manager 1.3.0"
   },
   "installation_questions": [
     {
       "question": "Auth token secret",
       "type": "password",
       "key": "auth_token_secret",
+      "required": true
+    },
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
       "required": true
     }
   ],
@@ -36,24 +42,18 @@
       "path": "$LOCATION(ApplicationsPerformance)/media-manager/config",
       "owner": {"user": "apps"},
       "snapshot": {"id": "config"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/media-manager/postgres_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "postgres_data"}
     }
   ],
   "app_values": {
     "media_manager": {
-      "db_password": "$RANDOM_STRING(16)",
       "frontend_url": "http://$SERVER_LAN_IP:30307",
       "auth_token_secret": "$QUESTION(auth_token_secret)"
     },
+    "postgres": {"password": "$QUESTION(password)"},
     "storage": {
       "data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/media-manager/data)",
       "images": "$HOST_PATH($LOCATION(ApplicationsPerformance)/media-manager/images)",
       "config": "$HOST_PATH($LOCATION(ApplicationsPerformance)/media-manager/config)",
-      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/media-manager/postgres_data)",
       "additional_storage": [
         "$MOUNTED_HOST_PATH($LOCATION(Media), /media)"
       ]

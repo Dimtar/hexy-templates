@@ -13,9 +13,9 @@ truenas_name: photoview
 status: draft
 managed: generated
 upstream:
-  version: 1.2.31
+  version: 1.3.0
   app_version: 2.4.0
-  questions_sha: f9a1664f8c1608dc995a022473336947f566117bed0dc2c43b8cfa84c6e0b10f
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  questions_sha: ac27e1634bdafbac6204f11db892118521893a50cf772c5a7d92b22b020835f2
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/photoview
 notes: []

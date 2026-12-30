@@ -24,9 +24,9 @@ truenas_name: pigallery2
 status: draft
 managed: generated
 upstream:
-  version: 1.3.7
-  app_version: 3.5.2
-  questions_sha: 18814afb159d5ad9ff7f813ce2097af0476816aef2e40a13f6d36ea1ab7b791f
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.3.24
+  app_version: 4.0.0
+  questions_sha: 1a95e5e04271e6625ab962f4c62b007f1c40fc8ff090959e8761e1857c2b9df9
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/pigallery2
 notes: []

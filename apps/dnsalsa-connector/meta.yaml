@@ -17,9 +17,9 @@ truenas_name: dnsalsa-connector
 status: draft
 managed: generated
 upstream:
-  version: 1.0.1
-  app_version: 1.1.4
-  questions_sha: d178bbddcdc67b9ac9facf6e2bbcb1ce6fad5c73edcad606a3d373e03172b55c
-  commit: 90ee0e031320b6b758863a854ced5e60f4c40010
+  version: 1.0.13
+  app_version: 1.2.4
+  questions_sha: f6ddd30a144462bbe669e3bdc98c70ac7ac4dd416f33503393337ba17be6b8fd
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/dnsalsa-connector
 notes: []

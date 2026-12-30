@@ -13,9 +13,9 @@ truenas_name: vitransfer
 status: draft
 managed: generated
 upstream:
-  version: 1.2.62
-  app_version: 1.3.8
-  questions_sha: 0d2869ed59c2031917677aed81dd87761c09b4bb17068b4b81d9fd69160a64bf
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.3.0
+  app_version: 1.4.12
+  questions_sha: 5263c761b6dab5ecf391f3310b2d302f09f0ee4e98794a5ea510ebe9d4cdaae4
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/vitransfer
 notes: []

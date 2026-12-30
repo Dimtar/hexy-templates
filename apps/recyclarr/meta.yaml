@@ -14,9 +14,9 @@ truenas_name: recyclarr
 status: draft
 managed: generated
 upstream:
-  version: 1.3.32
-  app_version: 9.0.0
-  questions_sha: 5c084d8f4ac7f3e186662c56d4b6712acc6388ddac352978a31bbe8b0bf349b7
-  commit: 44b1900f7e5ef6b2b2fb54a7a831de32bfec6573
+  version: 1.3.38
+  app_version: 9.3.0
+  questions_sha: e133fc9c6b043a5db1f5c8de10d9acb855927d8cf246553d72166aa3ad579ecd
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/recyclarr
 notes: []

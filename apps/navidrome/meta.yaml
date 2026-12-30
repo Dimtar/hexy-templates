@@ -14,10 +14,10 @@ truenas_name: navidrome
 status: draft
 managed: generated
 upstream:
-  version: 1.3.17
-  app_version: 0.64.2
-  questions_sha: ea5a09943aae8a3f70d3cda4cde9334a7ec695a7880c8b37884368a5ae8c1c2a
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.3.30
+  app_version: 0.66.0
+  questions_sha: 83d435c8ad319ef2b28b686fd1ebd291fa6ff8ffa3f962b3d6ffdc6ba1b215b8
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/navidrome
 notes: []
 curated: true

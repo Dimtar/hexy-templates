@@ -1,0 +1,24 @@
+title: Klavidor Server
+description: Self-hosted, end-to-end encrypted server and web vault for the Klavidor password manager
+  and authenticator.
+icon: https://media.sys.truenas.net/apps/klavidor-server/icons/icon.svg
+categories:
+- security
+keywords:
+- password
+- manager
+- authenticator
+- passkeys
+home: https://github.com/Arsslensoft/Klavidor-Server
+screenshots: []
+train: community
+truenas_name: klavidor-server
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 0.6.0
+  questions_sha: 5690419aae5547af17b680f3fa47e29d5f71ff1bac68aa055dacc21ad385a800
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/klavidor-server
+notes: []

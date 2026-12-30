@@ -19,9 +19,9 @@ truenas_name: magic-frame
 status: draft
 managed: generated
 upstream:
-  version: 1.0.3
+  version: 1.1.0
   app_version: 1.5.18
-  questions_sha: b5a73ed529cee8c625e46c6c9ce87ad102e50e4d57fed270718aad38eec4869e
-  commit: 04c22b7a87b0266980c45157a893c3b06d9d47fc
+  questions_sha: 32c42ab87e181fc6247ee217364bf7dfa211c37dac7d7b00323ffedc8b9be832
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/magic-frame
 notes: []

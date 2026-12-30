@@ -1,8 +1,8 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS diskoverdata 1.8.17"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS diskoverdata 1.9.0"
   },
   "requirements": {
     "locations": ["ApplicationsPerformance"],
@@ -16,16 +16,11 @@
     {
       "path": "$LOCATION(ApplicationsPerformance)/diskoverdata/config",
       "snapshot": {"id": "config"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/diskoverdata/es_data",
-      "snapshot": {"id": "es_data"}
     }
   ],
   "app_values": {
     "storage": {
-      "config": "$HOST_PATH($LOCATION(ApplicationsPerformance)/diskoverdata/config)",
-      "es_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/diskoverdata/es_data)"
+      "config": "$HOST_PATH($LOCATION(ApplicationsPerformance)/diskoverdata/config)"
     },
     "network": {
       "web_port": {"bind_mode": "published", "port_number": 30102}

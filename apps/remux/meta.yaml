@@ -17,9 +17,9 @@ truenas_name: remux
 status: draft
 managed: generated
 upstream:
-  version: 1.0.14
-  app_version: 0.35.1
-  questions_sha: faabde13119a9b605d899a815471469ad816c5cb8ed307d799f1e07507251688
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.0.39
+  app_version: 0.45.0
+  questions_sha: ba2e2d118b69dd810ed849cc60f64795cd3c27ee0175239f7e308ed0fbb34a32
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/remux
 notes: []

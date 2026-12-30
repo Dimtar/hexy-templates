@@ -17,9 +17,9 @@ truenas_name: netdata
 status: draft
 managed: generated
 upstream:
-  version: 1.4.31
-  app_version: v2.13.1
-  questions_sha: 76c90327dea56fe357fa4ce8c320212cfbbcddc30cfa4e274f734b964ac1ed6e
-  commit: 7b242f6b3635730f67c5b374f4554526365865f5
+  version: 1.4.34
+  app_version: v2.13.2
+  questions_sha: 289f1b3d816d8f5123d2179419f49958677748c364f17e9a478cef91d7de43c5
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/stable/netdata
 notes: []

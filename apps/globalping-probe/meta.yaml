@@ -21,9 +21,9 @@ truenas_name: globalping-probe
 status: draft
 managed: generated
 upstream:
-  version: 1.1.21
-  app_version: 0.52.1
-  questions_sha: 3f34cbc4ada2353e0f40fac9f509d911e3f1d5804918f018327575745beb80ee
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.37
+  app_version: 0.56.0
+  questions_sha: 3a7db3e9b261b3cc7c4ce7fba9b4579f0948a1aee8b162df78d353acf8bde017
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/globalping-probe
 notes: []

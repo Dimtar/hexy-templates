@@ -14,9 +14,9 @@ truenas_name: domain-watchdog
 status: draft
 managed: generated
 upstream:
-  version: 1.2.35
-  app_version: v1.4.5
-  questions_sha: 842548418584c6542ae701e5680ac19e521119eb327b81d0ca1fae5328778e27
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.3.1
+  app_version: v1.5.0
+  questions_sha: a22cc41737281789fe382633d272c279d23ed4f2b598bf13593513e988e3f424
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/domain-watchdog
 notes: []

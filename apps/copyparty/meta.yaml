@@ -15,9 +15,9 @@ truenas_name: copyparty
 status: draft
 managed: generated
 upstream:
-  version: 1.1.22
-  app_version: 1.20.24
-  questions_sha: 10fefef0a2aaea69cbf5c7fdd2592658d5e04f360743eb0e07c0cbd5384dc18a
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.40
+  app_version: 1.20.29
+  questions_sha: e640ddb8ade4d8bb95c2421678591a52cd6d3406bba916f25021a00b296a4045
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/copyparty
 notes: []

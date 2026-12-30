@@ -13,9 +13,9 @@ truenas_name: element-web
 status: draft
 managed: generated
 upstream:
-  version: 1.1.27
-  app_version: v1.12.30
-  questions_sha: 38924e2a05a260f6b769564a42e5908855ac0b29e404da80a5a641e3f42862ad
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.46
+  app_version: v1.12.38
+  questions_sha: 115e0cc259b08829e303804915450242e95b293ff56c8caeb6a31d326858146d
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/element-web
 notes: []

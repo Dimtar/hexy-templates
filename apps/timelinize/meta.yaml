@@ -14,9 +14,9 @@ truenas_name: timelinize
 status: draft
 managed: generated
 upstream:
-  version: 1.1.7
+  version: 1.1.18
   app_version: v0.0.28
-  questions_sha: a29bd5836dddada14417158366c967a3cb28b4232cdf09a904b9774e3d06e15d
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  questions_sha: f53609f04d247d3550318ccd3ed57732bd57824105fa6294b2020629e6d981ef
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/timelinize
 notes: []

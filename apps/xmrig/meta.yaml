@@ -16,9 +16,9 @@ truenas_name: xmrig
 status: draft
 managed: generated
 upstream:
-  version: 1.0.9
+  version: 1.0.18
   app_version: v6.26.0
-  questions_sha: b894e08e323379fc33f014200b8436b79de67ceb1aa5c9269b14f9cec7fb0129
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  questions_sha: ab70b21d41b74f99e2cd8fd7642bc97f50cefd9931fc5c3c1f937a6a2b761f43
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/xmrig
 notes: []

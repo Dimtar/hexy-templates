@@ -16,9 +16,9 @@ truenas_name: photoprism
 status: draft
 managed: generated
 upstream:
-  version: 1.4.12
-  app_version: '260919'
-  questions_sha: 5999c1276f7b53bfdbd0fd283d2234578b2cd44c6194032dd251040e70f86360
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.4.26
+  app_version: '261223'
+  questions_sha: b365e2b9f3e97e55fe19df6a20f6cdb04dea9997bdec515fd4053f4767f806c8
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/stable/photoprism
 notes: []

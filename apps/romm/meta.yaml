@@ -19,10 +19,10 @@ truenas_name: romm
 status: draft
 managed: generated
 upstream:
-  version: 1.2.76
+  version: 1.3.0
   app_version: 5.5.2
-  questions_sha: ad8e5a063e3fa1ee0fae596ce9dbf8cffc49e65946cc357e3be28101d3437f7d
-  commit: 7b242f6b3635730f67c5b374f4554526365865f5
+  questions_sha: 940c5ce719d604bdc8976e6dfd6e19c7c07e3f67b2d9fadaeea14ab277e16845
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/romm
 notes: []
 curated: true

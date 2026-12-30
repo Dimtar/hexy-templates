@@ -1,9 +1,17 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS authentik 1.3.47"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS authentik 1.4.0"
   },
+  "installation_questions": [
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
+    }
+  ],
   "requirements": {
     "locations": ["ApplicationsPerformance"],
     "specifications": ["2CORE"],
@@ -27,23 +35,15 @@
       "path": "$LOCATION(ApplicationsPerformance)/authentik/certs",
       "owner": {"user": "apps"},
       "snapshot": {"id": "certs"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/authentik/postgres_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "postgres_data"}
     }
   ],
   "app_values": {
-    "authentik": {
-      "db_password": "$RANDOM_STRING(16)",
-      "secret_key": "$RANDOM_STRING(32)"
-    },
+    "authentik": {"secret_key": "$RANDOM_STRING(32)"},
+    "postgres": {"password": "$QUESTION(password)"},
     "storage": {
       "data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/authentik/data)",
       "templates": "$HOST_PATH($LOCATION(ApplicationsPerformance)/authentik/templates)",
-      "certs": "$HOST_PATH($LOCATION(ApplicationsPerformance)/authentik/certs)",
-      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/authentik/postgres_data)"
+      "certs": "$HOST_PATH($LOCATION(ApplicationsPerformance)/authentik/certs)"
     },
     "network": {
       "http_port": {"bind_mode": "published", "port_number": 30140},

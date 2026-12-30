@@ -19,9 +19,9 @@ truenas_name: cloudgate
 status: draft
 managed: generated
 upstream:
-  version: 1.0.6
-  app_version: v0.8.1
-  questions_sha: 0bd7788d6373cf43c5e5d79c8bb3a771db8d026ab0b4e9d3443756c9bbfcfc05
-  commit: c675b3a455ddb70c3bd9038ba265826978192a4f
+  version: 1.0.16
+  app_version: v0.10.2
+  questions_sha: 74aac2d07019aac4966b314c2eef397806f44f05383c374122b26fcb8db51cb6
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/cloudgate
 notes: []

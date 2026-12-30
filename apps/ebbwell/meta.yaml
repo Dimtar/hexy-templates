@@ -17,9 +17,9 @@ truenas_name: ebbwell
 status: draft
 managed: generated
 upstream:
-  version: 1.0.0
-  app_version: 0.7.1
-  questions_sha: 900fe8895cada5db01c86f282313addffe216c8d84ef7fd3a8e9add3df8c65f4
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.0.16
+  app_version: 0.7.6
+  questions_sha: 6852770106335c0ff725cc7695a9955bb561edce8189ebbbf5e191bf4eca32e7
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/ebbwell
 notes: []

@@ -17,9 +17,9 @@ truenas_name: questarr
 status: draft
 managed: generated
 upstream:
-  version: 1.0.0
-  app_version: 1.7.1
-  questions_sha: 318b9c0c4022f3b2c50973b5e988e696ca29d73c6c7c47bb08c2f683a79adf4c
-  commit: 4a4888d96545d8b9baad0c0d5b15aa18cd29ff36
+  version: 1.0.4
+  app_version: v1.7.3
+  questions_sha: 9bd520cc10f9b94d96f6d8c24f6bf00f8095694d5a2437b5fbf97bcfbec6db9a
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/questarr
 notes: []

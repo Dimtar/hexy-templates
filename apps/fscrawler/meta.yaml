@@ -14,9 +14,9 @@ truenas_name: fscrawler
 status: draft
 managed: generated
 upstream:
-  version: 2.0.33
+  version: 2.1.0
   app_version: 3.1-SNAPSHOT-ocr
-  questions_sha: 790fad735c1a15d0c33b630b9f7c8a0b998d4d64da2c1e8697edf56cd98d253b
-  commit: 90ee0e031320b6b758863a854ced5e60f4c40010
+  questions_sha: f29954c688a01c9b2911fd14965a5f36e5fb2170b404caef7d918bc466890c43
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/fscrawler
 notes: []

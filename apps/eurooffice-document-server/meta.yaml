@@ -14,10 +14,10 @@ truenas_name: eurooffice-document-server
 status: draft
 managed: generated
 upstream:
-  version: 1.0.14
-  app_version: v9.3.4
-  questions_sha: fefed9cb25df4faf1ea18360dc0b8e06589a791e937ba061d00d17a2b9439042
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.0
+  app_version: v9.3.10
+  questions_sha: 0317b63b9097b16bc0e0acb0f9d8229bc8cbd1e6b70171ad572e16c54005da10
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/eurooffice-document-server
 notes: []
 curated: true

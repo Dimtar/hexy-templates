@@ -18,9 +18,9 @@ truenas_name: logforge-unicron
 status: draft
 managed: generated
 upstream:
-  version: 1.0.0
+  version: 1.0.5
   app_version: 3.0.1
-  questions_sha: dcf68dcdfc9eb93ba213d78c8eb8ccac6008ae39e73114be2d6e3b9bd99c4f1a
-  commit: 4dda88572397f9e84adfa9372c91dd63601919c3
+  questions_sha: a16a25e619e753769a32dcb4e2d2ff5a077acbe9d0ed70d487d261a8cffa0ffd
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/logforge-unicron
 notes: []

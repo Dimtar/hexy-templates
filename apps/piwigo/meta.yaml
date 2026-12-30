@@ -16,9 +16,9 @@ truenas_name: piwigo
 status: draft
 managed: generated
 upstream:
-  version: 1.4.11
-  app_version: 16.4.0
-  questions_sha: f16d1d41a7e722e26ad6e6045371711e5259f38a731fdec623c119640ff62999
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.5.0
+  app_version: 16.5.0
+  questions_sha: d1e8efba95e4a877143dd4201caeab2f4646059f43a21660516e283631199d9e
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/piwigo
 notes: []

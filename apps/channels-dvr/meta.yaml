@@ -16,9 +16,9 @@ truenas_name: channels-dvr
 status: draft
 managed: generated
 upstream:
-  version: 1.1.7
+  version: 1.1.19
   app_version: latest
-  questions_sha: 6d5991805a984d21b05a3d988b9fdc9edfd9d47c64173782789e9e03abeae86e
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  questions_sha: 598c5ed20641a98edf872705a73b2921861da9bcf13778a18e6d203ec207622f
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/channels-dvr
 notes: []

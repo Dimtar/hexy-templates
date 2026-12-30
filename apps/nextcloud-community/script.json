@@ -1,8 +1,8 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.1",
-    "changeLog": "Regenerated for TrueNAS nextcloud 1.1.34"
+    "version": "0.1.2",
+    "changeLog": "Regenerated for TrueNAS nextcloud 1.2.0"
   },
   "installation_questions": [
     {
@@ -21,6 +21,18 @@
       "question": "Host",
       "type": "text",
       "key": "host",
+      "required": true
+    },
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
+    },
+    {
+      "question": "Password 2",
+      "type": "password",
+      "key": "password_2",
       "required": true
     }
   ],
@@ -52,27 +64,21 @@
       "path": "$LOCATION(ApplicationsPerformance)/nextcloud-community/harp_certs",
       "owner": {"user": "apps"},
       "snapshot": {"id": "harp_certs"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/nextcloud-community/postgres_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "postgres_data"}
     }
   ],
   "app_values": {
     "nextcloud": {
       "admin_user": "$QUESTION(admin_user)",
       "admin_password": "$QUESTION(admin_password)",
-      "redis_password": "$RANDOM_STRING(16)",
-      "db_password": "$RANDOM_STRING(16)",
       "urls": {"host": "$QUESTION(host)"}
     },
+    "postgres": {"password": "$QUESTION(password)"},
+    "redis": {"password": "$QUESTION(password_2)"},
     "storage": {
       "html": "$HOST_PATH($LOCATION(ApplicationsPerformance)/nextcloud-community/html)",
       "data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/nextcloud-community/data)",
       "talk_recording_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/nextcloud-community/talk_recording_data)",
-      "harp_certs": "$HOST_PATH($LOCATION(ApplicationsPerformance)/nextcloud-community/harp_certs)",
-      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/nextcloud-community/postgres_data)"
+      "harp_certs": "$HOST_PATH($LOCATION(ApplicationsPerformance)/nextcloud-community/harp_certs)"
     },
     "network": {
       "web_port": {"bind_mode": "published", "port_number": 30125},

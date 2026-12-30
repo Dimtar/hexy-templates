@@ -1,9 +1,17 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS pixb 1.0.0"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS pixb 1.1.0"
   },
+  "installation_questions": [
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
+    }
+  ],
   "requirements": {
     "locations": ["ApplicationsPerformance"],
     "specifications": ["2CORE"],
@@ -22,22 +30,14 @@
       "path": "$LOCATION(ApplicationsPerformance)/pixb/library",
       "owner": {"user": "apps"},
       "snapshot": {"id": "library"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/pixb/postgres_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "postgres_data"}
     }
   ],
   "app_values": {
-    "pixb": {
-      "db_password": "$RANDOM_STRING(16)",
-      "public_url": "http://$SERVER_LAN_IP:30641"
-    },
+    "pixb": {"public_url": "http://$SERVER_LAN_IP:30641"},
+    "postgres": {"password": "$QUESTION(password)"},
     "storage": {
       "config": "$HOST_PATH($LOCATION(ApplicationsPerformance)/pixb/config)",
-      "library": "$HOST_PATH($LOCATION(ApplicationsPerformance)/pixb/library)",
-      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/pixb/postgres_data)"
+      "library": "$HOST_PATH($LOCATION(ApplicationsPerformance)/pixb/library)"
     },
     "network": {
       "web_port": {"bind_mode": "published", "port_number": 30641}

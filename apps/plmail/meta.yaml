@@ -21,9 +21,9 @@ truenas_name: plmail
 status: draft
 managed: generated
 upstream:
-  version: 1.0.18
-  app_version: 0.3.9
-  questions_sha: 0424d6a716c5f16df5d7e9da9a23a0010dc16cc3f81a927272a114e076718511
-  commit: c675b3a455ddb70c3bd9038ba265826978192a4f
+  version: 1.1.0
+  app_version: 0.6.0
+  questions_sha: 034c14c11013643d3a00ab2ce09b9df3c6b7d7d94c299d0b05bd4c5d8685aec3
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/plmail
 notes: []

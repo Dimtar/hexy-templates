@@ -1,8 +1,8 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS coolify 1.2.67"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS coolify 1.3.0"
   },
   "installation_questions": [
     {
@@ -15,6 +15,18 @@
       "question": "Pusher app id",
       "type": "password",
       "key": "pusher_app_id",
+      "required": true
+    },
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
+    },
+    {
+      "question": "Password 2",
+      "type": "password",
+      "key": "password_2",
       "required": true
     }
   ],
@@ -50,31 +62,25 @@
     {
       "path": "$LOCATION(ApplicationsPerformance)/coolify/webhooks_maintenance",
       "snapshot": {"id": "webhooks_maintenance"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/coolify/postgres_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "postgres_data"}
     }
   ],
   "app_values": {
     "coolify": {
-      "db_password": "$RANDOM_STRING(16)",
-      "redis_password": "$RANDOM_STRING(16)",
       "app_id": "$QUESTION(app_id)",
       "app_key": "$RANDOM_STRING(32)",
       "pusher_app_id": "$QUESTION(pusher_app_id)",
       "pusher_app_key": "$RANDOM_STRING(32)",
       "pusher_app_secret": "$RANDOM_STRING(32)"
     },
+    "postgres": {"password": "$QUESTION(password)"},
+    "redis": {"password": "$QUESTION(password_2)"},
     "storage": {
       "ssh_keys": "$HOST_PATH($LOCATION(ApplicationsPerformance)/coolify/ssh_keys)",
       "applications": "$HOST_PATH($LOCATION(ApplicationsPerformance)/coolify/applications)",
       "databases": "$HOST_PATH($LOCATION(ApplicationsPerformance)/coolify/databases)",
       "services": "$HOST_PATH($LOCATION(ApplicationsPerformance)/coolify/services)",
       "backups": "$HOST_PATH($LOCATION(ApplicationsCapacity)/coolify/backups)",
-      "webhooks_maintenance": "$HOST_PATH($LOCATION(ApplicationsPerformance)/coolify/webhooks_maintenance)",
-      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/coolify/postgres_data)"
+      "webhooks_maintenance": "$HOST_PATH($LOCATION(ApplicationsPerformance)/coolify/webhooks_maintenance)"
     },
     "network": {
       "web_port": {"bind_mode": "published", "port_number": 30275},

@@ -22,9 +22,9 @@ truenas_name: big-bang-smugglers
 status: draft
 managed: generated
 upstream:
-  version: 1.0.0
+  version: 1.1.0
   app_version: 3.2.2
-  questions_sha: e16c0befa6a71d1e5dda563e6f88161b1a7f90074c834964fbaedf7df4a1fbba
-  commit: d264018e96a6faa01c1a16473e07d2fd70fbbd11
+  questions_sha: 993b9542772c0b41ef875dae4bf072b8349760e80ca0d27dd823ea512e4d0a09
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/big-bang-smugglers
 notes: []

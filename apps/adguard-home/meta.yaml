@@ -15,10 +15,10 @@ truenas_name: adguard-home
 status: draft
 managed: generated
 upstream:
-  version: 1.3.16
-  app_version: v0.107.79
-  questions_sha: fc97a5a31a947159df3fb0e4c66fdb4aa5d765677041f20a230ad40fd28d80c6
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.3.30
+  app_version: v1.0.3
+  questions_sha: 66b3d6b024e840e434cdf7f6592d0cfdb4e8d7a958e44136f70b176b6047c526
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/adguard-home
 notes: []
 curated: true

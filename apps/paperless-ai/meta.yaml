@@ -15,9 +15,9 @@ truenas_name: paperless-ai
 status: draft
 managed: generated
 upstream:
-  version: 1.1.19
-  app_version: 4.5.1
-  questions_sha: 9853c656ae6d03401e8941b811038e42d6b9b1b3bb2710d19af2cc4bbf8f40d5
-  commit: bbae47f3c0aa7e53a5689673e2e7ffd05601c5f9
+  version: 1.1.37
+  app_version: 4.13.1
+  questions_sha: caed3a1cce1e30be765dd8df872c4800f40059ced38972196d0b970e02a36d8e
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/paperless-ai
 notes: []

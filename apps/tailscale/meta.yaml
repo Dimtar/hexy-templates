@@ -14,9 +14,9 @@ truenas_name: tailscale
 status: draft
 managed: generated
 upstream:
-  version: 1.4.30
-  app_version: v1.104.7
-  questions_sha: a425929855ef7c883a10e4526814a41417fd901f06210901e10d70d85712b0db
-  commit: c3e06a00a7c3bf3f633db99ba3bf73f2c60f2bf5
+  version: 1.4.37
+  app_version: v1.106.6
+  questions_sha: 47b43c512f92290e44742e0591816265ba8ac958a7ff0ec7c1846879464cebd2
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/tailscale
 notes: []

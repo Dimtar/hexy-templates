@@ -12,10 +12,10 @@ truenas_name: bentopdf
 status: draft
 managed: generated
 upstream:
-  version: 1.1.22
-  app_version: 2.8.8
-  questions_sha: 2afcc742990f6f521fb8541ce8c789b1619b2369802bae490d93f5e578317fe7
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.34
+  app_version: 2.8.12
+  questions_sha: fe7a6f4efd061168077b8a6575851aebc3f119ed7726e0866e522002f44b140f
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/bentopdf
 notes: []
 curated: true

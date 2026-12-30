@@ -16,9 +16,9 @@ truenas_name: homarr
 status: draft
 managed: generated
 upstream:
-  version: 2.2.40
-  app_version: v1.77.2
-  questions_sha: 422caa745e9fab62e4ac2371723c0d8acfbefda6673cee9ce0dd0dff79b45fdb
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 2.2.70
+  app_version: v2.17.1
+  questions_sha: ac6181999bd9e279a9f1ce09f423a9c0f484ed7c1dd6beb640eb78f28d1d7603
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/homarr
 notes: []

@@ -13,9 +13,9 @@ truenas_name: media-manager
 status: draft
 managed: generated
 upstream:
-  version: 1.2.30
+  version: 1.3.0
   app_version: 1.12.3
-  questions_sha: 8c9c980a776e705eee3259325cd847108c813ecc417eb9df2e0f286bc1a3a14f
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  questions_sha: 68eabe2303ace7f9ef842f66436de004e998459231718023ddd5bbb4665340e6
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/media-manager
 notes: []

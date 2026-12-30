@@ -19,9 +19,9 @@ truenas_name: playarr
 status: draft
 managed: generated
 upstream:
-  version: 1.0.0
-  app_version: 2.1.0
-  questions_sha: 1df5413941d1151f9f013cfd579dcec16c357e5998f7013278fd54b2dae5175f
-  commit: 4a4888d96545d8b9baad0c0d5b15aa18cd29ff36
+  version: 1.0.6
+  app_version: 2.5.0
+  questions_sha: e9b35b0ccf9ede6323850e1588f1e517dbd877c549d41a464b8f5db4f45df614
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/playarr
 notes: []

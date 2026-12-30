@@ -16,9 +16,9 @@ truenas_name: gramps-web
 status: draft
 managed: generated
 upstream:
-  version: 1.4.6
-  app_version: 26.9.1
-  questions_sha: 04dae6669494829104d9aaa345e2e026fb2e22cc76caef247b4ff5531203dbd7
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.5.0
+  app_version: 26.12.1
+  questions_sha: 9a2bbf1d98ad230f4b788e0b57e7304786b079369c23395a5c5384df13d7cbad
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/gramps-web
 notes: []

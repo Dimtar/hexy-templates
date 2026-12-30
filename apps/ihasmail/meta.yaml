@@ -1,4 +1,4 @@
-title: ihasmail
+title: ihasmail (Deprecated)
 description: Immutable webmail for Stalwart Mail Server. Mail, calendars, contacts, files and filters
   in one app, talking only JMAP, with no database and nothing of its own to back up.
 icon: https://media.sys.truenas.net/apps/ihasmail/icons/icon.png
@@ -22,9 +22,9 @@ truenas_name: ihasmail
 status: draft
 managed: generated
 upstream:
-  version: 1.0.6
-  app_version: 2026.10.13-ge0e6aec
-  questions_sha: 3891d8d5938ce3e04667b4226f8ca1fd40a46f5b850bb7fb361a4c65141b278a
-  commit: c675b3a455ddb70c3bd9038ba265826978192a4f
+  version: 1.0.21
+  app_version: 2026.12.3-g852306b
+  questions_sha: c7b9bcf1f1b7d0053333a5f18322fff248834dced4d659382584e5e39d08c14f
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/ihasmail
 notes: []

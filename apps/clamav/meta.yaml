@@ -13,9 +13,9 @@ truenas_name: clamav
 status: draft
 managed: generated
 upstream:
-  version: 1.4.10
-  app_version: 1.5.4
-  questions_sha: a3b1768e1b6e36c97b0ac671b9148aa570db6e3127b9f2a7d481e3a08792069a
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.4.29
+  app_version: 1.5.5
+  questions_sha: 3f499a3a127753f0ddff52265b015487694170b97b595d203e17354d1dd59f28
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/clamav
 notes: []

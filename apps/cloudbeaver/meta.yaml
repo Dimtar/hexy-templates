@@ -14,9 +14,9 @@ truenas_name: cloudbeaver
 status: draft
 managed: generated
 upstream:
-  version: 1.1.23
-  app_version: 26.2.1
-  questions_sha: 7b77f9d4bf0b52a4c9835478918e9e896df13b3588b3b371732f534601c653a7
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.41
+  app_version: 26.3.1
+  questions_sha: 5f6ecf71cd1ed32b47fe5fe336ccb2252c3a3ae039ce21ca29541a58bc5faf5f
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/cloudbeaver
 notes: []

@@ -18,10 +18,10 @@ truenas_name: nzbget
 status: draft
 managed: generated
 upstream:
-  version: 1.1.10
+  version: 1.1.20
   app_version: v26.3
-  questions_sha: 0445365631d0c569ed3b866eb2bfe6875b911ef781fae0862e1b8a61043aad02
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  questions_sha: c99b2c5a207e891df841ebafd812d5a942e70d5e45c3e96f74f714d73d083e46
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/nzbget
 notes: []
 curated: true

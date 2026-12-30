@@ -22,9 +22,9 @@ truenas_name: openuem
 status: draft
 managed: generated
 upstream:
-  version: 1.0.37
+  version: 1.1.0
   app_version: 0.12.0
-  questions_sha: cd336d63a8edea2eb277805fe4c637e0996da1d4df19b278bd0a2aafb2010091
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  questions_sha: 70a6795823ca5f044f76498c885c6a0490eb39a2d649805684f244d6fca85496
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/openuem
 notes: []

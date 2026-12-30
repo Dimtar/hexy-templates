@@ -15,9 +15,9 @@ truenas_name: wg-easy
 status: draft
 managed: generated
 upstream:
-  version: 2.1.9
-  app_version: 15.4.0
-  questions_sha: bd8962b920878b2f231f7520cd5620b3219368c89f3a7cafc65a73f891dd882b
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 2.1.19
+  app_version: 15.5.0
+  questions_sha: aa4a1833e04bdfb454098ded30be66a82e900770cded7e7d89552d6010088c78
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/stable/wg-easy
 notes: []

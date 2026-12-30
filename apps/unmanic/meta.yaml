@@ -16,9 +16,9 @@ truenas_name: unmanic
 status: draft
 managed: generated
 upstream:
-  version: 1.1.9
+  version: 1.1.20
   app_version: 0.4.1
-  questions_sha: 25647740d785e597757381819ac753ebba7728c7cefedc637fb3fdc0da2f74ef
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  questions_sha: 656507e762aae6d6810098b5ce4be3402d28102d5f0bb573e67555152ba7e4db
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/unmanic
 notes: []

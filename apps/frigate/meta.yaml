@@ -16,10 +16,10 @@ truenas_name: frigate
 status: draft
 managed: generated
 upstream:
-  version: 1.3.17
-  app_version: 0.18.2
-  questions_sha: f821987126bf6484b7b2adfe9bda02e4ae4eef2dc60aaba9e30c36b1f3398571
-  commit: 3197f4907995386127ef5a1a1d951b4c04dd272c
+  version: 1.3.24
+  app_version: 0.18.4
+  questions_sha: 96e7fafc86b00acde64e88c668a59e7b3c0d9459f8ee33f14c7469c6f1036f58
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/frigate
 notes: []
 curated: true

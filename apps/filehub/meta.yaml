@@ -16,9 +16,9 @@ truenas_name: filehub
 status: draft
 managed: generated
 upstream:
-  version: 1.0.0
-  app_version: 0.4.4
-  questions_sha: 76cf7861f21c0c33125990824c2ef2cd348a7c1095fcde48c183982ad913c881
-  commit: 90ee0e031320b6b758863a854ced5e60f4c40010
+  version: 1.0.11
+  app_version: 0.4.32
+  questions_sha: 99e0038d896f8f7e424e3da9f4d4538bc97a7c01950483f52acad761286ee2ec
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/filehub
 notes: []

@@ -21,9 +21,9 @@ truenas_name: romarr
 status: draft
 managed: generated
 upstream:
-  version: 1.0.0
-  app_version: 1.10.0
-  questions_sha: 7d5cfe5c52da2b6bd0f76f25b327e02afa7e494aa3dce77173229cd4dd461fa2
-  commit: 272d040034bffdd6d2cab582f8b6b061b6032a25
+  version: 1.0.27
+  app_version: 1.32.4
+  questions_sha: c80c5b301750c861136493c9429c7ed6bc8e1f6dbe428f47b4779b1f3228116e
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/romarr
 notes: []

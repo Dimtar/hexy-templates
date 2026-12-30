@@ -1,9 +1,17 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS bookstack 1.2.26"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS bookstack 1.3.0"
   },
+  "installation_questions": [
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
+    }
+  ],
   "requirements": {
     "locations": ["ApplicationsPerformance"],
     "specifications": ["2CORE"],
@@ -20,24 +28,20 @@
     {
       "path": "$LOCATION(ApplicationsPerformance)/bookstack/storage_uploads",
       "snapshot": {"id": "storage_uploads"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/bookstack/mariadb_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "mariadb_data"}
     }
   ],
   "app_values": {
     "bookstack": {
-      "db_password": "$RANDOM_STRING(16)",
-      "db_root_password": "$RANDOM_STRING(16)",
       "app_url": "http://$SERVER_LAN_IP:30214",
       "app_key": "$RANDOM_STRING(32)"
     },
+    "mariadb": {
+      "password": "$QUESTION(password)",
+      "root_password": "$RANDOM_STRING(16)"
+    },
     "storage": {
       "uploads": "$HOST_PATH($LOCATION(ApplicationsPerformance)/bookstack/uploads)",
-      "storage_uploads": "$HOST_PATH($LOCATION(ApplicationsPerformance)/bookstack/storage_uploads)",
-      "mariadb_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/bookstack/mariadb_data)"
+      "storage_uploads": "$HOST_PATH($LOCATION(ApplicationsPerformance)/bookstack/storage_uploads)"
     },
     "network": {
       "web_port": {"bind_mode": "published", "port_number": 30214}

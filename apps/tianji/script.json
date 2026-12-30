@@ -1,32 +1,25 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS tianji 1.2.71"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS tianji 1.3.2"
   },
-  "requirements": {
-    "locations": ["ApplicationsPerformance"],
-    "specifications": ["2CORE"],
-    "permissions": ["READ_WRITE_LOCATIONS"],
-    "ports": [31107]
-  },
-  "ensure_directories_exists": [
-    {"path": "$LOCATION(ApplicationsPerformance)"},
-    {"path": "$LOCATION(ApplicationsPerformance)/tianji"},
+  "installation_questions": [
     {
-      "path": "$LOCATION(ApplicationsPerformance)/tianji/postgres_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "postgres_data"}
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
     }
   ],
+  "requirements": {
+    "locations": [],
+    "specifications": ["2CORE"],
+    "ports": [31107]
+  },
   "app_values": {
-    "tianji": {
-      "db_password": "$RANDOM_STRING(16)",
-      "jwt_secret": "$RANDOM_STRING(32)"
-    },
-    "storage": {
-      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/tianji/postgres_data)"
-    },
+    "tianji": {"jwt_secret": "$RANDOM_STRING(32)"},
+    "postgres": {"password": "$QUESTION(password)"},
     "network": {
       "web_port": {"bind_mode": "published", "port_number": 31107}
     },

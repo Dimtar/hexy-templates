@@ -1,9 +1,23 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS silo 1.0.0"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS silo 1.1.1"
   },
+  "installation_questions": [
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
+    },
+    {
+      "question": "Password 2",
+      "type": "password",
+      "key": "password_2",
+      "required": true
+    }
+  ],
   "requirements": {
     "locations": ["ApplicationsPerformance", "Media"],
     "specifications": ["2CORE"],
@@ -18,28 +32,14 @@
       "path": "$LOCATION(ApplicationsPerformance)/silo/data",
       "owner": {"user": "apps"},
       "snapshot": {"id": "data"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/silo/postgres_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "postgres_data"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/silo/meili_data",
-      "owner": {"user": "apps"},
-      "snapshot": {"id": "meili_data"}
     }
   ],
   "app_values": {
-    "silo": {
-      "db_password": "$RANDOM_STRING(16)",
-      "redis_password": "$RANDOM_STRING(16)",
-      "secret_key": "$RANDOM_STRING(32)"
-    },
+    "silo": {"secret_key": "$RANDOM_STRING(32)"},
+    "postgres": {"password": "$QUESTION(password)"},
+    "redis": {"password": "$QUESTION(password_2)"},
     "storage": {
       "data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/silo/data)",
-      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/silo/postgres_data)",
-      "meili_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/silo/meili_data)",
       "additional_storage": [
         "$MOUNTED_HOST_PATH($LOCATION(Media), /media)"
       ]

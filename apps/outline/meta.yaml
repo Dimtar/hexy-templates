@@ -14,9 +14,9 @@ truenas_name: outline
 status: draft
 managed: generated
 upstream:
-  version: 1.2.48
-  app_version: 1.10.1
-  questions_sha: 0ec61a3de6aee9b4342836a65a27a5377b0fdc3173a26199d24b3a288e8a2f55
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.3.0
+  app_version: 1.14.1
+  questions_sha: a495bccb770389c73e52c7d2f8a3f9177d6c3d30e1d95a431704ed48228c3894
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/outline
 notes: []

@@ -22,10 +22,10 @@ truenas_name: paperless-ngx
 status: draft
 managed: generated
 upstream:
-  version: 1.6.56
-  app_version: 3.2.1
-  questions_sha: 2d2ff355fa1d3757a884d7f5c3589d263786dce3289734ed313fa0596e76be49
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.8.0
+  app_version: 3.6.3
+  questions_sha: c1efff6b8be9f22af01771af4c06c98594316e17f8988191f5f04c01f58faf36
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/paperless-ngx
 notes: []
 curated: true

@@ -14,9 +14,9 @@ truenas_name: elastic-search
 status: draft
 managed: generated
 upstream:
-  version: 1.4.21
-  app_version: 9.5.4
-  questions_sha: 816d0e896dee80651c4bcff152fe76fd92c9838e44bec8f22aca95f8c970cd35
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.4.36
+  app_version: 9.6.0
+  questions_sha: 2d6755beffd424ab930facf3d2c88758938baba84127339963e4850d408122de
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/stable/elastic-search
 notes: []

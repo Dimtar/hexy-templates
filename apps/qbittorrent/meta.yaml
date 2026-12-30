@@ -15,10 +15,10 @@ truenas_name: qbittorrent
 status: draft
 managed: generated
 upstream:
-  version: 1.4.12
-  app_version: 5.2.4
-  questions_sha: 68aabf35e699646ac3dbb59a76abf4197f174edeb8e34ad2b94de8b366c648db
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.4.28
+  app_version: 5.3.2
+  questions_sha: a8d4b777c518a17cbf8161a15752dd7c7eb1a1329938d53b4a16587e16fdfbdf
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/qbittorrent
 notes: []
 curated: true

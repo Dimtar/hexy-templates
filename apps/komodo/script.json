@@ -1,14 +1,20 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS komodo 1.3.21"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS komodo 1.5.0"
   },
   "installation_questions": [
     {
       "question": "Passkey",
       "type": "password",
       "key": "passkey",
+      "required": true
+    },
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
       "required": true
     }
   ],
@@ -35,24 +41,16 @@
     {
       "path": "$LOCATION(ApplicationsPerformance)/komodo/periphery_root",
       "snapshot": {"id": "periphery_root"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/komodo/mongodb_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "mongodb_data"}
     }
   ],
   "app_values": {
-    "komodo": {
-      "db_password": "$RANDOM_STRING(16)",
-      "passkey": "$QUESTION(passkey)"
-    },
+    "komodo": {"passkey": "$QUESTION(passkey)"},
+    "mongodb": {"password": "$QUESTION(password)"},
     "storage": {
       "config_keys": "$HOST_PATH($LOCATION(ApplicationsPerformance)/komodo/config_keys)",
       "backups": "$HOST_PATH($LOCATION(ApplicationsCapacity)/komodo/backups)",
       "syncs": "$HOST_PATH($LOCATION(ApplicationsPerformance)/komodo/syncs)",
-      "periphery_root": "$HOST_PATH($LOCATION(ApplicationsPerformance)/komodo/periphery_root)",
-      "mongodb_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/komodo/mongodb_data)"
+      "periphery_root": "$HOST_PATH($LOCATION(ApplicationsPerformance)/komodo/periphery_root)"
     },
     "network": {
       "web_port": {"bind_mode": "published", "port_number": 30160}

@@ -20,10 +20,10 @@ truenas_name: photostructure
 status: draft
 managed: generated
 upstream:
-  version: 1.0.0
-  app_version: 2026.9.6
-  questions_sha: b9f8cbc22ceb2d0ef9f7b8eb18ec92d6e516292a4ea046501c27601a72ac85d1
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.0.15
+  app_version: 2026.12.5
+  questions_sha: a9d3b55573728895e6df159756c91121bb8098309166af81c42a5c8dc9bcb920
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/photostructure
 notes: []
 curated: true

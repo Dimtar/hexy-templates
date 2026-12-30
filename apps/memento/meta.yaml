@@ -18,9 +18,9 @@ truenas_name: memento
 status: draft
 managed: generated
 upstream:
-  version: 1.0.0
-  app_version: 1.2.2
-  questions_sha: 3d6db74f13c117afb02c14d05e93a7c7b22eb9b1d59a9c4575abf2808566c746
-  commit: bb69d5aba9cda226c78474efc2ac51560f3923bb
+  version: 1.1.0
+  app_version: 1.2.3
+  questions_sha: b9a6b1659b89bcc23e2a9c4e40a232f33eed47b2e2deca64a6302f6dee3866f5
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/memento
 notes: []

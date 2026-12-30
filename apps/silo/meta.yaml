@@ -20,9 +20,9 @@ truenas_name: silo
 status: draft
 managed: generated
 upstream:
-  version: 1.0.55
-  app_version: build-3163
-  questions_sha: ccbf804569fa8f561d3fcaf8e67c57c7f556e9f260d8068cb23c11214fcc4eba
-  commit: 44b1900f7e5ef6b2b2fb54a7a831de32bfec6573
+  version: 1.1.1
+  app_version: build-4024
+  questions_sha: 96e7c6731bd60418d866ce904972a83be6a020c2dabceb52c5c5d7501c4d5bdd
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/silo
 notes: []

@@ -14,9 +14,9 @@ truenas_name: dockpeek
 status: draft
 managed: generated
 upstream:
-  version: 1.1.9
+  version: 1.1.18
   app_version: v1.7.3
-  questions_sha: ef6420700e2a3857ec031735e25cab551db16441f7d614755f495db3616e4bae
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  questions_sha: d6aaacf0132c121230af70adfd7985075ee809b07e7b1a4a0242531ef4b1a5b1
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/dockpeek
 notes: []

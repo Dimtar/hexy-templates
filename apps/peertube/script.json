@@ -1,8 +1,8 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.1",
-    "changeLog": "Regenerated for TrueNAS peertube 1.0.55"
+    "version": "0.1.2",
+    "changeLog": "Regenerated for TrueNAS peertube 1.1.0"
   },
   "installation_questions": [
     {
@@ -15,6 +15,18 @@
       "question": "Webserver hostname",
       "type": "text",
       "key": "webserver_hostname",
+      "required": true
+    },
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
+    },
+    {
+      "question": "Password 2",
+      "type": "password",
+      "key": "password_2",
       "required": true
     }
   ],
@@ -37,32 +49,20 @@
       "path": "$LOCATION(ApplicationsPerformance)/peertube/config",
       "owner": {"user": "apps"},
       "snapshot": {"id": "config"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/peertube/redis_data",
-      "owner": {"user": "apps"},
-      "snapshot": {"id": "redis_data"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/peertube/postgres_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "postgres_data"}
     }
   ],
   "app_values": {
     "peertube": {
-      "db_password": "$RANDOM_STRING(16)",
-      "redis_password": "$RANDOM_STRING(16)",
       "secret": "$RANDOM_STRING(32)",
       "admin_email": "$QUESTION(admin_email)",
       "initial_root_password": "$RANDOM_STRING(16)",
       "webserver_hostname": "$QUESTION(webserver_hostname)"
     },
+    "postgres": {"password": "$QUESTION(password)"},
+    "redis": {"password": "$QUESTION(password_2)"},
     "storage": {
       "data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/peertube/data)",
       "config": "$HOST_PATH($LOCATION(ApplicationsPerformance)/peertube/config)",
-      "redis_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/peertube/redis_data)",
-      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/peertube/postgres_data)",
       "additional_storage": [
         "$MOUNTED_HOST_PATH($LOCATION(Media), /media)"
       ]

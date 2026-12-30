@@ -13,9 +13,9 @@ truenas_name: boxarr
 status: draft
 managed: generated
 upstream:
-  version: 1.0.11
-  app_version: 2.1.0
-  questions_sha: 57abbe5b460b08877db8f405ba48d2fcd7e866b5f826d3f328b05951a97e91be
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.0.27
+  app_version: 2.4.1
+  questions_sha: f3c6a580a04eeee26630fb7adf65506f4480daaf555dee1e1a7c18cd7d341440
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/boxarr
 notes: []

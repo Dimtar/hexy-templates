@@ -15,10 +15,10 @@ truenas_name: minecraft-bedrock
 status: draft
 managed: generated
 upstream:
-  version: 1.2.0
-  app_version: 2026.10.2
-  questions_sha: cb4e059cc5caa5e436fc0e61d32f9e025c12eadf5d24688fdd2aef3aaa9dcaae
-  commit: 7809ac3bcbb53e413e081e49bab68e382b712738
+  version: 1.2.13
+  app_version: 2026.12.3
+  questions_sha: 93a30230ed22f371eed2e21f246eac781907a5930fa5c4da314a982954aa3a72
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/minecraft-bedrock
 notes: []
 curated: true

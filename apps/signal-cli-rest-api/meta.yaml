@@ -12,9 +12,9 @@ truenas_name: signal-cli-rest-api
 status: draft
 managed: generated
 upstream:
-  version: 1.1.12
-  app_version: '0.101'
-  questions_sha: 672e7f25cabafcda093b92e4cbaf8147352701b6222db1f3d8ca547095fa9cff
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.24
+  app_version: '0.102'
+  questions_sha: 6e0b6820eb2bcdd579ae5cd2cb613e54428b946e38505affd37320e17e4af9e2
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/signal-cli-rest-api
 notes: []

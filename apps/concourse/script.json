@@ -1,9 +1,17 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS concourse 1.2.41"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS concourse 1.3.0"
   },
+  "installation_questions": [
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
+    }
+  ],
   "requirements": {
     "locations": ["ApplicationsPerformance"],
     "specifications": ["2CORE"],
@@ -14,11 +22,6 @@
     {"path": "$LOCATION(ApplicationsPerformance)"},
     {"path": "$LOCATION(ApplicationsPerformance)/concourse"},
     {
-      "path": "$LOCATION(ApplicationsPerformance)/concourse/postgres_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "postgres_data"}
-    },
-    {
       "path": "$LOCATION(ApplicationsPerformance)/concourse/workspace",
       "snapshot": {"id": "workspace"}
     },
@@ -28,12 +31,9 @@
     }
   ],
   "app_values": {
-    "concourse": {
-      "db_password": "$RANDOM_STRING(16)",
-      "external_url": "http://$SERVER_LAN_IP:30152"
-    },
+    "concourse": {"external_url": "http://$SERVER_LAN_IP:30152"},
+    "postgres": {"password": "$QUESTION(password)"},
     "storage": {
-      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/concourse/postgres_data)",
       "workspace": "$HOST_PATH($LOCATION(ApplicationsPerformance)/concourse/workspace)",
       "keystore": "$HOST_PATH($LOCATION(ApplicationsPerformance)/concourse/keystore)"
     },

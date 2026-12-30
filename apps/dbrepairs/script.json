@@ -1,29 +1,24 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS dbrepairs 1.0.5"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS dbrepairs 1.1.0"
   },
-  "requirements": {
-    "locations": ["ApplicationsPerformance"],
-    "specifications": ["2CORE"],
-    "permissions": ["READ_WRITE_LOCATIONS"],
-    "ports": [30482]
-  },
-  "ensure_directories_exists": [
-    {"path": "$LOCATION(ApplicationsPerformance)"},
-    {"path": "$LOCATION(ApplicationsPerformance)/dbrepairs"},
+  "installation_questions": [
     {
-      "path": "$LOCATION(ApplicationsPerformance)/dbrepairs/postgres_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "postgres_data"}
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
     }
   ],
+  "requirements": {
+    "locations": [],
+    "specifications": ["2CORE"],
+    "ports": [30482]
+  },
   "app_values": {
-    "dbrepairs": {"db_password": "$RANDOM_STRING(16)"},
-    "storage": {
-      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/dbrepairs/postgres_data)"
-    },
+    "postgres": {"password": "$QUESTION(password)"},
     "network": {
       "web_port": {"bind_mode": "published", "port_number": 30482}
     },

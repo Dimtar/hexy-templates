@@ -13,10 +13,10 @@ truenas_name: prowlarr
 status: draft
 managed: generated
 upstream:
-  version: 1.5.25
-  app_version: 2.6.5.5623
-  questions_sha: a7effff4a403044a24c8c44cf915d43b8c4f61c118a5a3b4a77eee6706d455f8
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.5.46
+  app_version: 3.2.1.5871
+  questions_sha: 5cf846caaaa2627bd054c8d7bf195fc2a32bd497994ad38a6ed0b30b990fc0a0
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/prowlarr
 notes: []
 curated: true

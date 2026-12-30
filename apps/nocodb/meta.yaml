@@ -15,9 +15,9 @@ truenas_name: nocodb
 status: draft
 managed: generated
 upstream:
-  version: 1.2.43
-  app_version: 2026.09.1
-  questions_sha: c92dffc424758bd3b37ec751a428f15c4b0120a115ace7f74650dc278d0b93f4
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.3.0
+  app_version: 2026.12.0
+  questions_sha: 5672332b885385e6c421fb69b9841b096adf917ee4bfa2025dcf594256e3a393
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/nocodb
 notes: []

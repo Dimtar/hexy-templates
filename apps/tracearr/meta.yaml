@@ -22,9 +22,9 @@ truenas_name: tracearr
 status: draft
 managed: generated
 upstream:
-  version: 1.2.67
-  app_version: 2.6.0
-  questions_sha: 2138429278c4654d41fd1a481f4e3b6ceccf9577203eaa6920119fbb51a196c3
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.3.0
+  app_version: 3.5.0
+  questions_sha: 0bc1e18524a8a1f551dfbd4ece308450f08c63b77bc0ccc7b3ff8a82a1e05311
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/tracearr
 notes: []

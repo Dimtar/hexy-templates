@@ -16,10 +16,10 @@ truenas_name: pterodactyl-panel
 status: draft
 managed: generated
 upstream:
-  version: 1.2.22
-  app_version: v1.15.1
-  questions_sha: 703c16c1cc4fa354c0e11c7e900e35f362565621910c53a63cdb17439d90dfe0
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.4.0
+  app_version: v2.0.0
+  questions_sha: d48d4236225b937ed3cd0640d60b0962b84ffcc4194b3abb1376e68a39fc69a4
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/pterodactyl-panel
 notes: []
 curated: true

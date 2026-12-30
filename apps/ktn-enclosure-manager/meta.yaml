@@ -21,9 +21,9 @@ truenas_name: ktn-enclosure-manager
 status: draft
 managed: generated
 upstream:
-  version: 1.0.0
-  app_version: 1.6.3
-  questions_sha: 3e8c2711bb232ee71b31c69f485bacfa3565b01d3cd827e483767ffb320eb1f9
-  commit: de4ea4f14311b64494dc28debd7cc0b44c337df3
+  version: 1.0.7
+  app_version: 1.6.5
+  questions_sha: 2c70040b2e5c54a486b090967a71c03f08450fb28124857d16d50f60aba65afb
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/ktn-enclosure-manager
 notes: []

@@ -15,9 +15,9 @@ truenas_name: jenkins
 status: draft
 managed: generated
 upstream:
-  version: 1.3.16
-  app_version: 2.580.1-jdk21
-  questions_sha: 451cabed02dd54ac3d029fa7d8d1903d11614518663f5e1292c4efb0f90d7bb8
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.3.29
+  app_version: 2.580.3-jdk21
+  questions_sha: b24899335ab2ad8a8a2ee023827b3affe2cd3787f29d39bf6cd3eca801fc486d
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/jenkins
 notes: []

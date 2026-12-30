@@ -20,9 +20,9 @@ truenas_name: autoxpose
 status: draft
 managed: generated
 upstream:
-  version: 1.1.13
-  app_version: 0.5.2
-  questions_sha: f8b5f28a753b3c4bb7f41bb38be40a6a4357e3ee31fef64a44e10dfbd792af34
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.25
+  app_version: 0.6.0
+  questions_sha: f2b72b946cf42f09183ae8082995cdc18ebb8f649e7fb79d95c296c7e94511b5
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/autoxpose
 notes: []

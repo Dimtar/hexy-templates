@@ -1,9 +1,17 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS listmonk 1.6.30"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS listmonk 1.7.0"
   },
+  "installation_questions": [
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
+    }
+  ],
   "requirements": {
     "locations": ["ApplicationsPerformance"],
     "specifications": ["2CORE"],
@@ -16,18 +24,12 @@
     {
       "path": "$LOCATION(ApplicationsPerformance)/listmonk/uploads",
       "snapshot": {"id": "uploads"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/listmonk/postgres_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "postgres_data"}
     }
   ],
   "app_values": {
-    "listmonk": {"db_password": "$RANDOM_STRING(16)"},
+    "postgres": {"password": "$QUESTION(password)"},
     "storage": {
-      "uploads": "$HOST_PATH($LOCATION(ApplicationsPerformance)/listmonk/uploads)",
-      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/listmonk/postgres_data)"
+      "uploads": "$HOST_PATH($LOCATION(ApplicationsPerformance)/listmonk/uploads)"
     },
     "network": {
       "web_port": {"bind_mode": "published", "port_number": 30087}

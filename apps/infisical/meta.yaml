@@ -17,9 +17,9 @@ truenas_name: infisical
 status: draft
 managed: generated
 upstream:
-  version: 1.0.0
-  app_version: v0.167.23
-  questions_sha: aa0bfd284630075305efdd6040136fdf2d52834de62acc07b9b4f6a412dc03f5
-  commit: 4a4888d96545d8b9baad0c0d5b15aa18cd29ff36
+  version: 1.1.0
+  app_version: v0.167.32
+  questions_sha: 407fd519ee883f715de469af6f98b001a4ad04e1588e565c585aa8581e8b9967
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/infisical
 notes: []

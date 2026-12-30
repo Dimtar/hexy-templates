@@ -15,9 +15,9 @@ truenas_name: automatic-ripping-machine
 status: draft
 managed: generated
 upstream:
-  version: 1.1.17
-  app_version: 2.24.4
-  questions_sha: be31e7067f17a9eb4301fdf41cc790f7a459b92cc8df5a3ee2cba7e1cb8a5aa5
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.42
+  app_version: 2.25.0
+  questions_sha: cae7b812b8d14b2e296f37920fee87bba45c23c1f9dd91efb0e47b50c0fda433
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/automatic-ripping-machine
 notes: []

@@ -1,8 +1,8 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS esphome 1.2.40"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS esphome 1.2.63"
   },
   "requirements": {
     "locations": ["ApplicationsPerformance"],
@@ -15,6 +15,7 @@
     {"path": "$LOCATION(ApplicationsPerformance)/esphome"},
     {
       "path": "$LOCATION(ApplicationsPerformance)/esphome/config",
+      "owner": {"user": "apps"},
       "snapshot": {"id": "config"}
     }
   ],

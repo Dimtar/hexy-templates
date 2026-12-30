@@ -1,9 +1,23 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS calagopus 1.0.36"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS calagopus 1.1.0"
   },
+  "installation_questions": [
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
+    },
+    {
+      "question": "Password 2",
+      "type": "password",
+      "key": "password_2",
+      "required": true
+    }
+  ],
   "requirements": {
     "locations": ["ApplicationsPerformance", "ApplicationsCapacity"],
     "specifications": ["2CORE"],
@@ -39,19 +53,12 @@
     {
       "path": "$LOCATION(ApplicationsPerformance)/calagopus/extension_migrations",
       "snapshot": {"id": "extension_migrations"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/calagopus/postgres_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "postgres_data"}
     }
   ],
   "app_values": {
-    "calagopus": {
-      "db_password": "$RANDOM_STRING(16)",
-      "redis_password": "$RANDOM_STRING(16)",
-      "encryption_key": "$RANDOM_STRING(32)"
-    },
+    "calagopus": {"encryption_key": "$RANDOM_STRING(32)"},
+    "postgres": {"password": "$QUESTION(password)"},
+    "redis": {"password": "$QUESTION(password_2)"},
     "storage": {
       "data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/calagopus/data)",
       "wings_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/calagopus/wings_data)",
@@ -59,8 +66,7 @@
       "binaries": "$HOST_PATH($LOCATION(ApplicationsPerformance)/calagopus/binaries)",
       "translations": "$HOST_PATH($LOCATION(ApplicationsPerformance)/calagopus/translations)",
       "extensions": "$HOST_PATH($LOCATION(ApplicationsPerformance)/calagopus/extensions)",
-      "extension_migrations": "$HOST_PATH($LOCATION(ApplicationsPerformance)/calagopus/extension_migrations)",
-      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/calagopus/postgres_data)"
+      "extension_migrations": "$HOST_PATH($LOCATION(ApplicationsPerformance)/calagopus/extension_migrations)"
     },
     "network": {
       "web_port": {"bind_mode": "published", "port_number": 30438},

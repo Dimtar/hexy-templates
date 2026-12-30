@@ -1,0 +1,43 @@
+{
+  "version": 5,
+  "script": {
+    "version": "0.1.0",
+    "changeLog": "Auto-generated draft from TrueNAS ue-video-search 1.0.0"
+  },
+  "installation_questions": [
+    {
+      "question": "Ollama base url",
+      "type": "text",
+      "key": "ollama_base_url",
+      "required": true
+    }
+  ],
+  "requirements": {
+    "locations": ["ApplicationsPerformance"],
+    "specifications": ["2CORE"],
+    "permissions": ["READ_WRITE_LOCATIONS"],
+    "ports": [30733]
+  },
+  "ensure_directories_exists": [
+    {"path": "$LOCATION(ApplicationsPerformance)"},
+    {"path": "$LOCATION(ApplicationsPerformance)/ue-video-search"},
+    {
+      "path": "$LOCATION(ApplicationsPerformance)/ue-video-search/data",
+      "owner": {"user": "apps"},
+      "snapshot": {"id": "data"}
+    }
+  ],
+  "app_values": {
+    "ue_video_search": {"ollama_base_url": "$QUESTION(ollama_base_url)"},
+    "storage": {
+      "data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/ue-video-search/data)"
+    },
+    "network": {
+      "web_port": {"bind_mode": "published", "port_number": 30733}
+    },
+    "resources": {
+      "limits": {"cpus": 2, "memory": "$MEMORY(10%, 4096)"},
+      "gpus": "$GPU_CONFIG()"
+    }
+  }
+}

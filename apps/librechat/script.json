@@ -1,9 +1,35 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS librechat 1.2.74"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS librechat 1.4.1"
   },
+  "installation_questions": [
+    {
+      "question": "Creds key",
+      "type": "password",
+      "key": "creds_key",
+      "required": true
+    },
+    {
+      "question": "Creds iv",
+      "type": "password",
+      "key": "creds_iv",
+      "required": true
+    },
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
+    },
+    {
+      "question": "Password 2",
+      "type": "password",
+      "key": "password_2",
+      "required": true
+    }
+  ],
   "requirements": {
     "locations": ["ApplicationsPerformance", "ApplicationsCapacity"],
     "specifications": ["2CORE"],
@@ -28,38 +54,22 @@
     {
       "path": "$LOCATION(ApplicationsCapacity)/librechat/logs",
       "owner": {"user": "apps"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/librechat/meili_data",
-      "owner": {"user": "apps"},
-      "snapshot": {"id": "meili_data"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/librechat/mongodb_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "mongodb_data"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/librechat/postgres_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "postgres_data"}
     }
   ],
   "app_values": {
     "librechat": {
-      "pg_db_password": "$RANDOM_STRING(16)",
-      "mongo_db_password": "$RANDOM_STRING(16)",
-      "meilisearch_master_key": "$RANDOM_STRING(32)",
       "jwt_secret": "$RANDOM_STRING(32)",
-      "jwt_refresh_secret": "$RANDOM_STRING(32)"
+      "jwt_refresh_secret": "$RANDOM_STRING(32)",
+      "creds_key": "$QUESTION(creds_key)",
+      "creds_iv": "$QUESTION(creds_iv)"
     },
+    "postgres": {"password": "$QUESTION(password)"},
+    "mongodb": {"password": "$QUESTION(password_2)"},
+    "meilisearch": {"master_key": "$RANDOM_STRING(32)"},
     "storage": {
       "images": "$HOST_PATH($LOCATION(ApplicationsPerformance)/librechat/images)",
       "uploads": "$HOST_PATH($LOCATION(ApplicationsPerformance)/librechat/uploads)",
-      "logs": "$HOST_PATH($LOCATION(ApplicationsCapacity)/librechat/logs)",
-      "meili_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/librechat/meili_data)",
-      "mongodb_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/librechat/mongodb_data)",
-      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/librechat/postgres_data)"
+      "logs": "$HOST_PATH($LOCATION(ApplicationsCapacity)/librechat/logs)"
     },
     "network": {
       "web_port": {"bind_mode": "published", "port_number": 30284}

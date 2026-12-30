@@ -1,9 +1,17 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS bitmagnet 1.2.32"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS bitmagnet 1.3.0"
   },
+  "installation_questions": [
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
+    }
+  ],
   "requirements": {
     "locations": ["ApplicationsPerformance", "Media"],
     "specifications": ["2CORE"],
@@ -18,18 +26,12 @@
       "path": "$LOCATION(ApplicationsPerformance)/bitmagnet/config",
       "owner": {"user": "apps"},
       "snapshot": {"id": "config"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/bitmagnet/postgres_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "postgres_data"}
     }
   ],
   "app_values": {
-    "bitmagnet": {"db_password": "$RANDOM_STRING(16)"},
+    "postgres": {"password": "$QUESTION(password)"},
     "storage": {
       "config": "$HOST_PATH($LOCATION(ApplicationsPerformance)/bitmagnet/config)",
-      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/bitmagnet/postgres_data)",
       "additional_storage": [
         "$MOUNTED_HOST_PATH($LOCATION(Media), /media)"
       ]

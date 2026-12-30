@@ -15,9 +15,9 @@ truenas_name: sickgear
 status: draft
 managed: generated
 upstream:
-  version: 1.1.7
+  version: 1.1.23
   app_version: latest
-  questions_sha: 7d12fcc6de1b1536a25b74a2684ddff1feab80e32583b9f8fa129832f072dc34
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  questions_sha: 9a9c98c4db5ce959a524499be1e69bcec7ba7e64ecca327820f00ca471ff8137
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/sickgear
 notes: []

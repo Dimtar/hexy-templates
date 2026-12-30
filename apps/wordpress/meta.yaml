@@ -17,9 +17,9 @@ truenas_name: wordpress
 status: draft
 managed: generated
 upstream:
-  version: 1.4.18
-  app_version: 7.1.2
-  questions_sha: ac1fdaad27e7403ffbe0e09e057a9f3380d9881eb8ac8f6623aa1d5d3d4be795
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.5.0
+  app_version: 7.2.0
+  questions_sha: 966610dcc4cf2cbcd6facdd46c528f46ddd265eaa74b2f9d749b5779d437df52
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/wordpress
 notes: []

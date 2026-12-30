@@ -12,10 +12,10 @@ truenas_name: sure
 status: draft
 managed: generated
 upstream:
-  version: 1.0.35
-  app_version: 0.7.5
-  questions_sha: e0b40178f09c54ac7d443f0f24eddd134bbf1410490b64ea045b9604649657fa
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.0
+  app_version: 0.7.7
+  questions_sha: 3387cb3003fc8517521a02b4cc2ab1a9bec5cc6e5a6cd04655b477ff2a464364
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/sure
 notes: []
 curated: true

@@ -17,9 +17,9 @@ truenas_name: hyos
 status: draft
 managed: generated
 upstream:
-  version: 1.0.17
+  version: 1.0.29
   app_version: 0.0.29
-  questions_sha: 464f946981dda51ecacb3a56f7567e0b521e0b9e993669e84ea12784453eada9
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  questions_sha: d9537b23ecd76999e5bc08bd45845893bc82262a90e4824b8d1e3cfe01ffb9cf
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/hyos
 notes: []

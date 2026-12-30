@@ -1,14 +1,26 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS penpot 1.5.48"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS penpot 1.6.0"
   },
   "installation_questions": [
     {
       "question": "Public uri",
       "type": "text",
       "key": "public_uri",
+      "required": true
+    },
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
+    },
+    {
+      "question": "Password 2",
+      "type": "password",
+      "key": "password_2",
       "required": true
     }
   ],
@@ -24,22 +36,14 @@
     {
       "path": "$LOCATION(ApplicationsPerformance)/penpot/assets",
       "snapshot": {"id": "assets"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/penpot/postgres_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "postgres_data"}
     }
   ],
   "app_values": {
-    "penpot": {
-      "public_uri": "$QUESTION(public_uri)",
-      "db_password": "$RANDOM_STRING(16)",
-      "redis_password": "$RANDOM_STRING(16)"
-    },
+    "penpot": {"public_uri": "$QUESTION(public_uri)"},
+    "postgres": {"password": "$QUESTION(password)"},
+    "redis": {"password": "$QUESTION(password_2)"},
     "storage": {
-      "assets": "$HOST_PATH($LOCATION(ApplicationsPerformance)/penpot/assets)",
-      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/penpot/postgres_data)"
+      "assets": "$HOST_PATH($LOCATION(ApplicationsPerformance)/penpot/assets)"
     },
     "network": {
       "web_port": {"bind_mode": "published", "port_number": 31027}

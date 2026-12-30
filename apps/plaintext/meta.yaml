@@ -16,9 +16,9 @@ truenas_name: plaintext
 status: draft
 managed: generated
 upstream:
-  version: 1.0.0
-  app_version: 0.1.8
-  questions_sha: c2e9a5c71989053b0a3798d1d7eb13bdffd982f2fefca0e84b5f08e22eadd140
-  commit: 3ffc586bfd73609277b4b63fa2ebf369ce41cb5b
+  version: 1.0.12
+  app_version: 0.1.31
+  questions_sha: 8ab06bbe60a071096d35e00cdbb023f16734f6f86b7f7dca38913c4cab2f6940
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/plaintext
 notes: []

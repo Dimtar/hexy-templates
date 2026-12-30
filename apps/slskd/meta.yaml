@@ -17,9 +17,9 @@ truenas_name: slskd
 status: draft
 managed: generated
 upstream:
-  version: 1.1.10
-  app_version: 0.26.0
-  questions_sha: d3af15ee96245d5350d1810a831cc2fb27a9f929bd0f5bb2aadd295b575f0bca
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.23
+  app_version: 0.26.2
+  questions_sha: aa62b26fc74ea987b613080df9300b3be4f65752ed4c091677cced70e8e91835
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/slskd
 notes: []

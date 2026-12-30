@@ -14,9 +14,9 @@ truenas_name: many-notes
 status: draft
 managed: generated
 upstream:
-  version: 1.1.10
-  app_version: '0.18'
-  questions_sha: 7063dccb0e30bbebac46a5829cd6fee809dd00aae03e80291c965745cd01cf34
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.24
+  app_version: '0.19'
+  questions_sha: b44e3d8b9c297054ce2afa4b1f937e1adcd8eaac4616e1d2477caae3722ceb47
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/many-notes
 notes: []

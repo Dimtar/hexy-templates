@@ -15,10 +15,10 @@ truenas_name: planka
 status: draft
 managed: generated
 upstream:
-  version: 2.3.61
+  version: 2.4.0
   app_version: 2.3.1
-  questions_sha: e82140049239b32f4e504df542ac6ed71b85ab9a5640fd4731291565efc108ee
-  commit: 7b242f6b3635730f67c5b374f4554526365865f5
+  questions_sha: be05cbe5ac3c1726c9f608bed70694e6ef0f0d704bd1a3c1090df40a260d5fd2
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/planka
 notes: []
 curated: true

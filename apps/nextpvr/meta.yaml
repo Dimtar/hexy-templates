@@ -15,9 +15,9 @@ truenas_name: nextpvr
 status: draft
 managed: generated
 upstream:
-  version: 1.1.7
+  version: 1.1.19
   app_version: stable
-  questions_sha: e22beb031dae2ed3679547cd72dfad391856864d460f84861d8c9744db1de8ce
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  questions_sha: e60e190b167dad72dff659965045ab7bd6bc5674eb02009add2bee1e551625d1
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/nextpvr
 notes: []

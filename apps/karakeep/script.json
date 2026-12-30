@@ -1,8 +1,8 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS karakeep 1.2.41"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS karakeep 1.3.1"
   },
   "requirements": {
     "locations": ["ApplicationsPerformance"],
@@ -17,21 +17,13 @@
       "path": "$LOCATION(ApplicationsPerformance)/karakeep/data",
       "owner": {"user": "apps"},
       "snapshot": {"id": "data"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/karakeep/meili_data",
-      "owner": {"user": "apps"},
-      "snapshot": {"id": "meili_data"}
     }
   ],
   "app_values": {
-    "karakeep": {
-      "nextauth_secret": "$RANDOM_STRING(32)",
-      "meilisearch_master_key": "$RANDOM_STRING(32)"
-    },
+    "karakeep": {"nextauth_secret": "$RANDOM_STRING(32)"},
+    "meilisearch": {"master_key": "$RANDOM_STRING(32)"},
     "storage": {
-      "data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/karakeep/data)",
-      "meili_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/karakeep/meili_data)"
+      "data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/karakeep/data)"
     },
     "network": {
       "web_port": {"bind_mode": "published", "port_number": 30147}

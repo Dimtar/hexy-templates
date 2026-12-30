@@ -19,9 +19,9 @@ truenas_name: blackbriar
 status: draft
 managed: generated
 upstream:
-  version: 1.0.1
-  app_version: 1.7.4
-  questions_sha: edb3f2705c6f4c65a54e8069b8db74c0a706b8c7a743c49283508cfc89502643
-  commit: c675b3a455ddb70c3bd9038ba265826978192a4f
+  version: 1.0.10
+  app_version: 1.9.0
+  questions_sha: d0217aeefdfc553042b66a3550afb266793b0a626ac7e60ce462ae99183b0aea
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/blackbriar
 notes: []

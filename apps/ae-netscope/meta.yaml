@@ -16,9 +16,9 @@ truenas_name: ae-netscope
 status: draft
 managed: generated
 upstream:
-  version: 1.0.18
-  app_version: v0.3.1-alpha
-  questions_sha: 909a8683e22db937dc3ddc7a97c785bbb2dbeec79213e5ed19f34b939e3de86f
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.0
+  app_version: v0.3.4-alpha
+  questions_sha: 3f531d25f022f5335dc50fe5e479171b660187ac458b89f08cc2789568596d61
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/ae-netscope
 notes: []

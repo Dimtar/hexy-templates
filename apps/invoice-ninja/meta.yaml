@@ -12,9 +12,9 @@ truenas_name: invoice-ninja
 status: draft
 managed: generated
 upstream:
-  version: 1.2.25
-  app_version: 5.12.28-o
-  questions_sha: 8e4008e3c30568c240c097276fc61f8da9011df23485c62dd43cf2dc2027ea4b
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.4.1
+  app_version: 5.14.3
+  questions_sha: 23f1063cdb5a0b205435d4902f5d2c2cb23643ead4f909b055ec1225c8517734
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/invoice-ninja
 notes: []

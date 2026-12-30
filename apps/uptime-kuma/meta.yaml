@@ -15,10 +15,10 @@ truenas_name: uptime-kuma
 status: draft
 managed: generated
 upstream:
-  version: 1.2.17
-  app_version: 2.5.5
-  questions_sha: e429d671fb5af62a13eef9fe0a21a29bf624b89d8cd99ee5091a7a0c41e12cc3
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.2.34
+  app_version: 2.5.13
+  questions_sha: f027b3aef62420a07bf85c93fbb9808dc5a5839e92e5133e7def8ac9ecac8234
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/uptime-kuma
 notes: []
 curated: true

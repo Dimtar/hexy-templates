@@ -12,9 +12,9 @@ truenas_name: mariadb
 status: draft
 managed: generated
 upstream:
-  version: 1.1.13
-  app_version: 13.0.2
-  questions_sha: 9fe846cc1421e1668556d4a7dbb9e891d4e22b273a22b3a1e5d83b4a0cfd94ad
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.2.1
+  app_version: 13.1.2
+  questions_sha: 22357bbee7daf1eeeef7d557c3c6b2d7d258a3ae272f4fe37d58b6992ccf52eb
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/mariadb
 notes: []

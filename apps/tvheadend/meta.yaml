@@ -14,9 +14,9 @@ truenas_name: tvheadend
 status: draft
 managed: generated
 upstream:
-  version: 1.1.19
-  app_version: 5ce3ff63-ls286
-  questions_sha: 9bfe748e893177bbd12bdddad9d51577f847eacfa14dcde661d7b39bade98065
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.30
+  app_version: 8837853a-ls288
+  questions_sha: 42b676c43c900b6cb1de7fed1c75857b76fcfa8618f1c705d19203f8c2142f1b
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/tvheadend
 notes: []

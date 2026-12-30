@@ -15,9 +15,9 @@ truenas_name: mitmproxy
 status: draft
 managed: generated
 upstream:
-  version: 1.1.9
-  app_version: 12.2.3
-  questions_sha: 423ce60dca935a758b6f99b6f829721c4e42ecec7fb8678d0b9b9fd462d8c63f
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.23
+  app_version: 12.3.2
+  questions_sha: d14d7ecd1ad08e3972e971d5d06c2c8542cfd9c1142edd42ce898d105d250c93
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/mitmproxy
 notes: []

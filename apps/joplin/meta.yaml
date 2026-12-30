@@ -16,9 +16,9 @@ truenas_name: joplin
 status: draft
 managed: generated
 upstream:
-  version: 1.7.31
-  app_version: amd64-3.7.2
-  questions_sha: 8156388ce19b2280eaa4c51a49bdb0ee59e28255206e177321f8024ac8cfb6cd
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.8.0
+  app_version: amd64-3.8.1
+  questions_sha: 8b704babba47180e0944ee1632cb00ae570ad053f49c73f758c90e3a4bd67515
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/joplin
 notes: []

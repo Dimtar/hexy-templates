@@ -1,8 +1,8 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.1",
-    "changeLog": "Regenerated for TrueNAS keycloak 1.2.69"
+    "version": "0.1.2",
+    "changeLog": "Regenerated for TrueNAS keycloak 1.3.0"
   },
   "installation_questions": [
     {
@@ -16,33 +16,26 @@
       "type": "password",
       "key": "bootstrap_admin_password",
       "required": true
+    },
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
     }
   ],
   "requirements": {
-    "locations": ["ApplicationsPerformance"],
+    "locations": [],
     "specifications": ["2CORE"],
-    "permissions": ["READ_WRITE_LOCATIONS"],
     "ports": [30238]
   },
-  "ensure_directories_exists": [
-    {"path": "$LOCATION(ApplicationsPerformance)"},
-    {"path": "$LOCATION(ApplicationsPerformance)/keycloak"},
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/keycloak/postgres_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "postgres_data"}
-    }
-  ],
   "app_values": {
     "keycloak": {
-      "db_password": "$RANDOM_STRING(16)",
       "bootstrap_admin_username": "$QUESTION(bootstrap_admin_username)",
       "bootstrap_admin_password": "$QUESTION(bootstrap_admin_password)",
       "hostname": "$SERVER_LAN_IP"
     },
-    "storage": {
-      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/keycloak/postgres_data)"
-    },
+    "postgres": {"password": "$QUESTION(password)"},
     "network": {
       "web_port": {"bind_mode": "published", "port_number": 30238}
     },

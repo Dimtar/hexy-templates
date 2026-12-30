@@ -18,9 +18,9 @@ truenas_name: penpot
 status: draft
 managed: generated
 upstream:
-  version: 1.5.48
-  app_version: 2.18.1
-  questions_sha: b6f1b477356f125162225861961e875e16019e2388ea887cd5aac7d4c7dce9c7
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.6.0
+  app_version: 2.20.2
+  questions_sha: b232acc14dc80f6c9aecb11f6c1224535872ddfa4952b3def454937488692aaf
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/penpot
 notes: []

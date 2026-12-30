@@ -15,10 +15,10 @@ truenas_name: vaultwarden
 status: draft
 managed: generated
 upstream:
-  version: 1.6.50
-  app_version: 1.37.5
-  questions_sha: 02072f7688c693e5e84c1a48445b056c039e17f53e9388656611c49eef2fe71a
-  commit: 3197f4907995386127ef5a1a1d951b4c04dd272c
+  version: 1.7.0
+  app_version: 1.38.0
+  questions_sha: 0d9f8293adb152d58250492342b05787a84ce9369509f67ea4a123bb1b158e14
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/vaultwarden
 notes: []
 curated: true

@@ -1,8 +1,8 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS roundcube 1.6.35"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS roundcube 1.7.0"
   },
   "installation_questions": [
     {
@@ -15,6 +15,12 @@
       "question": "Smtp server",
       "type": "text",
       "key": "smtp_server",
+      "required": true
+    },
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
       "required": true
     }
   ],
@@ -38,24 +44,18 @@
     {
       "path": "$LOCATION(ApplicationsPerformance)/roundcube/temps",
       "snapshot": {"id": "temps"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/roundcube/postgres_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "postgres_data"}
     }
   ],
   "app_values": {
     "roundcube": {
-      "db_password": "$RANDOM_STRING(16)",
       "default_host": "$QUESTION(default_host)",
       "smtp_server": "$QUESTION(smtp_server)"
     },
+    "postgres": {"password": "$QUESTION(password)"},
     "storage": {
       "html": "$HOST_PATH($LOCATION(ApplicationsPerformance)/roundcube/html)",
       "config": "$HOST_PATH($LOCATION(ApplicationsPerformance)/roundcube/config)",
-      "temps": "$HOST_PATH($LOCATION(ApplicationsPerformance)/roundcube/temps)",
-      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/roundcube/postgres_data)"
+      "temps": "$HOST_PATH($LOCATION(ApplicationsPerformance)/roundcube/temps)"
     },
     "network": {
       "web_port": {"bind_mode": "published", "port_number": 31007}

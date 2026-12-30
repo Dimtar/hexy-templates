@@ -18,9 +18,9 @@ truenas_name: replayowl
 status: draft
 managed: generated
 upstream:
-  version: 1.0.0
-  app_version: 0.1.1
-  questions_sha: 0fb9aef1768532ae9cb912da57832e0499c4cce01e8dfe6541453c95b90cb10a
-  commit: 149a224fafeebc369a21bed6239e73587778f392
+  version: 1.1.0
+  app_version: 0.2.0
+  questions_sha: 751ab3e383bad422d0721484ffd992c83b72633173ed9677e6beb5205f7169e8
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/replayowl
 notes: []

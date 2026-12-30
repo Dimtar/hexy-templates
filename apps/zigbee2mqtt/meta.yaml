@@ -15,9 +15,9 @@ truenas_name: zigbee2mqtt
 status: draft
 managed: generated
 upstream:
-  version: 1.1.25
-  app_version: 2.14.2
-  questions_sha: a7686988ba4c21e7a09d68791f6dc37d2b6c4125a66f61a20daf091fb34d4d89
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.39
+  app_version: 2.14.4
+  questions_sha: 3647cb2e73a7a7818f7253f63bdd2795fb42515e354c87c59d695093e25e1f8d
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/zigbee2mqtt
 notes: []

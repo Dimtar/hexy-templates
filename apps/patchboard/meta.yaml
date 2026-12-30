@@ -18,9 +18,9 @@ truenas_name: patchboard
 status: draft
 managed: generated
 upstream:
-  version: 1.0.0
-  app_version: 1.33.0
-  questions_sha: 51cb8bebee6462f5693397864512e6e23f9bc1313eff9656c5b6ec124a13e02a
-  commit: 09ab10ab120ab3a1aee6bb5ea6be993efb7e7f71
+  version: 1.0.4
+  app_version: 1.35.0
+  questions_sha: b1b544368b8475379cdf3203144418a4cf248445e3145cc414ac428772656d22
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/patchboard
 notes: []

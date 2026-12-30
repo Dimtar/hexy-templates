@@ -14,9 +14,9 @@ truenas_name: autobrr
 status: draft
 managed: generated
 upstream:
-  version: 1.4.24
-  app_version: v1.87.0
-  questions_sha: ab7bfc80c7e92dec99efc3a400f38acab1782659d15d4790296c2b5d587387ce
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.4.44
+  app_version: v1.94.0
+  questions_sha: 789218e5e0c3be6b82a96eea379d078ae40547af8a0999497e5dcdc12e8bc016
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/autobrr
 notes: []

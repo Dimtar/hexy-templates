@@ -14,9 +14,9 @@ truenas_name: rustfs
 status: draft
 managed: generated
 upstream:
-  version: 1.1.47
-  app_version: 1.0.7
-  questions_sha: ec2a801477e94fd0601e257f4f8bb6f18a46e523280f80eb2ce82eecc6c7ab5e
-  commit: 459b8f6f295a87ac5978ff3386866ccae30c3a47
+  version: 1.1.51
+  app_version: 1.1.0
+  questions_sha: c71d11e85daeb3c65334224e8746878125810dce15b6c754e5fe7dd2cb419587
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/rustfs
 notes: []

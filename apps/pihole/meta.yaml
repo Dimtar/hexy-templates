@@ -14,10 +14,10 @@ truenas_name: pihole
 status: draft
 managed: generated
 upstream:
-  version: 1.4.28
+  version: 1.4.30
   app_version: 2026.12.0
-  questions_sha: 8b4340f078f7e6e48320656f72fd67b80963c2fdf7e04f6379dd46230efecde1
-  commit: 7b242f6b3635730f67c5b374f4554526365865f5
+  questions_sha: 7adb99dec9dc1f2427636808a60dbdff1946a13bba543ed3503dd334a71f7ff4
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/stable/pihole
 notes: []
 curated: true

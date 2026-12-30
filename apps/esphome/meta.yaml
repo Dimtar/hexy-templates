@@ -13,9 +13,9 @@ truenas_name: esphome
 status: draft
 managed: generated
 upstream:
-  version: 1.2.40
-  app_version: 2026.9.1
-  questions_sha: 5ee5af403163e17da1b92673d2e460257dcc3438033714f3d57462794385aa75
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.2.63
+  app_version: 2026.12.3
+  questions_sha: 6432bb89cbe02113a3c405eb46fab8f4ce203fe00cba5464d8ef220b3e421f8f
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/esphome
 notes: []

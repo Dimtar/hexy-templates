@@ -21,9 +21,9 @@ truenas_name: nextcloud
 status: draft
 managed: generated
 upstream:
-  version: 1.1.71
+  version: 1.2.0
   app_version: 35.0.4-fpm-766bc270
-  questions_sha: a013ed18fd9df2a62527ee497f3caa9f2188c9c215acabd448665d7368c790a7
-  commit: 04c22b7a87b0266980c45157a893c3b06d9d47fc
+  questions_sha: b0b3a11b6dd0cbda9bf873f656beb06074ddc2eb5fc77b86c1ac6da4bb522202
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/nextcloud
 notes: []

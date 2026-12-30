@@ -14,10 +14,10 @@ truenas_name: open-speed-test
 status: draft
 managed: generated
 upstream:
-  version: 1.1.7
-  app_version: v2.0.6
-  questions_sha: 40e5d4f1fdb053becf4e4c51fd2febf9e38f3a5a8eb42d7bf8e1d2257a23162c
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.18
+  app_version: v2.0.9
+  questions_sha: a4dfcdf3a6729b957d696f0b6dd9fbe3adfeedff5a8164a6a211ca8049aee17a
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/open-speed-test
 notes: []
 curated: true

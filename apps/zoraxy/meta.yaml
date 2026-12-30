@@ -13,9 +13,9 @@ truenas_name: zoraxy
 status: draft
 managed: generated
 upstream:
-  version: 1.1.11
-  app_version: v3.3.4
-  questions_sha: f129b611b9248f86847950e7bb036e3e2a60de7a21924741b90414fa3a67c3ad
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.21
+  app_version: v3.3.5
+  questions_sha: 8acebe0020574a52189dc14ff9f713e951cdfa08b170da3cabed388f33de1446
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/zoraxy
 notes: []

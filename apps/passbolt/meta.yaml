@@ -17,9 +17,9 @@ truenas_name: passbolt
 status: draft
 managed: generated
 upstream:
-  version: 1.4.16
-  app_version: 5.16.0-1-ce-non-root
-  questions_sha: 46c80e261316e7d89745508da5230f3d6ec267ad5da0fd3b52565c553524bdce
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.5.0
+  app_version: 5.19.0-1-ce-non-root
+  questions_sha: 967e15f941317c4b9d48e07683956d0514af186fa816e38d114ba2db7c1c95ad
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/passbolt
 notes: []

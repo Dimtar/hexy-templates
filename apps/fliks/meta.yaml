@@ -10,15 +10,20 @@ keywords:
 - tv
 - streaming
 home: https://github.com/fliks-app/fliks
-screenshots: []
+screenshots:
+- https://media.sys.truenas.net/apps/fliks/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/fliks/screenshots/screenshot2.png
+- https://media.sys.truenas.net/apps/fliks/screenshots/screenshot3.png
+- https://media.sys.truenas.net/apps/fliks/screenshots/screenshot4.png
+- https://media.sys.truenas.net/apps/fliks/screenshots/screenshot5.png
 train: community
 truenas_name: fliks
 status: draft
 managed: generated
 upstream:
-  version: 1.1.10
-  app_version: 4.3.1
-  questions_sha: 90dddab491f31c9b04e689f63a934ba8ab7cf9b3d8da5c6dd3d29c37d9cb1797
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.2.0
+  app_version: 7.8.0
+  questions_sha: 4c4757176265f8be5b72b2fcbff17ea83ffed99a5b6daf4373891548d5ceb758
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/fliks
 notes: []

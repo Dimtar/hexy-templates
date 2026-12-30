@@ -16,9 +16,9 @@ truenas_name: p2pool
 status: draft
 managed: generated
 upstream:
-  version: 1.1.15
-  app_version: v4.18.1
-  questions_sha: 64622f16589d9130e7d38303e67757d65c079b5d482461c29b156b77af561fbb
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.31
+  app_version: v4.19
+  questions_sha: be1ad7bc73511adaf10569410eb235838cd0336c7f8d9a270ae3d9179e2b998c
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/p2pool
 notes: []

@@ -23,10 +23,10 @@ truenas_name: trilium-notes
 status: draft
 managed: generated
 upstream:
-  version: 1.1.15
-  app_version: v0.106.0
-  questions_sha: 10351411970c4ecf236b054fb7502db622066d875590689d1edfb4b79093e013
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.31
+  app_version: v0.109.0
+  questions_sha: e8b307ce834b12656f6a246c115e9a3b9abc78be7b59286914b10af51c82abc3
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/trilium-notes
 notes: []
 curated: true

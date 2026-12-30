@@ -1,8 +1,8 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS openuem 1.0.37"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS openuem 1.1.0"
   },
   "installation_questions": [
     {
@@ -40,6 +40,12 @@
       "type": "text",
       "key": "org_country",
       "required": true
+    },
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
     }
   ],
   "requirements": {
@@ -58,16 +64,10 @@
     {
       "path": "$LOCATION(ApplicationsPerformance)/openuem/certificates",
       "snapshot": {"id": "certificates"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/openuem/postgres_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "postgres_data"}
     }
   ],
   "app_values": {
     "openuem": {
-      "postgres_password": "$RANDOM_STRING(16)",
       "jwt_key": "$RANDOM_STRING(32)",
       "domain": "$QUESTION(domain)",
       "org_name": "$QUESTION(org_name)",
@@ -76,10 +76,10 @@
       "org_address": "$QUESTION(org_address)",
       "org_country": "$QUESTION(org_country)"
     },
+    "postgres": {"password": "$QUESTION(password)"},
     "storage": {
       "nats_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/openuem/nats_data)",
-      "certificates": "$HOST_PATH($LOCATION(ApplicationsPerformance)/openuem/certificates)",
-      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/openuem/postgres_data)"
+      "certificates": "$HOST_PATH($LOCATION(ApplicationsPerformance)/openuem/certificates)"
     },
     "network": {
       "web_port": {"bind_mode": "published", "port_number": 30400},

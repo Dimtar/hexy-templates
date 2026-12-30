@@ -1,9 +1,17 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS koel 1.0.5"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS koel 1.1.0"
   },
+  "installation_questions": [
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
+    }
+  ],
   "requirements": {
     "locations": ["Music", "ApplicationsPerformance", "Media"],
     "specifications": ["2CORE"],
@@ -22,23 +30,15 @@
     {
       "path": "$LOCATION(ApplicationsPerformance)/koel/image_storage",
       "snapshot": {"id": "image_storage"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/koel/postgres_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "postgres_data"}
     }
   ],
   "app_values": {
-    "koel": {
-      "db_password": "$RANDOM_STRING(16)",
-      "app_key": "$RANDOM_STRING(32)"
-    },
+    "koel": {"app_key": "$RANDOM_STRING(32)"},
+    "postgres": {"password": "$QUESTION(password)"},
     "storage": {
       "music": "$HOST_PATH($LOCATION(Music))",
       "search_index": "$HOST_PATH($LOCATION(ApplicationsPerformance)/koel/search_index)",
       "image_storage": "$HOST_PATH($LOCATION(ApplicationsPerformance)/koel/image_storage)",
-      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/koel/postgres_data)",
       "additional_storage": [
         "$MOUNTED_HOST_PATH($LOCATION(Media), /media)"
       ]

@@ -17,9 +17,9 @@ truenas_name: filestash
 status: draft
 managed: generated
 upstream:
-  version: 1.2.12
+  version: 1.2.38
   app_version: latest
-  questions_sha: 1a2041106a207f95a9063917ab373212c71f2bf9713436a9d1e530e9943e6fd2
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  questions_sha: cee3f049e4509090676d0f4608ede1f7a168ab0c2e2bcf68aa3acba74de50a2e
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/filestash
 notes: []

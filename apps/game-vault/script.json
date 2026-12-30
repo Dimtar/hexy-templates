@@ -1,9 +1,17 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS game-vault 1.0.21"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS game-vault 1.1.0"
   },
+  "installation_questions": [
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
+    }
+  ],
   "requirements": {
     "locations": ["ApplicationsPerformance", "Media"],
     "specifications": ["2CORE"],
@@ -33,22 +41,16 @@
       "path": "$LOCATION(ApplicationsPerformance)/game-vault/plugins",
       "owner": {"user": "apps"},
       "snapshot": {"id": "plugins"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/game-vault/postgres_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "postgres_data"}
     }
   ],
   "app_values": {
-    "game_vault": {"db_password": "$RANDOM_STRING(16)"},
+    "postgres": {"password": "$QUESTION(password)"},
     "storage": {
       "config": "$HOST_PATH($LOCATION(ApplicationsPerformance)/game-vault/config)",
       "media": "$HOST_PATH($LOCATION(Media))",
       "savefiles": "$HOST_PATH($LOCATION(ApplicationsPerformance)/game-vault/savefiles)",
       "files": "$HOST_PATH($LOCATION(ApplicationsPerformance)/game-vault/files)",
-      "plugins": "$HOST_PATH($LOCATION(ApplicationsPerformance)/game-vault/plugins)",
-      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/game-vault/postgres_data)"
+      "plugins": "$HOST_PATH($LOCATION(ApplicationsPerformance)/game-vault/plugins)"
     },
     "network": {
       "http_port": {"bind_mode": "published", "port_number": 30419},

@@ -12,9 +12,9 @@ truenas_name: retrom
 status: draft
 managed: generated
 upstream:
-  version: 1.1.15
+  version: 1.1.26
   app_version: 0.8.4
-  questions_sha: 49860f8962ba6bebde1af30f961828beb10336f64e5bf76ddc6fc459563b5aa0
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  questions_sha: 51dc8401b6fbc082ae0f49d431699e4c8b993bb52d73eaa2f894f4cf005cbdb3
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/retrom
 notes: []

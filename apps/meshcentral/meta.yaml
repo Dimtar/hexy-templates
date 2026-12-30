@@ -16,9 +16,9 @@ truenas_name: meshcentral
 status: draft
 managed: generated
 upstream:
-  version: 1.2.39
-  app_version: 1.2.6
-  questions_sha: f4deb280d0e8e988aa4dd11bf720bbe9fdbc37d95407a3af47eb13561da07f2b
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.3.0
+  app_version: 1.3.3
+  questions_sha: 54ed1d61bafc90acccbe3fe4ab85df6984bc3dea465112389ef23e5381611c1c
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/meshcentral
 notes: []

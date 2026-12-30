@@ -1,35 +1,32 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS eurooffice-document-server 1.0.14"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS eurooffice-document-server 1.1.0"
   },
-  "requirements": {
-    "locations": ["ApplicationsPerformance"],
-    "specifications": ["2CORE"],
-    "permissions": ["READ_WRITE_LOCATIONS"],
-    "ports": [30461]
-  },
-  "ensure_directories_exists": [
-    {"path": "$LOCATION(ApplicationsPerformance)"},
+  "installation_questions": [
     {
-      "path": "$LOCATION(ApplicationsPerformance)/eurooffice-document-server"
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
     },
     {
-      "path": "$LOCATION(ApplicationsPerformance)/eurooffice-document-server/postgres_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "postgres_data"}
+      "question": "Password 2",
+      "type": "password",
+      "key": "password_2",
+      "required": true
     }
   ],
+  "requirements": {
+    "locations": [],
+    "specifications": ["2CORE"],
+    "ports": [30461]
+  },
   "app_values": {
-    "eurooffice": {
-      "db_password": "$RANDOM_STRING(16)",
-      "redis_password": "$RANDOM_STRING(16)",
-      "jwt_secret": "$RANDOM_STRING(32)"
-    },
-    "storage": {
-      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/eurooffice-document-server/postgres_data)"
-    },
+    "eurooffice": {"jwt_secret": "$RANDOM_STRING(32)"},
+    "postgres": {"password": "$QUESTION(password)"},
+    "redis": {"password": "$QUESTION(password_2)"},
     "network": {
       "web_port": {"bind_mode": "published", "port_number": 30461}
     },

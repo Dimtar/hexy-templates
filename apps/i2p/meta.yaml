@@ -14,9 +14,9 @@ truenas_name: i2p
 status: draft
 managed: generated
 upstream:
-  version: 1.1.21
+  version: 1.1.24
   app_version: i2p-2.14.1
-  questions_sha: 6e5b8a9e086c3064e133cbef772a83217a67ba13f36f8cde74e008759dcf9464
-  commit: 459b8f6f295a87ac5978ff3386866ccae30c3a47
+  questions_sha: 3ea8cb1a40896e3c12935ebcf072520546852e58e14be6893cc1b9ce5bd538bb
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/i2p
 notes: []

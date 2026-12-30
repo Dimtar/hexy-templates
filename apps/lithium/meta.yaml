@@ -19,9 +19,9 @@ truenas_name: lithium
 status: draft
 managed: generated
 upstream:
-  version: 1.0.1
-  app_version: 0.9.7
-  questions_sha: e4c43720505833bd59b8fcff85b611ff93f020cb8041c3a3285330c4b7bfb9c7
-  commit: 06585ad22fb98845f0fa5120cec4f0a3f6f4c550
+  version: 1.0.8
+  app_version: 0.9.15
+  questions_sha: a0f9b36f2405ddd657d528b0b381142c08d5b2e97c3d9cf7e162028e7c62b404
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/lithium
 notes: []

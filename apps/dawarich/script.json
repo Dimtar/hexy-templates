@@ -1,9 +1,23 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS dawarich 1.4.73"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS dawarich 1.5.0"
   },
+  "installation_questions": [
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
+    },
+    {
+      "question": "Password 2",
+      "type": "password",
+      "key": "password_2",
+      "required": true
+    }
+  ],
   "requirements": {
     "locations": ["ApplicationsPerformance"],
     "specifications": ["2CORE"],
@@ -24,24 +38,16 @@
     {
       "path": "$LOCATION(ApplicationsPerformance)/dawarich/storage",
       "snapshot": {"id": "storage"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/dawarich/postgres_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "postgres_data"}
     }
   ],
   "app_values": {
-    "dawarich": {
-      "db_password": "$RANDOM_STRING(16)",
-      "redis_password": "$RANDOM_STRING(16)",
-      "secret_key_base": "$RANDOM_STRING(32)"
-    },
+    "dawarich": {"secret_key_base": "$RANDOM_STRING(32)"},
+    "postgres": {"password": "$QUESTION(password)"},
+    "redis": {"password": "$QUESTION(password_2)"},
     "storage": {
       "public": "$HOST_PATH($LOCATION(ApplicationsPerformance)/dawarich/public)",
       "watched": "$HOST_PATH($LOCATION(ApplicationsPerformance)/dawarich/watched)",
-      "storage": "$HOST_PATH($LOCATION(ApplicationsPerformance)/dawarich/storage)",
-      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/dawarich/postgres_data)"
+      "storage": "$HOST_PATH($LOCATION(ApplicationsPerformance)/dawarich/storage)"
     },
     "network": {
       "web_port": {"bind_mode": "published", "port_number": 30161}

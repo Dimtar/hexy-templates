@@ -15,9 +15,9 @@ truenas_name: termix
 status: draft
 managed: generated
 upstream:
-  version: 1.2.32
-  app_version: 26.10.5
-  questions_sha: cc318f374b9c4e4f5565498f731cf8cabc9c31cbfc739ee38c7e1870d1eeee66
-  commit: c675b3a455ddb70c3bd9038ba265826978192a4f
+  version: 1.2.48
+  app_version: 26.12.2
+  questions_sha: 51cdb431fa2eb6f265cf54f74467fd408678886c953f27291b7b5ab09f4feb5a
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/termix
 notes: []

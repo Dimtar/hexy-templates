@@ -15,10 +15,10 @@ truenas_name: collabora
 status: draft
 managed: generated
 upstream:
-  version: 1.5.32
-  app_version: 26.04.4.2.1
-  questions_sha: 8a7bd756d0630f0b8a5e4bc6cf3708a028245f75e20c4349566608486d484245
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.5.59
+  app_version: 26.04.7.1.1
+  questions_sha: c4c0f7bc5d17c472f1316a8289eeabbfdbf3489ddd11f1a24d6a9ba1e2fee675
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/stable/collabora
 notes: []
 curated: true

@@ -17,10 +17,10 @@ truenas_name: terraria
 status: draft
 managed: generated
 upstream:
-  version: 1.4.7
-  app_version: vanilla-1.4.5.8
-  questions_sha: ba696723aad94f92faef2b0870d09183711e1b3b9674799389412f3be2eaf8e2
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.4.19
+  app_version: vanilla-1.4.6.2
+  questions_sha: a839e94045d9f02a6de38ca85dae7662616a4bbf5ef8999ddd35c14a54fca0ab
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/terraria
 notes: []
 curated: true

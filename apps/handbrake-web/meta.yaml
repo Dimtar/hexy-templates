@@ -21,9 +21,9 @@ truenas_name: handbrake-web
 status: draft
 managed: generated
 upstream:
-  version: 1.2.5
+  version: 1.2.16
   app_version: 0.8.1
-  questions_sha: 3aab8f90b6fe68537367fda777c9f544507479b8492e30a7699e402de21a8dad
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  questions_sha: 39bc9eb522d78d46e9d7c6452cd71ac3003244505626bbc907c1c33bd37d9577
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/handbrake-web
 notes: []

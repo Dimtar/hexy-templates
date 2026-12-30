@@ -17,9 +17,9 @@ truenas_name: wyoming-piper
 status: draft
 managed: generated
 upstream:
-  version: 1.0.1
-  app_version: 2.5.2
-  questions_sha: 9b2afd6642394ab514210bf14ba4a1b20ca1410a1cfe29f919c579b51aebf2d4
-  commit: 3197f4907995386127ef5a1a1d951b4c04dd272c
+  version: 1.0.11
+  app_version: 2.5.7
+  questions_sha: adc9b7f950061beca34ffa83e8b7df556378f6ba9ecc9db91d8fdaddb38bdb90
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/wyoming-piper
 notes: []

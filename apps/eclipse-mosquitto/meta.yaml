@@ -13,9 +13,9 @@ truenas_name: eclipse-mosquitto
 status: draft
 managed: generated
 upstream:
-  version: 1.2.8
-  app_version: 2.0.22
-  questions_sha: 07b53dd8b5ab5ee877717cd81c5e0f53be1bb091175d77857d4e635a4f7cf4f7
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.2.22
+  app_version: 2.0.23
+  questions_sha: 255af8c67098870f3157df88ecb53d77610a41fe9c2a85fc1e21619fa41e05a0
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/eclipse-mosquitto
 notes: []

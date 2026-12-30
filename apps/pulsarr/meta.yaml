@@ -15,9 +15,9 @@ truenas_name: pulsarr
 status: draft
 managed: generated
 upstream:
-  version: 1.0.26
-  app_version: 0.19.4
-  questions_sha: 8b20d911b0d09c2efe818c6d3c71e5ecf0c970d2897934f57d8a581f5b99a380
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.0.46
+  app_version: 1.2.0
+  questions_sha: 028ff04dd23bc0245c9f35839246efdd2f5dfaa7828b59b92269a4344d4cb63c
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/pulsarr
 notes: []

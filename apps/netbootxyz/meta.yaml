@@ -19,9 +19,9 @@ truenas_name: netbootxyz
 status: draft
 managed: generated
 upstream:
-  version: 1.3.9
-  app_version: 0.7.6-nbxyz24
-  questions_sha: 3244c6d17104a06b9e98a368efadb4364042a4b66b6311d449f1ac57eaf04f2d
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.3.23
+  app_version: 0.7.6-nbxyz30
+  questions_sha: 637e8a27c40591af900ac16b40e8ed990b7a7e637f8b842eae97f29b1787d250
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/netbootxyz
 notes: []

@@ -20,9 +20,9 @@ truenas_name: fileflows
 status: draft
 managed: generated
 upstream:
-  version: 1.1.14
-  app_version: '26.09'
-  questions_sha: 7f06172059f87d5f47af8b746fae9a311f1a50598f28adde3d7ab1eb43e9b7c4
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.33
+  app_version: '26.12'
+  questions_sha: 776ff64550b0651bf4b9a9e267446bf2864a298ad1772bf60cee0a3797c8bae5
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/fileflows
 notes: []

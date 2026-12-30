@@ -12,9 +12,9 @@ truenas_name: cockpit-ws
 status: draft
 managed: generated
 upstream:
-  version: 1.1.17
-  app_version: '367'
-  questions_sha: 07162bd6c86316abc24841bfeb50eac7cd2185e38a4cb3b01821dae4c9d5f580
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.32
+  app_version: '375'
+  questions_sha: b8303c37d665667e78ecf845e45ffe271923a434389a4907c773c62c9ffbccd1
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/cockpit-ws
 notes: []

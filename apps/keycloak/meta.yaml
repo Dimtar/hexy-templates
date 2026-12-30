@@ -14,9 +14,9 @@ truenas_name: keycloak
 status: draft
 managed: generated
 upstream:
-  version: 1.2.69
-  app_version: 26.8.2
-  questions_sha: 4945637e1f34bd79be02b0be340c044b9f4eef44d56d0366c344fc37c87f0fbe
-  commit: 320a75b19bbea728123bf710fff61ebce0943b59
+  version: 1.3.0
+  app_version: 26.8.4
+  questions_sha: 7c93ef3c7f646586361e2350e4d6497794b186a090063bac978e37758f924a09
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/keycloak
 notes: []

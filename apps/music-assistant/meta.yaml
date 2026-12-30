@@ -14,9 +14,9 @@ truenas_name: music-assistant
 status: draft
 managed: generated
 upstream:
-  version: 1.1.44
-  app_version: 2.10.5
-  questions_sha: b3d841ded8baec23cd6c1c8ce8b9e33f2c5349d851d3d67351a555f3178d9b08
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.70
+  app_version: 2.11.3
+  questions_sha: dec30322bde50ab9c1b316bb49a8f98cfe4e9bc3476b5b1c74ebb89878feaf2b
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/music-assistant
 notes: []

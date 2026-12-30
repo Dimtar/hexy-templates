@@ -1,9 +1,17 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS magic-frame 1.0.3"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS magic-frame 1.1.0"
   },
+  "installation_questions": [
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
+    }
+  ],
   "requirements": {
     "locations": ["ApplicationsPerformance"],
     "specifications": ["2CORE"],
@@ -17,21 +25,13 @@
       "path": "$LOCATION(ApplicationsPerformance)/magic-frame/wallpapers",
       "owner": {"user": "apps"},
       "snapshot": {"id": "wallpapers"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/magic-frame/postgres_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "postgres_data"}
     }
   ],
   "app_values": {
-    "magic_frame": {
-      "db_password": "$RANDOM_STRING(16)",
-      "session_secret": "$RANDOM_STRING(32)"
-    },
+    "magic_frame": {"session_secret": "$RANDOM_STRING(32)"},
+    "postgres": {"password": "$QUESTION(password)"},
     "storage": {
-      "wallpapers": "$HOST_PATH($LOCATION(ApplicationsPerformance)/magic-frame/wallpapers)",
-      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/magic-frame/postgres_data)"
+      "wallpapers": "$HOST_PATH($LOCATION(ApplicationsPerformance)/magic-frame/wallpapers)"
     },
     "network": {
       "web_port": {"bind_mode": "published", "port_number": 30700}

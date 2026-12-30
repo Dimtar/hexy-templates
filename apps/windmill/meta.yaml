@@ -15,9 +15,9 @@ truenas_name: windmill
 status: draft
 managed: generated
 upstream:
-  version: 1.2.158
-  app_version: 1.822.0
-  questions_sha: 16e0b05436c901f9f671df12fe6cb51eb4c955536a2f411286dd516f16a00ecc
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.3.1
+  app_version: 1.922.2
+  questions_sha: 50ffac6d0ff6a99b1605cb97f53264c3405cd20cf1cd1e0caae13f08dbdc0576
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/windmill
 notes: []

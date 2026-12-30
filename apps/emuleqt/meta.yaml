@@ -19,9 +19,9 @@ truenas_name: emuleqt
 status: draft
 managed: generated
 upstream:
-  version: 1.0.0
-  app_version: 0.8.23
-  questions_sha: 2e700fb316ba5e1e1ff200844ae2e9ad6a6c5b8faaa72554ecb45c6e6d82de80
-  commit: 7bcade0f52f08c6aea6179f2fe0f1c5f2fa2df4f
+  version: 1.0.9
+  app_version: 0.8.31
+  questions_sha: 0d8a0eeb2a134d4dab81c08ca1eae9a48b8554200faf3632469b8b7dc40bddb6
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/emuleqt
 notes: []

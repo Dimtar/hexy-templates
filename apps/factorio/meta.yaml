@@ -14,10 +14,10 @@ truenas_name: factorio
 status: draft
 managed: generated
 upstream:
-  version: 1.1.10
-  app_version: stable-2.0.77
-  questions_sha: b002853d671445020063c212c807cf0ab36a19a4356a3cee0523f5eec8155d27
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.28
+  app_version: stable-2.1.28
+  questions_sha: 0df82ed553dec453bddfb539339c3d234a35674b69db061553cba722fc3be087
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/factorio
 notes: []
 curated: true

@@ -17,10 +17,10 @@ truenas_name: audiobookshelf
 status: tested
 managed: generated
 upstream:
-  version: 1.6.17
-  app_version: 2.37.1
-  questions_sha: 7b5288bef057c95cdf22f0505b98dfb153eab629889d9f0f7761918c50cb9afd
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.6.34
+  app_version: 3.0.1
+  questions_sha: 9b5b1409807f304a41260475db8750492fbbe15d78a6fc5c2c0a14711c13673f
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/audiobookshelf
 notes: []
 curated: true

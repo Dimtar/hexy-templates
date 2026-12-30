@@ -13,9 +13,9 @@ truenas_name: enclosed
 status: draft
 managed: generated
 upstream:
-  version: 1.1.7
-  app_version: 1.16.0-rootless
-  questions_sha: c90741fd476cdc32d218a6723b9e0ca921aa1501b04be968b9c2d1a0cfac915f
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.20
+  app_version: 1.16.1-rootless
+  questions_sha: 14838750b6704be4f9e9277c52d36ec937cc2dc1bf0adc20e76491c3749e9ef6
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/enclosed
 notes: []

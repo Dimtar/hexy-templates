@@ -16,9 +16,9 @@ truenas_name: change-detection
 status: draft
 managed: generated
 upstream:
-  version: 1.1.35
-  app_version: 0.60.8
-  questions_sha: 5694527505b3a9da11d3a5d2f55e1ab514e5dd7091814dde388afffdfb96df37
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.57
+  app_version: 0.71.5
+  questions_sha: 5d64edc9d500f0293564b8d9dc5c3367dd1364ba5f58bfb5cd5e9eedd756d566
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/change-detection
 notes: []

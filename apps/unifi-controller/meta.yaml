@@ -14,9 +14,9 @@ truenas_name: unifi-controller
 status: draft
 managed: generated
 upstream:
-  version: 2.1.15
-  app_version: 10.6.106
-  questions_sha: e3c137a610af178a0c7cc444947f48666468722814ad16ca8d13bd1064bcaf20
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 2.1.28
+  app_version: 10.6.109
+  questions_sha: 4f71fc8023c790589a6f4c8a195193f8d90cbe16997792a5fb2646153b1e4c64
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/unifi-controller
 notes: []

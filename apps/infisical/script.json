@@ -1,40 +1,36 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS infisical 1.0.0"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS infisical 1.1.0"
   },
-  "requirements": {
-    "locations": ["ApplicationsPerformance"],
-    "specifications": ["2CORE"],
-    "permissions": ["READ_WRITE_LOCATIONS"],
-    "ports": [30668]
-  },
-  "ensure_directories_exists": [
-    {"path": "$LOCATION(ApplicationsPerformance)"},
-    {"path": "$LOCATION(ApplicationsPerformance)/infisical"},
+  "installation_questions": [
     {
-      "path": "$LOCATION(ApplicationsPerformance)/infisical/postgres_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "postgres_data"}
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
     },
     {
-      "path": "$LOCATION(ApplicationsPerformance)/infisical/redis_data",
-      "snapshot": {"id": "redis_data"}
+      "question": "Password 2",
+      "type": "password",
+      "key": "password_2",
+      "required": true
     }
   ],
+  "requirements": {
+    "locations": [],
+    "specifications": ["2CORE"],
+    "ports": [30668]
+  },
   "app_values": {
     "infisical": {
-      "db_password": "$RANDOM_STRING(16)",
-      "redis_password": "$RANDOM_STRING(16)",
       "encryption_key": "$RANDOM_STRING(32)",
       "auth_secret": "$RANDOM_STRING(32)",
       "site_url": "http://$SERVER_LAN_IP:30668"
     },
-    "storage": {
-      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/infisical/postgres_data)",
-      "redis_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/infisical/redis_data)"
-    },
+    "postgres": {"password": "$QUESTION(password)"},
+    "redis": {"password": "$QUESTION(password_2)"},
     "network": {
       "web_port": {"bind_mode": "published", "port_number": 30668}
     },

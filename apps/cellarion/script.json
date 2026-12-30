@@ -1,9 +1,17 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS cellarion 1.0.0"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS cellarion 1.2.0"
   },
+  "installation_questions": [
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
+    }
+  ],
   "requirements": {
     "locations": ["ApplicationsPerformance"],
     "specifications": ["2CORE"],
@@ -17,29 +25,17 @@
       "path": "$LOCATION(ApplicationsPerformance)/cellarion/uploads",
       "owner": {"user": "apps"},
       "snapshot": {"id": "uploads"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/cellarion/meili_data",
-      "owner": {"user": "apps"},
-      "snapshot": {"id": "meili_data"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/cellarion/mongodb_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "mongodb_data"}
     }
   ],
   "app_values": {
     "cellarion": {
-      "mongo_db_password": "$RANDOM_STRING(16)",
-      "meilisearch_master_key": "$RANDOM_STRING(32)",
       "jwt_secret": "$RANDOM_STRING(32)",
       "frontend_url": "http://$SERVER_LAN_IP:30609"
     },
+    "mongodb": {"password": "$QUESTION(password)"},
+    "meilisearch": {"master_key": "$RANDOM_STRING(32)"},
     "storage": {
-      "uploads": "$HOST_PATH($LOCATION(ApplicationsPerformance)/cellarion/uploads)",
-      "meili_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/cellarion/meili_data)",
-      "mongodb_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/cellarion/mongodb_data)"
+      "uploads": "$HOST_PATH($LOCATION(ApplicationsPerformance)/cellarion/uploads)"
     },
     "network": {
       "web_port": {"bind_mode": "published", "port_number": 30609}

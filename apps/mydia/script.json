@@ -1,14 +1,20 @@
 {
   "version": 5,
   "script": {
-    "version": "0.1.0",
-    "changeLog": "Auto-generated draft from TrueNAS mydia 1.2.38"
+    "version": "0.1.1",
+    "changeLog": "Regenerated for TrueNAS mydia 1.3.0"
   },
   "installation_questions": [
     {
       "question": "Host",
       "type": "text",
       "key": "host",
+      "required": true
+    },
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
       "required": true
     }
   ],
@@ -29,25 +35,19 @@
     {
       "path": "$LOCATION(ApplicationsPerformance)/mydia/config",
       "snapshot": {"id": "config"}
-    },
-    {
-      "path": "$LOCATION(ApplicationsPerformance)/mydia/postgres_data",
-      "owner": {"user": "netdata", "group": "docker"},
-      "snapshot": {"id": "postgres_data"}
     }
   ],
   "app_values": {
     "mydia": {
-      "db_password": "$RANDOM_STRING(16)",
       "host": "$QUESTION(host)",
       "secret_key_base": "$RANDOM_STRING(32)",
       "guardian_secret_key": "$RANDOM_STRING(32)"
     },
+    "postgres": {"password": "$QUESTION(password)"},
     "storage": {
       "media": "$HOST_PATH($LOCATION(Media))",
       "images": "$HOST_PATH($LOCATION(ApplicationsPerformance)/mydia/images)",
-      "config": "$HOST_PATH($LOCATION(ApplicationsPerformance)/mydia/config)",
-      "postgres_data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/mydia/postgres_data)"
+      "config": "$HOST_PATH($LOCATION(ApplicationsPerformance)/mydia/config)"
     },
     "network": {
       "web_port": {"bind_mode": "published", "port_number": 30308}

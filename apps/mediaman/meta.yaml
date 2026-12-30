@@ -21,9 +21,9 @@ truenas_name: mediaman
 status: draft
 managed: generated
 upstream:
-  version: 1.0.1
-  app_version: 1.8.4
-  questions_sha: 5e818a4625c23e34c677054e641d502b3427cc71f56b533de18b393be337cdd3
-  commit: 4dda88572397f9e84adfa9372c91dd63601919c3
+  version: 1.0.13
+  app_version: 1.12.0
+  questions_sha: 9354e606ea661a1511231d22988b389e61a8e0dc18800579700894ef9f0ee956
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/mediaman
 notes: []

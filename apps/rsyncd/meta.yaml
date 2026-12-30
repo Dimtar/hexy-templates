@@ -14,9 +14,9 @@ truenas_name: rsyncd
 status: draft
 managed: generated
 upstream:
-  version: 1.3.7
-  app_version: 1.0.2
-  questions_sha: 920c8c6dba0c87660788549c2e453d15a7c7b669decad12e3e02755834436b46
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.3.22
+  app_version: 1.0.9
+  questions_sha: 604f7bf637e85f9ed5685e905383b68f702b34dd9e6569a8629b3925d164eecb
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/rsyncd
 notes: []

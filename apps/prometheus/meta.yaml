@@ -14,9 +14,9 @@ truenas_name: prometheus
 status: draft
 managed: generated
 upstream:
-  version: 1.4.18
-  app_version: v3.15.0
-  questions_sha: 4cb19a087c72eb0f2d60fc325614b0398a89435dc49c676f0a1104a8ef6ee088
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.4.32
+  app_version: v3.17.0
+  questions_sha: 1bb729e0312cb60134551a030c8109f5f25875940a858a8d7318576c68fe78bc
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/stable/prometheus
 notes: []

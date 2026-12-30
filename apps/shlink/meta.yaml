@@ -13,9 +13,9 @@ truenas_name: shlink
 status: draft
 managed: generated
 upstream:
-  version: 1.2.43
-  app_version: 5.1.7
-  questions_sha: 7533637bba73cdd6e0a48a7581c6e386d0ac6f99ddb503c33c920a87e9e517f3
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.3.0
+  app_version: 5.2.1
+  questions_sha: e1daaafc3892500f18616148d31ef92718b43fdaaeac72d0fad8a6816255b96e
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/shlink
 notes: []

@@ -14,9 +14,9 @@ truenas_name: glances
 status: draft
 managed: generated
 upstream:
-  version: 1.1.12
-  app_version: 4.5.7
-  questions_sha: 2f8d676e37342c868e851ed191a9ed06d24286d0cb7a024287df0a16ea004f92
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.26
+  app_version: 5.0.1
+  questions_sha: 57a295ddad3d34825737aef89a8864a33a75b12bc495bf5f8c87adab3971f93a
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/glances
 notes: []

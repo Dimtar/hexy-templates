@@ -19,9 +19,9 @@ truenas_name: openhabits
 status: draft
 managed: generated
 upstream:
-  version: 1.0.0
-  app_version: 0.1.1
-  questions_sha: bbbd105848e7a71ff86624cfa058f7ebe726eb8268c61c459a23d2d85d70b992
-  commit: de4ea4f14311b64494dc28debd7cc0b44c337df3
+  version: 1.0.8
+  app_version: 0.4.0
+  questions_sha: c5a50afd9be27c4aa82dc7f51f475c0a24f76468d539a281867a868fa843453e
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/openhabits
 notes: []

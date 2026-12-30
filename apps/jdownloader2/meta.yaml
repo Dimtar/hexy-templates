@@ -15,9 +15,9 @@ truenas_name: jdownloader2
 status: draft
 managed: generated
 upstream:
-  version: 1.1.9
+  version: 1.1.20
   app_version: 2.3.0
-  questions_sha: 74a6bc13017b6c634a0b93eacbe59cff7c6c6527968f0e191913386069f4367f
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  questions_sha: 1ce769b722a0141c264c04ebf98a264eac6688790075c396c5ec417b1000a3f7
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/jdownloader2
 notes: []

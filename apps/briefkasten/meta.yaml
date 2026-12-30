@@ -16,9 +16,9 @@ truenas_name: briefkasten
 status: draft
 managed: generated
 upstream:
-  version: 1.6.27
+  version: 1.7.0
   app_version: latest
-  questions_sha: 6bab9af922308126bb5c153c0739de412bf853462fdc36c88def6c0d06361cdd
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  questions_sha: 427b231f336d617ba35c77e72b0c0685ba1cd44053e9b9340d83ba0995ea4e6f
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/briefkasten
 notes: []

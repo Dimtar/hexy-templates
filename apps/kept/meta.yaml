@@ -16,9 +16,9 @@ truenas_name: kept
 status: draft
 managed: generated
 upstream:
-  version: 1.0.0
-  app_version: 1.9.4
-  questions_sha: 0e2be4206163c8c61c89e72c407b3a8711c22a47c5534380ae9da1ad19e2dabd
-  commit: 90ee0e031320b6b758863a854ced5e60f4c40010
+  version: 1.0.13
+  app_version: 1.9.12
+  questions_sha: 1436b0bb004f728a3075a5f89a6a2bfa7e41affd431fa7f817458726f72bc108
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/kept
 notes: []

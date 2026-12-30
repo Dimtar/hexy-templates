@@ -14,9 +14,9 @@ truenas_name: onepassword-connect
 status: draft
 managed: generated
 upstream:
-  version: 1.1.8
-  app_version: 1.8.2
-  questions_sha: 2c0a7dcbe29d9836b9ffd08f9e36d6b377313dd34c98b6991c7aef12e4a53a29
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.21
+  app_version: 1.8.4
+  questions_sha: 8bb0e474bf64caf674022cfc81e132911876ea6a436aa560e507a2bfad22fdce
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/onepassword-connect
 notes: []

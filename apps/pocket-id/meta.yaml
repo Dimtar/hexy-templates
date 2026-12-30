@@ -21,9 +21,9 @@ truenas_name: pocket-id
 status: draft
 managed: generated
 upstream:
-  version: 1.1.21
-  app_version: v2.17.0
-  questions_sha: 6c0727cd682ff24ad5acd7a0bf8306ed1e4a0f815179519aaa386279e2eff7ae
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.43
+  app_version: v3.5.0
+  questions_sha: cf73146617700e20b97811a6b08d27e606bed388b3f3d20b1222d387faa9c16d
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/pocket-id
 notes: []

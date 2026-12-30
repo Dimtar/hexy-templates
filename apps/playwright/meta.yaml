@@ -18,9 +18,9 @@ truenas_name: playwright
 status: draft
 managed: generated
 upstream:
-  version: 1.1.17
-  app_version: v1.63.0-noble
-  questions_sha: 046549a4763c3193b4e4b9376c930cee463489a80c57a70657b8567484ef4c61
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.1.37
+  app_version: v1.66.1-noble
+  questions_sha: dd484ea5a714391333614ba485779c8abc0f12ce7401c13bff2c1002544c281e
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/playwright
 notes: []

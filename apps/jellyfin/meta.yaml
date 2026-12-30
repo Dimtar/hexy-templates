@@ -20,10 +20,10 @@ truenas_name: jellyfin
 status: draft
 managed: generated
 upstream:
-  version: 1.3.16
-  app_version: '12.1'
-  questions_sha: 17d013e8a9f0164ad41876e24da08d4e6608b27a977b3c3f262f476ede7a0aeb
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.3.29
+  app_version: '12.4'
+  questions_sha: 5b99bd819445995e6e5217727656134594153c52ea872965d6f6b2a6f9d79e24
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/jellyfin
 notes: []
 curated: true

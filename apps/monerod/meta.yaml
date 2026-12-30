@@ -16,9 +16,9 @@ truenas_name: monerod
 status: draft
 managed: generated
 upstream:
-  version: 1.2.13
-  app_version: v0.18.5.3
-  questions_sha: fa8f9df9ded7eb49ee4972b563c4b209c52b5921755ee78403323761270b144f
-  commit: fcb435722d2a50f84ce5457b3288b72b8d170ac5
+  version: 1.2.31
+  app_version: v0.18.5.5
+  questions_sha: 4029da98ca8a6404e8c90df6ab227953f7f7bf8adfb32b7e1cd2bd083976674a
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/monerod
 notes: []

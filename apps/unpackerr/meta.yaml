@@ -16,9 +16,9 @@ truenas_name: unpackerr
 status: draft
 managed: generated
 upstream:
-  version: 1.1.19
-  app_version: v1.0.1
-  questions_sha: f08da538411d275ab6ff8c4dbd260bb68576569ad9fae369c362c3d3b94f53e0
-  commit: 7809ac3bcbb53e413e081e49bab68e382b712738
+  version: 1.1.27
+  app_version: v1.1.1
+  questions_sha: 219de4071cdb17d19e81d541726727f0c73eea11d44e4d68315e87caf8d3e914
+  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/unpackerr
 notes: []
