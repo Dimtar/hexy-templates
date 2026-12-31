@@ -1,0 +1,45 @@
+{
+  "version": 5,
+  "script": {
+    "version": "0.1.0",
+    "changeLog": "Auto-generated draft from TrueNAS rybbit 1.0.1"
+  },
+  "installation_questions": [
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
+    },
+    {
+      "question": "Password 2",
+      "type": "password",
+      "key": "password_2",
+      "required": true
+    },
+    {
+      "question": "Password 3",
+      "type": "password",
+      "key": "password_3",
+      "required": true
+    }
+  ],
+  "requirements": {
+    "locations": [],
+    "specifications": ["2CORE"],
+    "ports": [30741]
+  },
+  "app_values": {
+    "rybbit": {
+      "base_url": "http://$SERVER_LAN_IP:30741",
+      "auth_secret": "$RANDOM_STRING(32)"
+    },
+    "clickhouse": {"password": "$QUESTION(password)"},
+    "postgres": {"password": "$QUESTION(password_2)"},
+    "redis": {"password": "$QUESTION(password_3)"},
+    "network": {
+      "web_port": {"bind_mode": "published", "port_number": 30741}
+    },
+    "resources": {"limits": {"cpus": 2, "memory": "$MEMORY(10%, 4096)"}}
+  }
+}

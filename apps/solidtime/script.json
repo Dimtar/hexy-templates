@@ -1,0 +1,44 @@
+{
+  "version": 5,
+  "script": {
+    "version": "0.1.0",
+    "changeLog": "Auto-generated draft from TrueNAS solidtime 1.0.0"
+  },
+  "installation_questions": [
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
+    }
+  ],
+  "requirements": {
+    "locations": ["ApplicationsPerformance"],
+    "specifications": ["2CORE"],
+    "permissions": ["READ_WRITE_LOCATIONS"],
+    "ports": [30734]
+  },
+  "ensure_directories_exists": [
+    {"path": "$LOCATION(ApplicationsPerformance)"},
+    {"path": "$LOCATION(ApplicationsPerformance)/solidtime"},
+    {
+      "path": "$LOCATION(ApplicationsPerformance)/solidtime/data",
+      "owner": {"user": "apps"},
+      "snapshot": {"id": "data"}
+    }
+  ],
+  "app_values": {
+    "solidtime": {
+      "app_url": "http://$SERVER_LAN_IP:30734",
+      "app_key": "$RANDOM_STRING(32)"
+    },
+    "postgres": {"password": "$QUESTION(password)"},
+    "storage": {
+      "data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/solidtime/data)"
+    },
+    "network": {
+      "web_port": {"bind_mode": "published", "port_number": 30734}
+    },
+    "resources": {"limits": {"cpus": 2, "memory": "$MEMORY(10%, 4096)"}}
+  }
+}

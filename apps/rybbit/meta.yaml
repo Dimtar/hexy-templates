@@ -1,0 +1,25 @@
+title: Rybbit
+description: Rybbit is a privacy-friendly web and product analytics platform, with session replays, funnels
+  and error tracking.
+icon: https://media.sys.truenas.net/apps/rybbit/icons/icon.svg
+categories:
+- monitoring
+keywords:
+- analytics
+- monitoring
+home: https://rybbit.com
+screenshots:
+- https://media.sys.truenas.net/apps/rybbit/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/rybbit/screenshots/screenshot2.png
+- https://media.sys.truenas.net/apps/rybbit/screenshots/screenshot3.png
+train: community
+truenas_name: rybbit
+status: draft
+managed: generated
+upstream:
+  version: 1.0.1
+  app_version: v2.10.0
+  questions_sha: c30564fb3c4a7fc080a73dcca4318464adfb136096526d598f0813fb5eba1503
+  commit: 0dd242b42fea7279e1a99516b710c8f53f1c712b
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/rybbit
+notes: []

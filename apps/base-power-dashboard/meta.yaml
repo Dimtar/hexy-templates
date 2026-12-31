@@ -1,0 +1,29 @@
+title: Base Power Dashboard
+description: Base Power Dashboard is a local web dashboard for a Base Power home battery, with its own
+  history of power, outages and costs.
+icon: https://media.sys.truenas.net/apps/base-power-dashboard/icons/icon.svg
+categories:
+- home-automation
+keywords:
+- energy
+- battery
+- outage
+- solar
+- ev charger
+- dashboard
+home: https://github.com/Dicion/base-power-dashboard
+screenshots:
+- https://media.sys.truenas.net/apps/base-power-dashboard/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/base-power-dashboard/screenshots/screenshot2.png
+- https://media.sys.truenas.net/apps/base-power-dashboard/screenshots/screenshot3.png
+train: community
+truenas_name: base-power-dashboard
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 0.9.0
+  questions_sha: 80fd64e404b6e27f29832fef8bde72d5f2e5c7509eb55fe097fb1355d2659d8d
+  commit: 0dd242b42fea7279e1a99516b710c8f53f1c712b
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/base-power-dashboard
+notes: []

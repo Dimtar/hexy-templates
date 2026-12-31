@@ -1,0 +1,26 @@
+title: ExcaliDash
+description: ExcaliDash is an Excalidraw workspace with saved drawings, collections, sharing and real-time
+  collaboration.
+icon: https://media.sys.truenas.net/apps/excalidash/icons/icon.png
+categories:
+- productivity
+keywords:
+- whiteboard
+- drawing
+- collaboration
+home: https://excalidash.xyz
+screenshots:
+- https://media.sys.truenas.net/apps/excalidash/screenshots/screenshot1.png
+- https://media.sys.truenas.net/apps/excalidash/screenshots/screenshot2.png
+- https://media.sys.truenas.net/apps/excalidash/screenshots/screenshot3.png
+train: community
+truenas_name: excalidash
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 0.8.0
+  questions_sha: 696a2fc4fd8401723f7e9a3befbb777964448f22370bad11ab98bc8198f6155a
+  commit: 0dd242b42fea7279e1a99516b710c8f53f1c712b
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/excalidash
+notes: []

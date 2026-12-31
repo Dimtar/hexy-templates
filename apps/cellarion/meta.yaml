@@ -16,9 +16,9 @@ truenas_name: cellarion
 status: draft
 managed: generated
 upstream:
-  version: 1.2.0
-  app_version: 1.373.0
-  questions_sha: 3d6cfbc05aaab51cb6f557b6b29bf3e033ba86eb64ec02bde614ea02805a07d9
-  commit: 7d4fbe3040e7675dce1a6b31ead554bf71610332
+  version: 1.2.2
+  app_version: 1.374.0
+  questions_sha: 841be0f9605cc1c930eb9035f32dfef78cf6d0ac4ff65f3dc301fa0d98324087
+  commit: 0dd242b42fea7279e1a99516b710c8f53f1c712b
   source: https://github.com/truenas/apps/tree/master/ix-dev/community/cellarion
 notes: []

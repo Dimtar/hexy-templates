@@ -1,0 +1,23 @@
+title: Overleaf
+description: Overleaf is a collaborative LaTeX editor that runs in the browser. Only give access to people
+  you trust, documents can run code on the server when they are compiled.
+icon: https://media.sys.truenas.net/apps/overleaf/icons/icon.svg
+categories:
+- productivity
+keywords:
+- latex
+- editor
+- collaboration
+home: https://www.overleaf.com
+screenshots: []
+train: community
+truenas_name: overleaf
+status: draft
+managed: generated
+upstream:
+  version: 1.0.1
+  app_version: 6.4.2
+  questions_sha: ff8e72a3f17a25755a7135036dc6393abd622ff0ae4659583a7395bf4ac114d5
+  commit: 0dd242b42fea7279e1a99516b710c8f53f1c712b
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/overleaf
+notes: []

@@ -1,0 +1,24 @@
+title: LAN Speed Test
+description: LAN Speed Test measures the speed between two of your own devices, in their browsers.
+icon: https://media.sys.truenas.net/apps/lan-speed-test/icons/icon.svg
+categories:
+- networking
+keywords:
+- speed test
+- lan
+- wifi
+- webrtc
+home: https://github.com/filesterapp/lan-speed-test
+screenshots:
+- https://media.sys.truenas.net/apps/lan-speed-test/screenshots/screenshot1.png
+train: community
+truenas_name: lan-speed-test
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 1.0.2
+  questions_sha: 650b194e7c07ec417d5097882cb587e2f7aba3fa9d2e9289e7a7ca5b26f879a2
+  commit: 0dd242b42fea7279e1a99516b710c8f53f1c712b
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/lan-speed-test
+notes: []

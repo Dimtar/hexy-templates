@@ -1,0 +1,24 @@
+title: Solidtime
+description: Solidtime is a time tracker for freelancers and agencies, with projects, clients, billable
+  rates and reports.
+icon: https://media.sys.truenas.net/apps/solidtime/icons/icon.png
+categories:
+- productivity
+keywords:
+- time-tracking
+- productivity
+- reports
+home: https://www.solidtime.io
+screenshots:
+- https://media.sys.truenas.net/apps/solidtime/screenshots/screenshot1.png
+train: community
+truenas_name: solidtime
+status: draft
+managed: generated
+upstream:
+  version: 1.0.0
+  app_version: 0.25.0
+  questions_sha: 8e9f8366401bf29feb1f990170d0f930baad355737584733e1734f466db20da8
+  commit: 0dd242b42fea7279e1a99516b710c8f53f1c712b
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/solidtime
+notes: []

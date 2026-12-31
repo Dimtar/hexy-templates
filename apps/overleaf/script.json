@@ -1,0 +1,64 @@
+{
+  "version": 5,
+  "script": {
+    "version": "0.1.0",
+    "changeLog": "Auto-generated draft from TrueNAS overleaf 1.0.1"
+  },
+  "installation_questions": [
+    {
+      "question": "Invite token secret",
+      "type": "password",
+      "key": "invite_token_secret",
+      "required": true
+    },
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
+    },
+    {
+      "question": "Password 2",
+      "type": "password",
+      "key": "password_2",
+      "required": true
+    }
+  ],
+  "requirements": {
+    "locations": ["ApplicationsPerformance"],
+    "specifications": ["2CORE"],
+    "permissions": ["READ_WRITE_LOCATIONS"],
+    "ports": [30739]
+  },
+  "ensure_directories_exists": [
+    {"path": "$LOCATION(ApplicationsPerformance)"},
+    {"path": "$LOCATION(ApplicationsPerformance)/overleaf"},
+    {
+      "path": "$LOCATION(ApplicationsPerformance)/overleaf/data",
+      "owner": {"user": "apps"},
+      "snapshot": {"id": "data"}
+    },
+    {
+      "path": "$LOCATION(ApplicationsPerformance)/overleaf/packages",
+      "owner": {"user": "apps"},
+      "snapshot": {"id": "packages"}
+    }
+  ],
+  "app_values": {
+    "overleaf": {
+      "app_url": "http://$SERVER_LAN_IP:30739",
+      "invite_token_secret": "$QUESTION(invite_token_secret)",
+      "session_secret": "$RANDOM_STRING(32)"
+    },
+    "mongodb": {"password": "$QUESTION(password)"},
+    "redis": {"password": "$QUESTION(password_2)"},
+    "storage": {
+      "data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/overleaf/data)",
+      "packages": "$HOST_PATH($LOCATION(ApplicationsPerformance)/overleaf/packages)"
+    },
+    "network": {
+      "web_port": {"bind_mode": "published", "port_number": 30739}
+    },
+    "resources": {"limits": {"cpus": 2, "memory": "$MEMORY(10%, 4096)"}}
+  }
+}

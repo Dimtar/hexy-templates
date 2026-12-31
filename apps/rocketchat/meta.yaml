@@ -1,0 +1,22 @@
+title: Rocket.Chat
+description: Rocket.Chat is a team communication platform with channels, direct messages and file sharing.
+icon: https://media.sys.truenas.net/apps/rocketchat/icons/icon.svg
+categories:
+- productivity
+keywords:
+- chat
+- collaboration
+- team
+home: https://www.rocket.chat
+screenshots: []
+train: community
+truenas_name: rocketchat
+status: draft
+managed: generated
+upstream:
+  version: 1.0.2
+  app_version: 9.1.2
+  questions_sha: 210bc27d7dfe563943da33209e893491965c0629e3d3b20bc2dbfa383d81d828
+  commit: 0dd242b42fea7279e1a99516b710c8f53f1c712b
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/rocketchat
+notes: []
