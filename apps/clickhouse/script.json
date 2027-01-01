@@ -1,0 +1,57 @@
+{
+  "version": 5,
+  "script": {
+    "version": "0.1.0",
+    "changeLog": "Auto-generated draft from TrueNAS clickhouse 1.0.1"
+  },
+  "installation_questions": [
+    {
+      "question": "User",
+      "type": "text",
+      "key": "user",
+      "required": true
+    },
+    {
+      "question": "Password",
+      "type": "password",
+      "key": "password",
+      "required": true
+    },
+    {
+      "question": "Database",
+      "type": "text",
+      "key": "database",
+      "required": true
+    }
+  ],
+  "requirements": {
+    "locations": ["ApplicationsPerformance"],
+    "specifications": ["2CORE"],
+    "permissions": ["READ_WRITE_LOCATIONS"],
+    "ports": [30743, 30744]
+  },
+  "ensure_directories_exists": [
+    {"path": "$LOCATION(ApplicationsPerformance)"},
+    {"path": "$LOCATION(ApplicationsPerformance)/clickhouse"},
+    {
+      "path": "$LOCATION(ApplicationsPerformance)/clickhouse/data",
+      "owner": {"user": "apps"},
+      "snapshot": {"id": "data"}
+    }
+  ],
+  "app_values": {
+    "clickhouse": {
+      "user": "$QUESTION(user)",
+      "password": "$QUESTION(password)",
+      "database": "$QUESTION(database)"
+    },
+    "storage": {
+      "data": "$HOST_PATH($LOCATION(ApplicationsPerformance)/clickhouse/data)"
+    },
+    "network": {
+      "http_port": {"bind_mode": "published", "port_number": 30743},
+      "native_port": {"bind_mode": "published", "port_number": 30744}
+    },
+    "resources": {"limits": {"cpus": 2, "memory": "$MEMORY(10%, 4096)"}}
+  }
+}

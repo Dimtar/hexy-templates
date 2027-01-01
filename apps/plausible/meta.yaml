@@ -1,0 +1,22 @@
+title: Plausible
+description: Plausible is a simple, lightweight and privacy-friendly web analytics platform, without cookies.
+icon: https://media.sys.truenas.net/apps/plausible/icons/icon.png
+categories:
+- monitoring
+keywords:
+- analytics
+- monitoring
+home: https://plausible.io
+screenshots:
+- https://media.sys.truenas.net/apps/plausible/screenshots/screenshot1.png
+train: community
+truenas_name: plausible
+status: draft
+managed: generated
+upstream:
+  version: 1.0.2
+  app_version: v3.2.2
+  questions_sha: c2652756b093c1dc5bc997d6467871cdcb2ac273e121edf6cc0ae170a0d919c6
+  commit: df820d510af4822aba0a983495b460fed38b2d3b
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/plausible
+notes: []

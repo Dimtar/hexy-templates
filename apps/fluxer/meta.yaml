@@ -1,0 +1,23 @@
+title: Fluxer
+description: Fluxer is an instant messaging and voice chat app for friends, groups and communities.
+icon: https://media.sys.truenas.net/apps/fluxer/icons/icon.png
+categories:
+- productivity
+keywords:
+- chat
+- communication
+- voice
+home: https://fluxer.com
+screenshots:
+- https://media.sys.truenas.net/apps/fluxer/screenshots/screenshot1.png
+train: community
+truenas_name: fluxer
+status: draft
+managed: generated
+upstream:
+  version: 1.0.1
+  app_version: 2026.1231.64307
+  questions_sha: a8b835692ccc9af4a338d8fddb771e475a58de24bf90e05506fa1a55c571526e
+  commit: df820d510af4822aba0a983495b460fed38b2d3b
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/fluxer
+notes: []

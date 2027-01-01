@@ -1,0 +1,23 @@
+title: Noodle Gallery
+description: Noodle Gallery is a self-hosted photo and video backup, a Google Photos alternative built
+  on Immich.
+icon: https://media.sys.truenas.net/apps/noodle-gallery/icons/icon.png
+categories:
+- media
+keywords:
+- photos
+- backup
+home: https://opennoodle.de
+screenshots:
+- https://media.sys.truenas.net/apps/noodle-gallery/screenshots/screenshot1.webp
+train: community
+truenas_name: noodle-gallery
+status: draft
+managed: generated
+upstream:
+  version: 1.0.2
+  app_version: v6.0.1
+  questions_sha: c6e52e0b4bb8684de2b7bf7095542b29dfb949496ee5fbbc8d570132cbafc356
+  commit: df820d510af4822aba0a983495b460fed38b2d3b
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/noodle-gallery
+notes: []

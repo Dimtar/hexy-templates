@@ -1,0 +1,22 @@
+title: ClickHouse
+description: ClickHouse is a fast column-oriented SQL database for real-time analytics.
+icon: https://media.sys.truenas.net/apps/clickhouse/icons/icon.svg
+categories:
+- database
+keywords:
+- database
+- analytics
+- sql
+home: https://clickhouse.com
+screenshots: []
+train: community
+truenas_name: clickhouse
+status: draft
+managed: generated
+upstream:
+  version: 1.0.1
+  app_version: 26.12.13.5
+  questions_sha: d87f9a0f3e8512dfce3b87cee4e1b39460a9110dc75c17f080946a8e3b4a83c7
+  commit: df820d510af4822aba0a983495b460fed38b2d3b
+  source: https://github.com/truenas/apps/tree/master/ix-dev/community/clickhouse
+notes: []
